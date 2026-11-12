@@ -5,7 +5,7 @@ import { applyMigrations, buildWorker } from './helpers.js'
 
 let mf, db
 before(async () => {
-  mf = new Miniflare({ modules: true, scriptPath: await buildWorker('.build/counts.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'] })
+  mf = new Miniflare({ modules: true, cache: false, scriptPath: await buildWorker('.build/counts.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'] })
   db = await mf.getD1Database('DB')
   await applyMigrations(db)
 })
@@ -95,4 +95,21 @@ test('count queries use the indexes (no full scan of the reports table)', async 
     const plan = (await db.prepare('EXPLAIN QUERY PLAN ' + sql).all()).results.map(r => r.detail).join(' | ')
     assert.match(plan, /USING (COVERING )?INDEX/, plan)
   }
+})
+
+test('with the edge cache on, counts are served from it for 5 minutes, even while D1 fails', async () => {
+  const cmf = new Miniflare({ modules: true, scriptPath: '.build/counts.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'] })
+  try {
+    const cdb = await cmf.getD1Database('DB')
+    await applyMigrations(cdb)
+    await cdb.prepare('INSERT INTO "user" (id, name, email, emailVerified, createdAt, updatedAt, hidden) VALUES (?, ?, ?, 1, ?, ?, 0)').bind('c1', 'c1', 'c1@example.test', '2026-11-05', '2026-11-05').run()
+    await cdb.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?)').bind('acid-303', 'c1').run()
+    const read = async () => { const r = await cmf.dispatchFetch('http://x/api/counts'); return { status: r.status, body: await r.json() } }
+    assert.equal((await read()).body.counts['acid-303'].likes, 1)
+    await cdb.prepare('DELETE FROM likes').run()
+    assert.equal((await read()).body.counts['acid-303'].likes, 1, 'second read comes from the cache, not D1')
+    await cdb.prepare('DROP TABLE likes').run()   // D1 now fails for this query
+    const stale = await read()
+    assert.equal(stale.status, 200); assert.equal(stale.body.counts['acid-303'].likes, 1)
+  } finally { await cmf.dispose() }
 })

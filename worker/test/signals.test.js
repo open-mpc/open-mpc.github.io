@@ -14,7 +14,7 @@ const rep = { plugin: 'acid-303', version: '1.1.0', device: 'MPC Live II', os: '
 before(async () => {
   rmSync('.build/d1', { recursive: true, force: true })
   fake = await startFake()
-  mf = new Miniflare({ modules: true, scriptPath: await buildWorker('.build/signals.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
+  mf = new Miniflare({ modules: true, cache: false, scriptPath: await buildWorker('.build/signals.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
     bindings: { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fake.url, CATALOG_URL: fake.url + '/catalog.json' } })
   await applyMigrations(await mf.getD1Database('DB'))
   a = await signIn(mf, BASE, PAGE)
@@ -82,7 +82,7 @@ test('the daily report limit applies per person', async () => {
 
 test('writes fail closed when the catalog cannot be read', async () => {
   // A second worker on the same database (same persisted state) whose catalog address is dead; the token from the first still works.
-  const dead = new Miniflare({ modules: true, scriptPath: '.build/signals.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
+  const dead = new Miniflare({ modules: true, cache: false, scriptPath: '.build/signals.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
     bindings: { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fake.url, CATALOG_URL: 'http://127.0.0.1:1/catalog.json' } })
   try {
     const r = await dead.dispatchFetch(BASE + '/api/like', { method: 'POST', headers: { origin: PAGE, authorization: 'Bearer ' + b, 'content-type': 'application/json' }, body: JSON.stringify({ plugin: 'acid-303' }) })
@@ -101,7 +101,7 @@ test('deleting the account removes it, its reports, likes and token', async () =
 
 test('maintainer hiding: needs the secret, drops counts, can be undone', async () => {
   const ADMIN = 'admin-secret-admin-secret-1234567'
-  const adm = new Miniflare({ modules: true, scriptPath: '.build/signals.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
+  const adm = new Miniflare({ modules: true, cache: false, scriptPath: '.build/signals.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1',
     bindings: { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fake.url, CATALOG_URL: fake.url + '/catalog.json', ADMIN_TOKEN: ADMIN } })
   const call = (path, init = {}) => adm.dispatchFetch(BASE + path, { ...init, headers: { 'x-admin-token': ADMIN, 'content-type': 'application/json', ...init.headers } })
   try {

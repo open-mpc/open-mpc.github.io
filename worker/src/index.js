@@ -16,25 +16,44 @@ function cors(request, env) {
 }
 const withHeaders = (response, extra) => { const r = new Response(response.body, response); for (const [k, v] of Object.entries(extra)) r.headers.set(k, v); return r }
 
+const FRESH = 300, STALE = 86400
+// A public GET read through Cloudflare's edge cache: fresh for FRESH seconds; after a failed D1 read, the last good copy (STALE).
+async function cachedRead(request, ctx, read, failText) {
+  const cache = globalThis.caches && globalThis.caches.default
+  const freshKey = new Request(request.url, { method: 'GET' })
+  const staleKey = new Request(request.url + (request.url.includes('?') ? '&' : '?') + '__stale=1', { method: 'GET' })
+  const cors = { 'access-control-allow-origin': '*' }
+  if (cache) { const hit = await cache.match(freshKey); if (hit) return hit }
+  try {
+    const body = JSON.stringify(await read())
+    const res = new Response(body, { status: 200, headers: { ...cors, 'content-type': 'application/json; charset=utf-8', 'cache-control': `public, max-age=${FRESH}` } })
+    if (cache) {
+      const keep = (key, age) => cache.put(key, new Response(body, { headers: { ...cors, 'content-type': 'application/json; charset=utf-8', 'cache-control': `public, max-age=${age}` } }))
+      const p = Promise.all([keep(freshKey, FRESH), keep(staleKey, STALE)])
+      if (ctx && ctx.waitUntil) ctx.waitUntil(p); else await p
+    }
+    return res
+  } catch {
+    if (cache) { const old = await cache.match(staleKey); if (old) return new Response(old.body, { status: 200, headers: { ...cors, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } }) }
+    return json({ error: failText }, 503, { ...cors, 'cache-control': 'no-store' })
+  }
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url)
     if (url.pathname === '/api/counts') {
       if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET' } })
       if (request.method !== 'GET') return json({ error: 'Use GET.' }, 405, { allow: 'GET, OPTIONS' })
-      try {
-        // Public read: any origin, cached for 5 minutes so card views do not each hit D1. The page treats any failure as "no counts".
-        return json({ counts: await readCounts(env.DB) }, 200, { 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=300' })
-      } catch {
-        return json({ error: 'Counts are unavailable.' }, 503, { 'access-control-allow-origin': '*', 'cache-control': 'no-store' })
-      }
+      // Public read: any origin. Served from Cloudflare's edge cache for 5 minutes so card views do not each hit D1 (a Worker's own
+      // cache-control header does not cache it; the Cache API does). On a D1 failure the last good copy (kept a day) is served.
+      return cachedRead(request, ctx, async () => ({ counts: await readCounts(env.DB) }), 'Counts are unavailable.')
     }
     if (url.pathname === '/api/plugin') {
       const id = url.searchParams.get('id') || ''
       if (request.method !== 'GET') return json({ error: 'Use GET.' }, 405, { allow: 'GET' })
       if (!/^[a-z0-9][a-z0-9-]{0,63}$/.test(id)) return json({ error: 'Check the plugin id.' }, 400, { 'access-control-allow-origin': '*' })
-      try { return json(await readPlugin(env.DB, id), 200, { 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=300' }) }
-      catch { return json({ error: 'Detail is unavailable.' }, 503, { 'access-control-allow-origin': '*', 'cache-control': 'no-store' }) }
+      return cachedRead(request, ctx, () => readPlugin(env.DB, id), 'Detail is unavailable.')
     }
     const fm = url.pathname.match(/^\/feed\/([A-Za-z0-9_-]+)\.xml$/)
     if (fm) {   // a person's own feed: the secret token in the address is the only credential

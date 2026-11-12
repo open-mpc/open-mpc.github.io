@@ -14,7 +14,7 @@ const tokenOf = url => url.split('/feed/')[1].replace('.xml', '')
 before(async () => {
   rmSync('.build/d1follow', { recursive: true, force: true })
   fake = await startFake()
-  mf = new Miniflare({ modules: true, scriptPath: await buildWorker('.build/follow.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1follow',
+  mf = new Miniflare({ modules: true, cache: false, scriptPath: await buildWorker('.build/follow.js'), compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1follow',
     bindings: { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fake.url, CATALOG_URL: fake.url + '/catalog.json' } })
   await applyMigrations(await mf.getD1Database('DB'))
   a = await signIn(mf, BASE, PAGE)
@@ -102,7 +102,7 @@ test('deleting the account removes the follows and the feed', async () => {
 })
 
 test('writes fail closed when the catalog cannot be read, and the feed says so', async () => {
-  const dead = new Miniflare({ modules: true, scriptPath: '.build/follow.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1follow',
+  const dead = new Miniflare({ modules: true, cache: false, scriptPath: '.build/follow.js', compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], d1Persist: '.build/d1follow',
     bindings: { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fake.url, CATALOG_URL: 'http://127.0.0.1:1/catalog.json' } })
   try {
     const url = (await me(b)).feedUrl

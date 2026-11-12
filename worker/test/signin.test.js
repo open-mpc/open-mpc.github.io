@@ -22,7 +22,7 @@ before(async () => {
   fakeUrl = 'http://127.0.0.1:' + provider.address().port
   env = { BASE_URL: BASE, AUTH_SECRET: 'test-secret-test-secret-test-secret-1234', ALLOWED_ORIGINS: PAGE, FAKE_OAUTH_URL: fakeUrl, GITHUB_CLIENT_ID: 'gh-id', GITHUB_CLIENT_SECRET: 'gh-secret' }
   const script = await buildWorker()
-  mf = new Miniflare({ modules: true, scriptPath: script, compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], bindings: env })
+  mf = new Miniflare({ modules: true, cache: false, scriptPath: script, compatibilityDate: '2026-08-01', compatibilityFlags: ['nodejs_compat'], d1Databases: ['DB'], bindings: env })
   const d1 = await mf.getD1Database('DB')
   await applyMigrations(d1)
 })
