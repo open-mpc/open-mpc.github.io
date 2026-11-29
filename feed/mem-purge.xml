@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Mem Purge: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/mem-purge</id>
+<updated>2026-11-28T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Mem Purge 0.1.0</title><id>tag:mpc-vst-catalog,2026:mem-purge@0.1.0</id><updated>2026-11-28T00:00:00Z</updated><link href="https://github.com/lichthaus/mpc-vst-mem-purge/releases/download/v0.1.0/Mem-Purge-0.1.0-mpc-armv7.zip"/><author><name>Lichthaus</name></author><summary>First release. Mem Purge gives back the RAM that the MPC app loses to plugin skins. On MPC OS 3.10.1, Gen2 MPCs decode every plugin skin into a RAM disk at each app start (and when a project loads plugins) and never delete the files. After many app restarts, this shows as "Low Memory!" with only a few tracks, or as a crash. Load Mem Purge on any track: it deletes the leftover images from earlier app starts (never the running app's own, never a file in use) and raises the running app's memory lim</summary></entry>
+</feed>

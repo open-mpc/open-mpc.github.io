@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>MPC Clip Bridge: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/clip-bridge</id>
+<updated>2026-11-28T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>MPC Clip Bridge 1.0.0</title><id>tag:mpc-vst-catalog,2026:clip-bridge@1.0.0</id><updated>2026-11-28T00:00:00Z</updated><link href="https://github.com/stampman3000-jpg/mpc-clip-bridge/releases/download/v1.0.0/MPC-Clip-Bridge-1.0.0-mpc-armv7.zip"/><author><name>Stampman3000</name></author><summary># MPC Clip Bridge 1.0.0 An `LD_PRELOAD` addin that exposes MPC clips over a local Unix socket (`/run/mpc-ext.sock`) so plugins like TrackBoy can read and write MPC clips without moving the MPC's UI selection. **Demo:** https://youtu.be/pJdCz3IE0R4 ## Safety - Arms only when `/proc/self/exe` is `/usr/bin/MPC` and the exact 20-byte GNU Build ID plus hook prologues match a known profile. On any other firmware it stays completely inert. - Kill switches (either one is enough): environment variable `M</summary></entry>
+</feed>
