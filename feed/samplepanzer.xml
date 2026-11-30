@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>SamplePanzer: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/samplepanzer</id>
+<updated>2026-11-30T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>SamplePanzer 0.2.1</title><id>tag:mpc-vst-catalog,2026:samplepanzer@0.2.1</id><updated>2026-11-30T00:00:00Z</updated><link href="https://github.com/Saiasan/SamplePanzer/releases/download/v0.2.1/SamplePanzer-0.2.1-mpc-armv7.zip"/><author><name>Saiasan</name></author><summary>Release packaged for the OpenMPC catalog. No change to the sound. - Zips built with the current mpc-vst-plugins release tools: per-CPU zips for MPC OS 3.9.1 and earlier installers (`-mpc-armv7.zip` Gen1, `-mpc-aarch64.zip` Gen2), and the one-folder zip for MPC OS 3.10.1+ (`-mpc-sdk.zip`). - The GPL licence text is now in every zip. - Tested on MPC Live (Gen1), MPC OS 3.10.1. No sounds are included: you need your own SampleTank 2 format libraries (two free test presets are in the repo, `TestPrese</summary></entry>
+</feed>
