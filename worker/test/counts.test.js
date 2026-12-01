@@ -31,7 +31,7 @@ test('counts distinct people across versions, and per version', async () => {
   await db.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?)').bind('acid-303', 'u1').run()
   await db.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?)').bind('acid-303', 'u3').run()
   const { body } = await get()
-  assert.deepEqual(body.counts['acid-303'], { working: 2, likes: 2, versions: { '1.0.0': 1, '1.1.0': 2 } })
+  assert.deepEqual(body.counts['acid-303'], { working: 2, likes: 2, versions: { '1.0.0': 1, '1.1.0': 2 }, recent: 2 }) // both reported just now
 })
 
 test('hidden reports and hidden users never count', async () => {
@@ -43,6 +43,19 @@ test('hidden reports and hidden users never count', async () => {
   assert.equal(body.counts['acid-303'].working, 2)
   assert.equal(body.counts['acid-303'].likes, 2)
   assert.equal(body.counts.other, undefined)
+})
+
+test('recent counts distinct people in the last 7 days only, and is absent when nobody did', async () => {
+  await user('old1'); await user('old2'); await user('new1')
+  const at = (id, u, plugin, created, version = '1.0.0') => db.prepare('INSERT INTO working_reports (id, user_id, plugin_id, version, device, os, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(id, u, plugin, version, 'Force', '3.9.1', created).run()
+  await at('o1', 'old1', 'trend-me', '2020-01-01 00:00:00'); await at('o2', 'old2', 'trend-me', '2020-01-02 00:00:00')
+  await at('n1', 'new1', 'trend-me', new Date(Date.now() - 2 * 86400e3).toISOString().slice(0, 19).replace('T', ' '))
+  await at('n2', 'new1', 'trend-me', new Date(Date.now() - 1 * 86400e3).toISOString().slice(0, 19).replace('T', ' '), '1.1.0') // same person twice: once
+  await at('o3', 'old1', 'stale', '2020-01-01 00:00:00')
+  const { body } = await get()
+  assert.equal(body.counts['trend-me'].working, 3); assert.equal(body.counts['trend-me'].recent, 1)
+  assert.equal(body.counts.stale.working, 1); assert.ok(!('recent' in body.counts.stale))
+  assert.equal(body.counts['acid-303'].recent, 2)
 })
 
 test('plugin detail: breakdown, recent reports, nothing that identifies anyone', async () => {
