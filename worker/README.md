@@ -7,7 +7,9 @@ Built so far (all offline, fake provider): D1 schema (`0001_auth.sql` generated,
 
 `GET /api/counts` returns `{"counts": {"<plugin id>": {"working": N, "likes": N, "versions": {"<version>": N}}}}`, cached 5 minutes,
 readable from any origin. `working` is distinct people across versions; `versions` is distinct people per version, so the page picks
-the newest version from its own catalog data. Hidden reports and hidden users never count.
+the newest version from its own catalog data. Hidden reports and hidden users never count. `sample` and `recent` appear only when above 0:
+`recent` is distinct people who reported it working in the last 7 days (the catalog's Recommended sort adds a capped trending boost for it; not to be
+confused with `recent` in `/api/plugin`, which is a list of reports).
 
 ```
 npm install
