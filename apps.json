@@ -108,6 +108,76 @@
           "sha256": "b92ee6b038bcd84740f9afcaa5f97837770c4d924dbdbc4464547f351ba8d8f5"
         }
       ]
+    },
+    {
+      "id": "ctrl-manager-desktop",
+      "title": "CTRL Manager (Desktop)",
+      "summary": "Desktop app for the CTRL plugins: installs and updates them on the MPC, downloads and uploads presets, and manages and makes CTRL Giant wavetables. Over USB (Controller Mode) or SSH (developer mode).",
+      "author": "tonyalonsotech",
+      "license": "AGPL-3.0-only",
+      "repo": "tonyalonsotech/CTRL-Manager-Desktop",
+      "release": "https://github.com/tonyalonsotech/CTRL-Manager-Desktop/releases/tag/v2.2.0",
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "needs": [
+        "MPC OS 3.10.1; developer mode for network (SSH) use"
+      ],
+      "assets": [
+        {
+          "platform": "windows",
+          "label": "Windows (x64, zip)",
+          "pattern": "CTRLManagerDesktop-*-windows-amd64.zip"
+        },
+        {
+          "platform": "windows",
+          "label": "Windows (ARM64)",
+          "pattern": "CTRLManagerDesktop-*-windows-arm64.exe"
+        },
+        {
+          "platform": "macos",
+          "label": "macOS (zip)",
+          "pattern": "CTRLManagerDesktop-*-macOS.zip"
+        },
+        {
+          "platform": "linux",
+          "label": "Linux (x64)",
+          "pattern": "CTRLManagerDesktop-*-linux-amd64"
+        }
+      ],
+      "tested": {
+        "device": "MPC One (Gen2) and Force, from Windows and macOS",
+        "os": "MPC OS 3.10.1"
+      },
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "Windows (x64, zip)",
+          "url": "https://github.com/tonyalonsotech/CTRL-Manager-Desktop/releases/download/v2.2.0/CTRLManagerDesktop-2.2.0-windows-amd64.zip",
+          "sha256": "1262f14150abbb433715da4a754bcd63dba8ba866411c02f98b62b1e077907a0"
+        },
+        {
+          "platform": "windows",
+          "label": "Windows (ARM64)",
+          "url": "https://github.com/tonyalonsotech/CTRL-Manager-Desktop/releases/download/v2.2.0/CTRLManagerDesktop-2.2.0-windows-arm64.exe",
+          "sha256": "ee36f2106ab110b98dde1ead99ee864422bb8f92832c54aa40c0e842cb6fd02f"
+        },
+        {
+          "platform": "macos",
+          "label": "macOS (zip)",
+          "url": "https://github.com/tonyalonsotech/CTRL-Manager-Desktop/releases/download/v2.2.0/CTRLManagerDesktop-2.2.0-macOS.zip",
+          "sha256": "cab03b02275caceb3daabffcfab50a18c86005915a0e6db682aa39ef921f069f"
+        },
+        {
+          "platform": "linux",
+          "label": "Linux (x64)",
+          "url": "https://github.com/tonyalonsotech/CTRL-Manager-Desktop/releases/download/v2.2.0/CTRLManagerDesktop-2.2.0-linux-amd64",
+          "sha256": "d7179e799ecfa4d1edd5f3b62eecc5dccbed2f0476667d7fd7450715de5c721f"
+        }
+      ],
+      "version": "2.2.0"
     }
   ]
 }
