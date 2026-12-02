@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>TriPhase Chorus: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/triphase-chorus</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>TriPhase Chorus 1.0.3</title><id>tag:mpc-vst-catalog,2026:triphase-chorus@1.0.3</id><updated>2026-12-02T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/triphase-chorus-1.0.3-822490175-mpc-armv7.zip"/><author><name>Proxi</name></author><summary>TriPhase Chorus 1.0.3: a circuit model of the Kawai SX-240 triple-phase BBD ensemble, for Akai MPC standalone, macOS and Windows. ## What's new - **Drive, Hiss and Compander are now audible.** Drive saturates the input stage from about +6 dB on loud sources, at the same loudness. Compander off lets the BBD noise through. - **Gentler Hiss above 100 %.** 0–100 % is the real chip's noise level, buried under the compander as on the original board. Above that it rises 20 dB per 100 %, to clearly audi</summary></entry>
+</feed>
