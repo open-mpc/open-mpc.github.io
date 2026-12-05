@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Recorder: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/recorder</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Recorder 1.1.0</title><id>tag:mpc-vst-catalog,2026:recorder@1.1.0</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/stampman3000-jpg/mpc-recorder/releases/download/v1.1.0/Recorder-1.1.0-mpc-armv7.zip"/><author><name>Stampman3000</name></author><summary># Recorder 1.1.0 Three things people asked for: longer takes, smaller files, and a way to see that audio is actually arriving. ## What's new - **2 HR max length.** Max Length now goes up to 2 hours, shown as `120:00` on the time-left clock. The default is still 10 minutes. - **16-bit and 8-bit WAV.** A new **WAV Format** choice sits above the transport (or on the top Q-Link of the second column). 24-bit stereo is still the default. 16-bit halves the file size and 8-bit is there for the lo-fi cro</summary></entry>
 <entry><title>Recorder 1.0.0</title><id>tag:mpc-vst-catalog,2026:recorder@1.0.0</id><updated>2026-12-03T00:00:00Z</updated><link href="https://github.com/stampman3000-jpg/mpc-recorder/releases/download/v1.0.0/Recorder-1.0.0-mpc-armv7.zip"/><author><name>Stampman3000</name></author><summary># Recorder 1.0.0 A stereo master recorder for Akai MPC standalone. Put it on the main bus as an insert. The mix passes through untouched, and Record writes a 24-bit stereo WAV at the session sample rate. ## What it does - Passes audio through with no gain, no filter and no added delay. The stock Open MPC effect wrapper turns a bus into 16-bit; this build copies the host's floats and leaves them alone. - **Max Length** (5, 10, 20, 30 or 60 minutes), **Arm**, **Record** and **Stop** are on the scr</summary></entry>
 </feed>
