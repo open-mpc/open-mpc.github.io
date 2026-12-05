@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>MoodRing: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/moodring</id>
-<updated>2026-11-27T00:00:00Z</updated>
+<updated>2026-12-05T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>MoodRing 0.2.0</title><id>tag:mpc-vst-catalog,2026:moodring@0.2.0</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/GreasyCratez/MoodRing/releases/download/v0.2.0/MoodRing-0.2.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>**Fixes MPCs crashing now and then.** Versions 0.1.0-0.1.2 ran a background thread that told the MPC about LED blinks, preset recalls and button presses, about twice a second per instance, even while projects loaded. MoodRing now never calls the MPC: the skin draws the LEDs from the controls, and the preset toggle works like the pedal's (a recalled slot changes the sound, not the knobs; touch a control and it takes over). Everyone on 0.1.2 should update. **New: BENT page.** Circuit bends on the </summary></entry>
 <entry><title>MoodRing 0.1.2</title><id>tag:mpc-vst-catalog,2026:moodring@0.1.2</id><updated>2026-11-27T00:00:00Z</updated><link href="https://github.com/GreasyCratez/MoodRing/releases/download/v0.1.2/MoodRing-0.1.2-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>**First release: please test and report back.** Wet channel and always-listening micro-looper insert effect for standalone MPCs, MOOD MKII-style, sharing one stepped sample-rate clock. Every control sits on the pedal's own MIDI CC values. ### Which file | File | For | |---|---| | `MoodRing-0.1.2-mpc-sdk.zip` | **Copy by hand.** Unzip, put the folder `GreasyCratez - VST - MoodRing` in `VST2 Plugins` at the root of an MPC drive, restart. One folder for every model. | | `MoodRing-0.1.2-mpc-armv7.zi</summary></entry>
 </feed>
