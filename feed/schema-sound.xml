@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Schéma Sound: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/schema-sound</id>
+<updated>2026-12-05T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Schéma Sound 0.1.17</title><id>tag:mpc-vst-catalog,2026:schema-sound@0.1.17</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/domjancik/schema-mpc/releases/download/schema-sound-v0.1.17/schema-sound-0.1.17-mpc-armv7.zip"/><author><name>Schema Lab</name></author><summary>Playable block-based instrument with modulation, scopes and named block exports. This update sends exports to Schéma Light and keeps the existing Sound VST ID. - **ARMv7** for Gen 1. The plug-in binary passed an on-device VST smoke test on an MPC Key 37 running MPC OS 3.10.1.12. - **AArch64** for Gen 2. The binary passed a QEMU smoke test. Gen 2 hardware verification is pending. Enable External Plugin Support on MPC OS 3.10.1 or later. Install the package ZIP using the local package option in Op</summary></entry>
+</feed>
