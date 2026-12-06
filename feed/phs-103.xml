@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-<title>PHS-103 Phaser: releases</title>
+<title>Phaser PHS-103: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/phs-103</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
-<entry><title>PHS-103 Phaser 1.0.0</title><id>tag:mpc-vst-catalog,2026:phs-103@1.0.0</id><updated>2026-12-03T00:00:00Z</updated><link href="https://github.com/sd88me/mpc-vst-pedalrack/releases/download/phs-103-v1.0.0/PHS-103-Phaser-1.0.0-mpc-armv7.zip"/><author><name>sd88me</name></author><summary>PHS-103 Phaser 1.0.0, part of the SD88ME Pedal Rack for the Akai MPC. ![PHS-103 Phaser](https://github.com/sd88me/mpc-vst-pedalrack/blob/phs-103-v1.0.0/pedals/phs103/docs/skin-preview/1_phaser.png?raw=true) An OTA phaser with 6 or 12 stages, an LFO from 0.01 Hz to 250 Hz, and the AUDIO and AUX outputs. - Native MPC screen skin with Q-Link mapping - Factory presets as MPC preset files, user presets saved from the plugin's own keyboard - 64-bit (MPC Live III and other Gen2 units) and 32-bit builds</summary></entry>
+<entry><title>Phaser PHS-103 1.0.1</title><id>tag:mpc-vst-catalog,2026:phs-103@1.0.1</id><updated>2026-12-06T00:00:00Z</updated><link href="https://github.com/sd88me/mpc-vst-pedalrack/releases/download/phs-103-v1.0.1/Phaser-PHS-103-1.0.1-mpc-armv7.zip"/><author><name>sd88me</name></author><summary>Phaser PHS-103 1.0.1, part of the SD88ME Pedal Rack for the Akai MPC. - The plugin is now listed as **Phaser PHS-103** (what it is first, then the model). The plugin folder is named after it, `sd88me - VST - Phaser PHS-103`, as the MPC needs. ## Updating from 1.0.0 Remove the old folder from `VST2 Plugins`, copy the new one in and restart the MPC. Your own presets live in `MPC Documents/Plugin Presets/Insert Effects/&lt;plugin folder name&gt;/`: move the files from the old folder's name to the new one</summary></entry>
 </feed>
