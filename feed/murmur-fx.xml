@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Murmur FX: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/murmur-fx</id>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Murmur FX 0.3.1</title><id>tag:mpc-vst-catalog,2026:murmur-fx@0.3.1</id><updated>2026-12-07T00:00:00Z</updated><link href="https://github.com/GreasyCratez/MurmurFX/releases/download/v0.3.1/Murmur-FX-0.3.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Murmur FX 0.3.1 for Akai MPC standalone (MPC OS 3.10.1 or later), and for the MPC Sample as Knob FX. Tested on the MPC Key 61. What changed since 0.2.0: * The drawn history picture is now a touch strip. A chip over it picks what it plays. Position (the default) reaches back in time, from "now" to 10 s ago, and moves the Position knob itself; any other target bends around its knob. * The orb is now the cloud pad (Spray across, Density up), framed like the strip. * The ribbon and the Steer / Bow s</summary></entry>
 <entry><title>Murmur FX 0.2.0</title><id>tag:mpc-vst-catalog,2026:murmur-fx@0.2.0</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/GreasyCratez/MurmurFX/releases/download/v0.2.0/Murmur-FX-0.2.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Murmur FX 0.2.0 for Akai MPC standalone (MPC OS 3.10.1 or later). * `*-mpc-armv7.zip`: 32-bit MPCs (OpenMPC installers). * `*-mpc-aarch64.zip`: 64-bit MPCs (OpenMPC installers). * `*-mpc-sdk.zip`: one folder. Copy it into `VST2 Plugins` on an MPC drive. See the README for install steps and tested devices.</summary></entry>
 </feed>
