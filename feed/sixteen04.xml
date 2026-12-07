@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Sixteen04: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/sixteen04</id>
+<updated>2026-12-07T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Sixteen04 0.2.2</title><id>tag:mpc-vst-catalog,2026:sixteen04@0.2.2</id><updated>2026-12-07T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/sixteen04-0.2.2-843776089-mpc-armv7.zip"/><author><name>esazhin</name></author><summary>First public release. **MPC (MPC OS 3.10.1+, built with Akai's official plugin SDK)**: `Sixteen04-0.2.2-mpc-sdk.zip`. Unzip it and copy the `esazhin - VST - Sixteen04` folder into `VST2 Plugins` at the top of an MPC drive, turn on Preferences &gt; Enhancements (Beta) &gt; Enable Enhancements + External Plugin Support, restart the MPC. It's under **External Plugins**. Tested on an MPC Live III (MPC OS 3.10.1). Contains 32-bit and 64-bit ARM builds. **Desktop (Linux x86-64, CLAP)**: `Sixteen04-0.2.2-lin</summary></entry>
+</feed>
