@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>The Lost Hertz: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/the-lost-hertz</id>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>The Lost Hertz 1.1.1</title><id>tag:mpc-vst-catalog,2026:the-lost-hertz@1.1.1</id><updated>2026-12-07T00:00:00Z</updated><link href="https://github.com/GreasyCratez/TheLostHertz/releases/download/v1.1.1/The-Lost-Hertz-1.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>The Lost Hertz 1.1.1 for Akai MPC standalone (MPC OS 3.10.1 or later). Changes since 1.0.0: * **1.1.1** (2026-12-06): Level-matched: switching it on no longer jumps in volume against the dry signal (Output +3 dB on Dial-Up Radio, +5 on Voicemail 2003, -3 to -2 on Bent: Bad Headers). * **1.1.0** (2026-12-05): the BENT page (F5): eight parameters appended at the end (Bit Flip, Header Hit, Wound, * `*-mpc-armv7.zip`: 32-bit MPCs (X, Live, Live II, One, One+, Key 61, Key 37, Force), OpenMPC installe</summary></entry>
 <entry><title>The Lost Hertz 1.0.0</title><id>tag:mpc-vst-catalog,2026:the-lost-hertz@1.0.0</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/GreasyCratez/TheLostHertz/releases/download/v1.0.0/The-Lost-Hertz-1.0.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>The Lost Hertz 1.0.0 for Akai MPC standalone (MPC OS 3.10.1 or later). * `*-mpc-armv7.zip`: 32-bit MPCs (OpenMPC installers). * `*-mpc-aarch64.zip`: 64-bit MPCs (OpenMPC installers). * `*-mpc-sdk.zip`: one folder. Copy it into `VST2 Plugins` on an MPC drive. See the README for install steps and tested devices.</summary></entry>
 </feed>

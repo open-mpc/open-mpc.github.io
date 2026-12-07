@@ -61,8 +61,7 @@
     "compressor",
     "eq",
     "console",
-    "analog",
-    "mixing"
+    "analog"
    ]
   },
   {
@@ -102,8 +101,7 @@
     "eq",
     "mastering",
     "analyzer",
-    "tonal-balance",
-    "master-bus"
+    "tonal-balance"
    ]
   },
   {
@@ -122,7 +120,6 @@
     "tube",
     "saturation",
     "exciter",
-    "warmth",
     "vocal"
    ]
   },
@@ -140,8 +137,7 @@
    "style": "saturation",
    "tags": [
     "tape",
-    "saturation",
-    "lofi",
+    "lo-fi",
     "cassette",
     "reel-to-reel",
     "wow-flutter",
@@ -164,8 +160,7 @@
     "eq",
     "console",
     "analog",
-    "circuit-model",
-    "mixing"
+    "circuit-modeling"
    ]
   },
   {
@@ -183,7 +178,6 @@
    "tags": [
     "de-esser",
     "vocal",
-    "dynamics",
     "mixing"
    ]
   },
@@ -203,8 +197,7 @@
     "limiter",
     "mastering",
     "loudness",
-    "true-peak",
-    "master-bus"
+    "true-peak"
    ]
   },
   {
@@ -220,7 +213,6 @@
    "summary": "A high-definition stereo algorithmic reverb, smooth and dense with no metallic ringing or grainy tail. A 16-line feedback delay network with low, mid and high decay times, early reflections calculated from a real room shape, very subtle modulation, and five algorithms, each with its own structure.",
    "style": "reverb",
    "tags": [
-    "reverb",
     "algorithmic",
     "fdn",
     "room",
@@ -267,6 +259,12 @@
    "name": "B3000",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "delay",
+    "modulation",
+    "pitch-shifter",
+    "vintage"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/b3000.html",
@@ -292,7 +290,10 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "pitch-correction",
+    "compressor",
+    "eq"
    ]
   },
   {
@@ -310,7 +311,9 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "compressor",
+    "de-esser"
    ]
   },
   {
@@ -318,6 +321,13 @@
    "name": "BIRD IN THE CLOUDS",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "granular",
+    "looper",
+    "freeze",
+    "spectral",
+    "time-stretch"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/bird-in-the-clouds.html",
@@ -343,7 +353,8 @@
     "response_days": 14
    },
    "tags": [
-    "utility"
+    "utility",
+    "streaming"
    ]
   },
   {
@@ -361,7 +372,8 @@
     "response_days": 14
    },
    "tags": [
-    "utility"
+    "utility",
+    "streaming"
    ]
   },
   {
@@ -379,7 +391,9 @@
     "response_days": 14
    },
    "tags": [
-    "guitar"
+    "guitar",
+    "strings",
+    "performance"
    ]
   },
   {
@@ -397,7 +411,9 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "pitch-shifter",
+    "formant"
    ]
   },
   {
@@ -415,7 +431,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "pads",
+    "drone",
+    "ambient"
    ]
   },
   {
@@ -433,7 +451,9 @@
     "response_days": 14
    },
    "tags": [
-    "mastering"
+    "mastering",
+    "bus-compressor",
+    "eq"
    ]
   },
   {
@@ -441,6 +461,12 @@
    "name": "FOURTRACK",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "tape",
+    "lo-fi",
+    "recording",
+    "vintage"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/fourtrack.html",
@@ -466,7 +492,9 @@
     "response_days": 14
    },
    "tags": [
-    "drums"
+    "drums",
+    "breakbeat",
+    "chopping"
    ]
   },
   {
@@ -484,7 +512,9 @@
     "response_days": 14
    },
    "tags": [
-    "utility"
+    "utility",
+    "playlist",
+    "performance"
    ]
   },
   {
@@ -502,7 +532,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "ms-20",
+    "analog",
+    "step-sequencer"
    ]
   },
   {
@@ -520,7 +552,8 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "mic"
    ]
   },
   {
@@ -538,7 +571,10 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "monophonic",
+    "bass",
+    "lead",
+    "step-sequencer"
    ]
   },
   {
@@ -556,7 +592,8 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "polyphonic",
+    "analog"
    ]
   },
   {
@@ -564,6 +601,12 @@
    "name": "OXIDE",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "looper",
+    "tape",
+    "freeze",
+    "overdub"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/oxide.html",
@@ -589,7 +632,8 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "pitch-correction"
    ]
   },
   {
@@ -607,7 +651,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "cinematic",
+    "texture",
+    "ambient"
    ]
   },
   {
@@ -625,7 +671,10 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "delay",
+    "pitch-shifter",
+    "formant"
    ]
   },
   {
@@ -643,7 +692,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "polyphonic",
+    "analog",
+    "poly-mod"
    ]
   },
   {
@@ -661,7 +712,8 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "talkbox"
    ]
   },
   {
@@ -679,7 +731,9 @@
     "response_days": 14
    },
    "tags": [
-    "vocal"
+    "vocal",
+    "vocoder",
+    "chords"
    ]
   },
   {
@@ -697,7 +751,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "pads",
+    "ambient",
+    "drone"
    ]
   },
   {
@@ -705,6 +761,11 @@
    "name": "SLINKY",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "filter-bank",
+    "modulation",
+    "tempo-sync"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/slinky.html",
@@ -720,6 +781,11 @@
    "name": "SPECTRA",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "saturation",
+    "modulation",
+    "texture"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/spectra.html",
@@ -745,7 +811,9 @@
     "response_days": 14
    },
    "tags": [
-    "guitar"
+    "guitar",
+    "amp-sim",
+    "pedal-style"
    ]
   },
   {
@@ -763,8 +831,8 @@
     "response_days": 14
    },
    "tags": [
-    "synths",
-    "drums"
+    "drums",
+    "sequencer"
    ]
   },
   {
@@ -782,7 +850,8 @@
     "response_days": 14
    },
    "tags": [
-    "utility"
+    "utility",
+    "recording"
    ]
   },
   {
@@ -800,7 +869,9 @@
     "response_days": 14
    },
    "tags": [
-    "synths"
+    "polyphonic",
+    "analog",
+    "vintage"
    ]
   },
   {
@@ -808,6 +879,11 @@
    "name": "TEMPEST",
    "author": "MPC STORK",
    "kind": "instrument",
+   "tags": [
+    "ambient",
+    "texture",
+    "sfx"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/tempest.html",
@@ -833,7 +909,9 @@
     "response_days": 14
    },
    "tags": [
-    "drums"
+    "drums",
+    "kits",
+    "grooves"
    ]
   },
   {
@@ -841,6 +919,11 @@
    "name": "WINGSPAN",
    "author": "MPC STORK",
    "kind": "effect",
+   "tags": [
+    "reverb",
+    "delay",
+    "ambient"
+   ],
    "source": "closed",
    "price": "$10",
    "shop_url": "https://mpcstork.com/plugins/wingspan.html",
@@ -1010,7 +1093,7 @@
    "style": "synth",
    "tags": [
     "digital",
-    "samples",
+    "sampler",
     "pads"
    ]
   },
@@ -1033,7 +1116,7 @@
    "style": "synth",
    "tags": [
     "analog",
-    "polysynth",
+    "polyphonic",
     "self-oscillation"
    ]
   },
@@ -1079,7 +1162,6 @@
    "style": "reverb",
    "tags": [
     "convolution",
-    "impulse-response",
     "experimental"
    ]
   },
@@ -1097,11 +1179,10 @@
    "style": "mixing",
    "tags": [
     "vocal",
-    "mixing",
     "eq",
     "compressor",
     "de-esser",
-    "pitch"
+    "pitch-shifter"
    ]
   }
  ]

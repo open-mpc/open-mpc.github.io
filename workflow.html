@@ -432,13 +432,11 @@ details.more > dl.meta { margin-top: 4px; }
 .kinds [role=tab]:hover { border-color: var(--fg); }
 .kinds [role=tab][aria-selected=true] { color: var(--lcd-fg); background: var(--lcd-bg); border-color: var(--lcd-bg); }
 .kinds .n { font: 500 12px var(--text); letter-spacing: 0; margin-left: 4px; opacity: .7; }
-.notice310 { margin-top: .6em; padding: 8px 12px; font-size: 14px; line-height: 1.45; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); border-radius: 4px; }
-.notice310 ul { margin: .25em 0 .25em 1.1em; padding: 0; }
-.notice310 li { margin: .05em 0; }
 
 /* Style chips (inside a kind), the short filter row and the More filters fold (2026-11-23) */
 .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 10px; }
 .chips-l { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.chips-g { flex-basis: 100%; font: 600 11px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 6px 0 0; }
 .chip { font: 600 12px/1 var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--panel);
   border: 1px solid var(--line); border-radius: 999px; padding: 7px 11px; cursor: pointer; }
 .chip:hover { border-color: var(--fg); }
@@ -460,6 +458,7 @@ details.more > dl.meta { margin-top: 4px; }
   .morebtn { flex: 1 1 100%; }
   .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
+  .chips.open { flex-wrap: wrap; overflow-x: visible; }   /* an opened row (+N more) wraps on a phone too */
   .chip { white-space: nowrap; }
 }
 /* Other sources: its tab sits apart at the right end of the section row; the line on Plugins that points to it */
@@ -468,6 +467,29 @@ details.more > dl.meta { margin-top: 4px; }
 .elsewhere a { color: var(--accent); font-weight: 600; }
 .chip.tagchip { text-transform: none; letter-spacing: 0; font: 500 13px/1 var(--text); }
 #tagchips .linkbtn { margin-left: 4px; }
+/* developer header, New in the catalog row, Load more, Similar plugins (2026-12-07) */
+.devlink { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; }
+.devlink:hover { text-decoration-color: currentColor; }
+.devhead { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 0 0 14px; }
+.devhead h2 { margin: 4px 0 2px; font-size: 20px; }
+.devhead p { margin: 0; color: var(--muted); font-size: 13px; }
+.devacts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.newrow { margin: 0 0 16px; }
+.newrow summary { cursor: pointer; display: flex; gap: 10px; align-items: baseline; padding: 4px 0; }
+.newrow .ncount { color: var(--muted); font-size: 13px; }
+.newstrip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; padding: 8px 2px 10px; }
+.newcard { flex: 0 0 180px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 3px; text-decoration: none; color: var(--fg); text-align: left;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 8px; font: inherit; cursor: pointer; }
+.newcard:hover { border-color: var(--fg); }
+.newcard .nshot { display: block; aspect-ratio: 2 / 1; border-radius: 6px; overflow: hidden; background: var(--panel-2, var(--line)); margin-bottom: 4px; }
+.newcard .nshot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.newcard b { font: 600 13px/1.2 var(--display); letter-spacing: .04em; text-transform: uppercase; }
+.newcard small { color: var(--muted); font-size: 12px; line-height: 1.3; }
+.newcard.all { justify-content: center; align-items: center; text-align: center; border-style: dashed; color: var(--accent); }
+.chips [hidden] { display: none !important; }
+.loadmore { text-align: center; margin: 18px 0; }
+.similar { margin: 16px 0 0; border-top: 1px solid var(--line); padding-top: 12px; }
+.similar h3 { font: 600 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
 
 </style>
 </head>
@@ -527,8 +549,8 @@ tools/catalog_check.py dist/Your-Plugin-1.0.0-mpc-armv7.zip --catalog</code></pr
 <pre><code>{ "id": "your-plugin", "name": "Your Plugin", "author": "Your name",
   "repo": "you/your-plugin-repo", "kind": "instrument", "license": "MIT",
   "summary": "One line that says what it sounds like or does.",
-  "style": "sampler", "tags": ["rompler"] }</code></pre>
-<div class="tablewrap"><table><thead><tr><th>Field</th><th>Notes</th></tr></thead><tbody><tr><td><code>id</code></td><td>Lowercase letters, digits and hyphens. The file name must match. Never changes.</td></tr><tr><td><code>kind</code></td><td><code>instrument</code> or <code>effect</code></td></tr><tr><td><code>license</code></td><td>An SPDX id such as <code>MIT</code> or <code>GPL-3.0-only</code></td></tr><tr><td><code>source_available</code></td><td><code>true</code> if the license is not on the open-source list but the source is public. Shows the <em>Restricted use</em> badge.</td></tr><tr><td><code>style</code>, <code>tags</code></td><td>Optional lowercase words for the Style filter and search: <code>synth</code>, <code>sampler</code>, <code>drum-machine</code>, <code>reverb</code>, <code>delay</code>, <code>utility</code></td></tr><tr><td><code>screenshot</code></td><td>Optional. An <code>https://</code> link to an image, shown at the top of your card; see <a href="#screenshots">Screenshots</a>.</td></tr><tr><td><code>homepage</code></td><td>Optional link</td></tr><tr><td><code>asset_pattern</code></td><td>Optional. Which release file to use. The default is <code>*-mpc-armv7.zip</code>.</td></tr><tr><td><code>collection</code></td><td>Optional. The id of a <code>catalog/collections/&lt;id&gt;.json</code> for your repo, so several plugins show as one card. Needed when one repo lists more than 5 plugins by the same author; see <a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/catalog/README.md#many-plugins-from-one-repo-a-collection">catalog/README.md</a>.</td></tr></tbody></table></div>
+  "style": "sampler-rompler", "tags": ["rompler", "vintage", "pads"] }</code></pre>
+<div class="tablewrap"><table><thead><tr><th>Field</th><th>Notes</th></tr></thead><tbody><tr><td><code>id</code></td><td>Lowercase letters, digits and hyphens. The file name must match. Never changes.</td></tr><tr><td><code>kind</code></td><td><code>instrument</code> or <code>effect</code></td></tr><tr><td><code>license</code></td><td>An SPDX id such as <code>MIT</code> or <code>GPL-3.0-only</code></td></tr><tr><td><code>source_available</code></td><td><code>true</code> if the license is not on the open-source list but the source is public. Shows the <em>Restricted use</em> badge.</td></tr><tr><td><code>style</code></td><td>One of the fixed styles for your kind in <a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/catalog/styles.json"><code>catalog/styles.json</code></a>, such as <code>polysynth</code>, <code>sampler-rompler</code>, <code>drum-machine</code>, <code>reverb</code> or <code>delay</code>. Required.</td></tr><tr><td><code>tags</code></td><td>2 to 8 tags from <a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/catalog/tags.json"><code>catalog/tags.json</code></a>: what it is (<code>granular</code>, <code>tape-echo</code>), what it sounds like (<code>pads</code>, <code>drums</code>), its character (<code>lo-fi</code>, <code>ambient</code>), what inspired it (<code>tr-808</code>), what it is built on (<code>airwindows</code>). Don't repeat the kind or style. CI refuses a tag not in the file and names the spelling to use; if none fits, add yours to the right group in the same PR. Required.</td></tr><tr><td><code>screenshot</code></td><td>Optional. An <code>https://</code> link to an image, shown at the top of your card; see <a href="#screenshots">Screenshots</a>.</td></tr><tr><td><code>homepage</code></td><td>Optional link</td></tr><tr><td><code>asset_pattern</code></td><td>Optional. Which release file to use. The default is <code>*-mpc-armv7.zip</code>.</td></tr><tr><td><code>collection</code></td><td>Optional. The id of a <code>catalog/collections/&lt;id&gt;.json</code> for your repo, so several plugins show as one card. Needed when one repo lists more than 5 plugins by the same author; see <a href="https://github.com/open-mpc/mpc-vst-plugins/blob/main/catalog/README.md#many-plugins-from-one-repo-a-collection">catalog/README.md</a>.</td></tr></tbody></table></div>
 <p>Do not put versions or checksums in this file. The catalog reads them from your release.</p>
 <h3 id="or-have-your-ai-agent-do-it">Or have your AI agent do it</h3>
 <p>If you use a coding agent (Claude Code, Codex, Cursor, Copilot and the like), it can prepare the listing for you: check your release, write the entry file and open the pull request. You stay in charge of what gets published.</p>
@@ -554,8 +576,8 @@ Do this, in order, and stop to ask me before you push or open a pull request:
 4. Fork open-mpc/mpc-vst-plugins and create a branch. Add ONE file,
    catalog/plugins/&lt;id&gt;.json, with: id, name, author (the name I want shown
    publicly: ask me), repo, kind (instrument or effect), license, a one-line
-   summary, style (one value from catalog/styles.json for my kind) and a few
-   lowercase tags. No versions or checksums: the catalog reads those from my
+   summary, style (one value from catalog/styles.json for my kind) and 2 to 8
+   tags from catalog/tags.json that describe it (not its kind or style). No versions or checksums: the catalog reads those from my
    releases.
 5. The summary describes what the plugin sounds like or does, in plain ASCII,
    with no credit lines. It says up front if the plugin restarts MPC, needs

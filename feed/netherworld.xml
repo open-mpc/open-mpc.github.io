@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Netherworld: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/netherworld</id>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Netherworld 0.1.3</title><id>tag:mpc-vst-catalog,2026:netherworld@0.1.3</id><updated>2026-12-07T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Netherworld/releases/download/v0.1.3/Netherworld-0.1.3-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Netherworld 0.1.3 for Akai MPC standalone (MPC OS 3.10.1 or later). Changes since 0.1.1: * **0.1.3 (2026-12-06)** Level-matched: switching it on no longer jumps in volume against the dry signal (Frozen Nave Level -6 dB, Spring Into Black -3 dB). Bent: Howler is exempt (built to howl). * **0.1.2** Fix: in SHIM, a sound left running (most clearly at -1 oct with ~500 ms slices) could slowly build into * `*-mpc-armv7.zip`: 32-bit MPCs (X, Live, Live II, One, One+, Key 61, Key 37, Force), OpenMPC ins</summary></entry>
 <entry><title>Netherworld 0.1.1</title><id>tag:mpc-vst-catalog,2026:netherworld@0.1.1</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Netherworld/releases/download/v0.1.1/Netherworld-0.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Netherworld 0.1.1 for Akai MPC standalone (MPC OS 3.10.1 or later). * `*-mpc-armv7.zip`: 32-bit MPCs (OpenMPC installers). * `*-mpc-aarch64.zip`: 64-bit MPCs (OpenMPC installers). * `*-mpc-sdk.zip`: one folder. Copy it into `VST2 Plugins` on an MPC drive. See the README for install steps and tested devices.</summary></entry>
 </feed>
