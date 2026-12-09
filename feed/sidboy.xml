@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Sidboy: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/sidboy</id>
-<updated>2026-12-05T00:00:00Z</updated>
+<updated>2026-12-09T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Sidboy 1.0.1</title><id>tag:mpc-vst-catalog,2026:sidboy@1.0.1</id><updated>2026-12-09T00:00:00Z</updated><link href="https://github.com/stampman3000-jpg/sidboy/releases/download/v1.0.1/Sidboy-1.0.1-mpc-armv7.zip"/><author><name>Stampman3000</name></author><summary>- **Expansion preset bank loader (`src/bank_loader.h`):** Self-contained POSIX `dirent`/`stat` JSON loader (zero external deps, GLIBC 2.27 safe, `-D_FILE_OFFSET_BITS=64`) scanning `&lt;drive&gt;/MPC Documents/Sidboy Banks/` (persists across plugin updates), `&lt;plugin folder&gt;/Content/banks/`, and `&lt;plugin folder&gt;/banks/` on plugin load, appending expansion presets after the 32 factory presets grouped by category (`Cat: Name`, &lt;= 23 chars). - **Post-chunk `effSetProgram` guard:** Ignores immediate `effSe</summary></entry>
 <entry><title>Sidboy 1.0.0</title><id>tag:mpc-vst-catalog,2026:sidboy@1.0.0</id><updated>2026-12-05T00:00:00Z</updated><link href="https://github.com/stampman3000-jpg/sidboy/releases/download/v1.0.0/Sidboy-1.0.0-mpc-armv7.zip"/><author><name>Stampman3000</name></author><summary># Sidboy 1.0.0 A SID synth for your MPC: three voices, one reSID chip (6581 or 8580), a real SID filter, two LFOs, a mod matrix, a tempo-synced arpeggiator, chip chords and 32 factory sounds. First public release. ## What you get - **Three SID voices** with pulse, saw, triangle and noise (combine them), per-voice hardware-style ADSR, ring mod and hard sync, and the SID's multimode filter. Choose the 6581 or the 8580. - **Mono, Legato and Poly** voice modes. Poly spreads up to three held notes ac</summary></entry>
 </feed>
