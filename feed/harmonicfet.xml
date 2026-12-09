@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>HarmonicFet: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/harmonicfet</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>HarmonicFet 1.2.0</title><id>tag:mpc-vst-catalog,2026:harmonicfet@1.2.0</id><updated>2026-12-08T00:00:00Z</updated><link href="https://github.com/GreasyCratez/HarmonicFet/releases/download/v1.2.0/HarmonicFet-1.2.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>First public release of HarmonicFet: a dual harmonic generator that blends an even (2nd) and an odd (3rd) harmonic circuit under the dry signal, in parallel or serial, stereo or mid/side. * Renamed from Twin Harmonic (same plugin id, parameters and programs). If Twin Harmonic is installed, delete its folder: HarmonicFet replaces it. * Crash hardening: the screen thread no longer touches the audio state, a real tail length, and bad values heal themselves. * New front-panel skin. * BENT page: eigh</summary></entry>
+</feed>
