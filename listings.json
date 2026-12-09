@@ -1166,6 +1166,22 @@
    ]
   },
   {
+   "id": "piment",
+   "name": "\u03c0MenT",
+   "author": "Timo",
+   "kind": "instrument",
+   "style": "synth",
+   "tags": [
+    "additive"
+   ],
+   "source": "closed",
+   "price": "Free",
+   "homepage": "https://github.com/timomacquis/piMenT-MPC",
+   "shop_url": "https://github.com/timomacquis/piMenT-MPC/releases/latest",
+   "summary": "Two-oscillator synthesizer for Akai Force and MPC with editable 24-harmonic waveforms, dual filters with overdrive, and mono, duo, four-voice and stereo unison modes. Includes two envelopes, an LFO, glide and a latching arpeggiator. Free for noncommercial use.",
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piMenT-MPC/b185732a993d108820c3f1e644ce909788290d75/docs/images/osc.png"
+  },
+  {
    "id": "pitonic",
    "name": "\u03c0ToniC",
    "author": "Timo",
@@ -1180,7 +1196,25 @@
    "homepage": "https://github.com/timomacquis/piToniC-MPC",
    "shop_url": "https://github.com/timomacquis/piToniC-MPC/releases/latest",
    "summary": "8-voice drum machine for Akai Force and MPC with synthesis, wavetables, WAV sample playback, live mixer meters, Tidal Verb, Dub Station and 150 Patternarium kits. Free for noncommercial use under PolyForm Noncommercial 1.0.0.",
-   "screenshot": "https://raw.githubusercontent.com/timomacquis/piToniC-MPC/88398d20716107ab222ace7d67b74c1cd6e92f2b/docs/images/Remote%20Screen%202026-12-07%2018.46.41.png"
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piToniC-MPC/f5fdec2edc04f746c9c7a8ce4a8f20cdf2cbd36f/docs/images/1.4.0/tone-synth.png"
+  },
+  {
+   "id": "pittoresq",
+   "name": "\u03c0TToresQ",
+   "author": "Timo",
+   "kind": "instrument",
+   "style": "drum-machine",
+   "tags": [
+    "percussion",
+    "drums",
+    "sequencer"
+   ],
+   "source": "closed",
+   "price": "Free",
+   "homepage": "https://github.com/timomacquis/piTToresQ-MPC",
+   "shop_url": "https://github.com/timomacquis/piTToresQ-MPC/releases/latest",
+   "summary": "Eight-voice drum machine and step sequencer for Akai Force and MPC. Each voice supports synthesis, wavetables or WAV samples. Includes a live mixer, Tidal Verb, Dub Station and 250 Patternarium kits. Free for noncommercial use under PolyForm Noncommercial 1.0.0.",
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piTToresQ-MPC/e10bb53275a7e7a0ecf1f996c4c52317129819cf/docs/images/1.1.1/pattern.png"
   },
   {
    "id": "rattlecancollective-nils-for-mpc",
@@ -1200,6 +1234,44 @@
     "compressor",
     "de-esser",
     "pitch-shifter"
+   ]
+  },
+  {
+   "id": "ruminantaudioworks-harmonculus",
+   "name": "Harmonculus",
+   "author": "Ruminant Audio Works",
+   "kind": "instrument",
+   "source": "closed",
+   "price": "\u00a324 launch price",
+   "shop_url": "https://mpc.ruminantaudioworks.com/harmonculus/",
+   "homepage": "https://mpc.ruminantaudioworks.com/",
+   "summary": "A fresh take on additive synthesis: 365 instrument presets and 365 drum and percussion presets, or drop in a sample and turn it into a playable instrument. Kit Mode builds a 16-pad kit on one Plugin track. 14-day free trial; one purchase covers MPC and desktop. Gen 1 and Gen 2, MPC OS 3.10.1+.",
+   "support": {
+    "contact": "https://mpc.ruminantaudioworks.com/#community",
+    "response_days": 7
+   },
+   "style": "polysynth",
+   "tags": [
+    "additive",
+    "kits",
+    "drums",
+    "percussion"
+   ]
+  },
+  {
+   "id": "ruminantaudioworks-vintage-vocoder",
+   "name": "Vintage Vocoder",
+   "author": "Ruminant Audio Works",
+   "kind": "effect",
+   "source": "closed",
+   "price": "Free",
+   "shop_url": "https://mpc.ruminantaudioworks.com/vintage-vocoder/",
+   "homepage": "https://mpc.ruminantaudioworks.com/",
+   "summary": "A stereo vocoder insert with an eight-oscillator carrier bank, a multimode filter and left/right split routing. Add the Sender on a Plugin track to play the carrier from pads, keys or a sequence; every FX set to MIDI follows it. Free for personal and commercial use. Gen 1 and Gen 2, MPC OS 3.10.1+.",
+   "style": "pitch-vocal",
+   "tags": [
+    "vocoder",
+    "midi"
    ]
   }
  ]
