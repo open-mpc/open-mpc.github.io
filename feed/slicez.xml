@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Slicez: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/slicez</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Slicez 0.1.1</title><id>tag:mpc-vst-catalog,2026:slicez@0.1.1</id><updated>2026-12-10T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Slicez/releases/download/v0.1.1/Slicez-0.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Skin only. The CHECK lamp now lights only when the pedal is on (it used to be green when bypassed, so it read as on both ways), and it glows so the state reads at a glance on the MPC screen. Sound, parameters and Q-Links are unchanged. Install: copy the folder from the zip for your MPC into a VST2 Plugins folder (MPC OS 3.10.1 or later, External Plugin Support on). Also runs on the MPC Sample as Knob FX (firmware 1.4.0+).</summary></entry>
 <entry><title>Slicez 0.1.0</title><id>tag:mpc-vst-catalog,2026:slicez@0.1.0</id><updated>2026-12-09T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Slicez/releases/download/v0.1.0/Slicez-0.1.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>First release. A pattern slicer for Akai MPC standalones: 88 one-bar patterns (gates, stereo pairs, tremolo, pitched and glitch steps) locked to the MPC's tempo and bar, with balance, attack, duty, seven output modes, swing, half / double speed, tap tempo and a BENT page of circuit bends. 27 programs. - `Slicez-0.1.0-mpc-armv7.zip`: 32-bit MPCs (MPC X, Live, Live II, One, One+, Key 61, Key 37, Force) - `Slicez-0.1.0-mpc-aarch64.zip`: 64-bit MPCs (Live III, XL, MPC Sample) - `Slicez-0.1.0-mpc-sdk</summary></entry>
 </feed>

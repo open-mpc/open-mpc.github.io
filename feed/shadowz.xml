@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Shadowz: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/shadowz</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Shadowz 0.1.2</title><id>tag:mpc-vst-catalog,2026:shadowz@0.1.2</id><updated>2026-12-10T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Shadowz/releases/download/v0.1.2/Shadowz-0.1.2-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Skin only. The footswitch status LED now glows when the pedal is on and stays dark when it is off, so its state reads at a glance on the MPC screen. Sound, parameters and Q-Links are unchanged. Install: copy the folder from the zip for your MPC into a VST2 Plugins folder (MPC OS 3.10.1 or later, External Plugin Support on). Also runs on the MPC Sample as Knob FX (firmware 1.4.0+).</summary></entry>
 <entry><title>Shadowz 0.1.1</title><id>tag:mpc-vst-catalog,2026:shadowz@0.1.1</id><updated>2026-12-09T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Shadowz/releases/download/v0.1.1/Shadowz-0.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>First release. A subharmonic multi-delay for Akai MPC standalones. TIME, SPAN and FILTER work on a three-way mode switch: SUB (fuzzed delay, sub octave, resonant filter), WARP (repeats that climb and fall in pitch) and MULTI (four taps and a comb). Six preset slots, expression, MPC tempo sync, stereo width and a BENT page of circuit bends. 18 programs. - `Shadowz-0.1.1-mpc-armv7.zip`: 32-bit MPCs (MPC X, Live, Live II, One, One+, Key 61, Key 37, Force) - `Shadowz-0.1.1-mpc-aarch64.zip`: 64-bit M</summary></entry>
 </feed>

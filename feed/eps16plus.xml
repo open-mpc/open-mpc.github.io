@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>EPS16 Plus: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/eps16plus</id>
-<updated>2026-12-04T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>EPS16 Plus 1.5.0</title><id>tag:mpc-vst-catalog,2026:eps16plus@1.5.0</id><updated>2026-12-10T00:00:00Z</updated><link href="https://github.com/ericscorpse/corpsesoniq-eps16-plus/releases/download/v1.5.0/EPS16-Plus-1.5.0-mpc-armv7.zip"/><author><name>Corpsesoniq</name></author><summary>## What's new A third tab: **HELP**. It holds the three things that stop a first-time user — which ROM files go where, the walk to set MIDI to OMNI, and the fact that sampling is not implemented. No controls, just a page of text on the device, next to the panel. The OMNI steps are why it exists. The machine boots, loads sounds and plays its sequences perfectly while the pads do nothing, which does not look like a MIDI setting, so people reasonably conclude the plugin is broken. A README on GitHu</summary></entry>
 <entry><title>EPS16 Plus 1.4.1</title><id>tag:mpc-vst-catalog,2026:eps16plus@1.4.1</id><updated>2026-12-04T00:00:00Z</updated><link href="https://github.com/ericscorpse/corpsesoniq-eps16-plus/releases/download/v1.4.1/EPS16-Plus-1.4.1-mpc-armv7.zip"/><author><name>Corpsesoniq</name></author><summary>An Ensoniq EPS-16 Plus as a native instrument: a 68000 running Ensoniq's own operating system, with the OTIS voice engine, the ESP effects, a live 15-segment VFD and an emulated Gotek disk browser. Needs your own EPS-16 Plus boot EPROM dumps and an OS floppy image to run at all; no ROM or OS is included or redistributed.</summary></entry>
 </feed>
