@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>MIDIMouse: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/midimouse</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>MIDIMouse 1.0.1</title><id>tag:mpc-vst-catalog,2026:midimouse@1.0.1</id><updated>2026-12-11T00:00:00Z</updated><link href="https://github.com/3dthc/MPC-MIDI-Converter/releases/download/midimouse-1.0.1/MIDIMouse-1.0.1-mpc-armv7.zip"/><author><name>3dthc</name></author><summary>## Fixed - Removed the background device-scan churn: the hot-plug monitor now waits on inotify instead of re-opening every /dev/input/event* node (including the touchscreen) every 2 seconds. ## Changed - Installer and uninstaller updated to the current Open MPC addin template. - The MIT licence text now ships inside each zip. - Both the armv7 (Gen1) and aarch64 (Gen2) builds are made by addin/build.sh.</summary></entry>
+<entry><title>MIDIMouse 1.0.0 (beta)</title><id>tag:mpc-vst-catalog,2026:midimouse@1.0.0</id><updated>2026-11-20T00:00:00Z</updated><link href="https://github.com/3dthc/MPC-MIDI-Converter/releases/download/midimouse-1.0.0/MIDIMouse-1.0.0-mpc-armv7.zip"/><author><name>3dthc</name></author><summary>MIDIMouse turns a USB mouse into a hardware-style editor for Akai MPC standalone devices. It runs as an Open MPC addin, reads your mouse directly, and injects the matching MPC panel controls — no extra hardware, and it loads automatically on boot. ## What it does - **Wheel** — steps the selected value / note length, with acceleration (a fast spin jumps further) - **Middle button** — latches Shift (tap on, tap off), so you can left-click the on-screen Shift options - **Right-click** — cycles the </summary></entry>
+</feed>
