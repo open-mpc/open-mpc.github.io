@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T21:49:00Z",
+ "attribution": {
+  "source": "OpenMPC",
+  "url": "https://open-mpc.github.io",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "text": "Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md"
+ },
+ "bar": {
+  "stable-release": "publish a stable (non-beta) release",
+  "screenshot": "add a screenshot of the plugin screen to the registry entry",
+  "skin": "ship a native MPC skin",
+  "cpu-fail": "bring the CPU use down (the bench verdict is FAIL)",
+  "cpu-bench": "run the CPU bench (docs/BENCH.md) so the release records a figure",
+  "tested": "add a tested.json entry for the newest release on a Gen1 device (device and MPC OS version)",
+  "tested-gen2": "add a tested.json entry for the newest release's Gen2 build (a device naming Gen2, e.g. \"MPC Live III (Gen2)\")",
+  "tested-sample": "add a tested.json entry for the newest release on an MPC Sample (device \"MPC Sample\")",
+  "issues-unanswered": "answer the issues that have waited more than 60 days with no reply",
+  "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
+ },
+ "plugins": []
+}
