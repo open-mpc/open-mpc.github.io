@@ -3,7 +3,7 @@ import { test, before, after } from 'node:test'
 import assert from 'node:assert/strict'
 import { rmSync } from 'node:fs'
 import { Miniflare } from 'miniflare'
-import { applyMigrations, buildWorker, signIn, startFake } from './helpers.js'
+import { applyMigrations, buildWorker, signIn, startFake, CLOSED } from './helpers.js'
 
 const PAGE = 'https://open-mpc.github.io', BASE = 'http://api.test'
 let mf, fake, a, b
@@ -131,4 +131,21 @@ test('auth endpoints are rate limited per client address', async () => {
   for (let i = 0; i < 40; i++) if ((await hit('203.0.113.9')).status === 429) limited++
   assert.ok(limited > 0, 'the 31st request in a minute from one address should be refused')
   assert.notEqual((await hit('203.0.113.10')).status, 429)                      // another address is unaffected
+})
+
+test('a closed-source plugin (catalog-closed.json) takes likes and reports; without that file it is unknown', async () => {
+  fake.profile = { id: 'p9', sub: 'p9', email: 'closed@example.test', email_verified: true, name: 'Closed' }
+  const c = await signIn(mf, BASE, PAGE)
+  assert.equal((await api(c, 'POST', '/api/like', { plugin: 'shut' })).status, 400)     // no catalog-closed.json: refused, open plugins unaffected
+  assert.equal((await api(c, 'POST', '/api/like', { plugin: 'other' })).status, 200)
+  fake.closed = CLOSED
+  assert.equal((await api(c, 'POST', '/api/like', { plugin: 'shut' })).status, 200)
+  assert.equal((await api(c, 'POST', '/api/working', { ...rep, plugin: 'shut', version: '1.0.0' })).status, 200)
+  assert.equal((await api(c, 'POST', '/api/working', { ...rep, plugin: 'shut', version: '9.9.9' })).status, 400)
+  assert.equal((await api(c, 'POST', '/api/follow', { plugin: 'shut' })).status, 200)
+  const me = await (await api(c, 'GET', '/api/me')).json()
+  const feed = await (await mf.dispatchFetch(BASE + new URL(me.feedUrl).pathname)).text()
+  assert.match(feed, /Shut 1\.0\.0/)
+  assert.equal((await counts())['shut'].working, 1)
+  fake.closed = null
 })

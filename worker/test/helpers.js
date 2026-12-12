@@ -31,6 +31,7 @@ export const CATALOG = { plugins: [
     { version: '1.0.0', date: '2026-10-01', url: 'https://x/a-1.0.0.zip', channel: 'stable', yanked: false }] },
   { id: 'other', name: 'Other', author: 'Y', summary: 'Another', versions: [{ version: '2.0.0', date: '2026-10-25', url: 'https://x/o-2.0.0.zip', channel: 'beta', yanked: false }] },
   { id: 'third', name: 'Third', author: 'X', summary: 'Never followed', versions: [{ version: '1.0.0', date: '2026-10-30', url: 'https://x/t.zip', channel: 'stable', yanked: false }] }] }
+export const CLOSED = { plugins: [{ id: 'shut', name: 'Shut', author: 'W', summary: 'Private source', source: 'closed', versions: [{ version: '1.0.0', date: '2026-10-28', url: 'https://x/s.zip', channel: 'stable', yanked: false }] }] }
 export async function startFake() {
   const server = http.createServer((req, res) => {
     const u = new URL(req.url, 'http://x'), send = (code, obj) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(obj)) }
@@ -38,8 +39,10 @@ export async function startFake() {
     if (u.pathname === '/token') return send(200, { access_token: 'at', token_type: 'Bearer', expires_in: 3600 })
     if (u.pathname === '/userinfo') return send(200, server.profile)
     if (u.pathname === '/catalog.json') return send(200, CATALOG)
+    if (u.pathname === '/catalog-closed.json' && server.closed) return send(200, server.closed)
     res.writeHead(404); res.end()
   })
+  server.closed = null   // no catalog-closed.json unless a test sets it
   server.profile = { id: 'p1', sub: 'p1', email: 'fan@example.test', email_verified: true, name: 'Fan' }
   await new Promise(r => server.listen(0, '127.0.0.1', r))
   server.url = 'http://127.0.0.1:' + server.address().port
