@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Linez: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/linez</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Linez 1.1.2</title><id>tag:mpc-vst-catalog,2026:linez@1.1.2</id><updated>2026-12-13T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Linez/releases/download/v1.1.2/Linez-1.1.2-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>Picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.</summary></entry>
 <entry><title>Linez 1.1.1</title><id>tag:mpc-vst-catalog,2026:linez@1.1.1</id><updated>2026-12-10T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Linez/releases/download/v1.1.1/Linez-1.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>First public release. Telephone line effect and feedback synth with a rack-unit skin, LINE PATCH jackfield, BENT page and MPC Sample Knob FX mapping. Tested on MPC Key 61 (MPC OS 3.10.1.12). Needs MPC OS 3.10.1+. If you have the old Expiriment Lines folder, remove it first (same uid).</summary></entry>
 </feed>

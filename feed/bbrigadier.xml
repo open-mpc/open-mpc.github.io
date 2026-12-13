@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>BBrigadier: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/bbrigadier</id>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>BBrigadier 1.0.0</title><id>tag:mpc-vst-catalog,2026:bbrigadier@1.0.0</id><updated>2026-12-13T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/bbrigadier-1.0.0-873032661-mpc-armv7.zip"/><author><name>esazhin</name></author><summary>## BBrigadier 1.0.0 First 1.0 release of BBrigadier. This release includes the updated factory preset collection and packaging for MPC, CLAP, and VST3 on Linux and Windows. The MPC build was installed, restarted, and confirmed on MPC Live III. The harpsichord processing optimization substantially reduced CPU use during rapid note runs. ### Downloads - MPC SDK package: `BBrigadier-1.0.0-mpc-sdk.zip` - Linux x86_64 CLAP and VST3 - Windows x86_64 CLAP and VST3</summary></entry>
 <entry><title>BBrigadier 0.9.0</title><id>tag:mpc-vst-catalog,2026:bbrigadier@0.9.0</id><updated>2026-12-10T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/bbrigadier-0.9.0-862404717-mpc-armv7.zip"/><author><name>esazhin</name></author><summary>Initial release of **BBrigadier** (`0.9.0`) — a dual-lane, 16-voice exciter / bucket-brigade-device (BBD) resonator synthesizer with granular exciters, Cauldron granular/pitch-shifted insert, BBD chorus, multi-mode BBD delay, master reverb (Cloud / Plate / Hall), and XY morphing. ### Highlights - **Dual lanes (A / B)** with up to 8 voice cards per lane (Layer, Split with overlap, or MIDI Channel mode), per-card Analog tolerances and drift, Unison, Legato, and 16 modulation slots per lane. - **Pe</summary></entry>
 </feed>
