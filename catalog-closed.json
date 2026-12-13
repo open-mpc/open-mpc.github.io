@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T21:44:54Z",
+ "generated": "2026-12-13T22:42:18Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -20,5 +20,248 @@
   "issues-unanswered": "answer the issues that have waited more than 60 days with no reply",
   "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
  },
- "plugins": []
+ "plugins": [
+  {
+   "id": "rheezo-drums",
+   "name": "Rheezo Drums",
+   "author": "Rheezo",
+   "repo": "donrizalito210/rheezo-mpc-plugin",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Simple console-style channel strip for one drum at a time: analogue drive, 4-band EQ and a fast punchy compressor on a single page.",
+   "source": "closed",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "channel-strip",
+    "compressor",
+    "eq",
+    "saturation",
+    "drums",
+    "punch",
+    "hip-hop"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.5",
+     "size": 1284069,
+     "defer": true,
+     "sha256": "ec292cec820699fa4388a910f5440e68025d1843d4979d8255728ca251a5e44a",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "rheezo-drums",
+      "name": "Rheezo Drums",
+      "version": "1.1.5",
+      "kind": "effect",
+      "uid": "52445331",
+      "manufacturer": "Rheezo",
+      "layout": "portable",
+      "so": "VST/rheezo-drums-arm32.so",
+      "skin": "Rheezo - VST - Rheezo Drums",
+      "folder": "portable/Rheezo - VST - Rheezo Drums",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Rheezo Drums: a simple console-style channel strip for one drum at a time - 4-band EQ and a fast, punchy hard-knee compressor on a single page. No Mix, no switches, no hidden pages.",
+      "requires": "",
+      "source_repo": "donrizalito210/rheezo-mpc-plugin",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ec292cec820699fa4388a910f5440e68025d1843d4979d8255728ca251a5e44a",
+       "size": 1284069,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.1.5-874791485-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "df312be489cd3c17b593665402025c33adcb1ff7f9e17aab6a57c4d35f3132bc",
+       "size": 1290124,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.1.5-874791485-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.1.5-874791485-mpc-armv7.zip",
+     "date": "2026-12-13",
+     "channel": "stable",
+     "notes": "A simple console-style channel strip for onedrum at a time: \r\nanalogue drive, 4-band EQ and a fast, punchy compressor on a single page.\r\nKick Punch, Snare Crack, Hats Clean and Drum Glue presets included.\r\nRequires MPC OS 3.10.1 or later with external Plugin Support enabled.\r\nFree closed-source plugin by Rheezo\r\ninstagram @RHEEZO",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Rheezo - VST - Rheezo Drums"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "screenshot",
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.5",
+   "latest_beta": null,
+   "updated": "2026-12-13",
+   "added": "2026-12-13",
+   "downloads": 0
+  },
+  {
+   "id": "rheezo-master",
+   "name": "Rheezo Master",
+   "author": "Rheezo",
+   "repo": "donrizalito210/rheezo-mpc-plugins",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Transparent mastering for the master bus: corrective EQ, gentle parallel compression, stereo width with mono bass, brickwall limiter and loudness meter.",
+   "source": "closed",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "mastering",
+    "compressor",
+    "limiter",
+    "loudness",
+    "stereo-width",
+    "hip-hop"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.3.6",
+     "size": 2259799,
+     "defer": true,
+     "sha256": "ef44c9393acba2550c38115b25fe5717a0c4f08766005f49f68207dd555d88fc",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "rheezo-master",
+      "name": "Rheezo Master",
+      "version": "1.3.6",
+      "kind": "effect",
+      "uid": "52317634",
+      "manufacturer": "Rheezo",
+      "layout": "portable",
+      "so": "VST/rheezo-master-arm32.so",
+      "skin": "Rheezo - VST - Rheezo Master",
+      "folder": "portable/Rheezo - VST - Rheezo Master",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Rheezo Master: a transparent mastering effect for the MPC - corrective EQ, gentle soft-knee compression with parallel mix, Mid/Side width with mono bass, brickwall limiter and loudness display.",
+      "requires": "",
+      "source_repo": "donrizalito210/rheezo-mpc-plugins",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ef44c9393acba2550c38115b25fe5717a0c4f08766005f49f68207dd555d88fc",
+       "size": 2259799,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-master-1.3.6-874546394-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "c59eb874fb00609d9f4b03702b939491256ada2b90a6626fc762898417f88f75",
+       "size": 2265453,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-master-1.3.6-874546394-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-master-1.3.6-874546394-mpc-armv7.zip",
+     "date": "2026-12-13",
+     "channel": "stable",
+     "notes": "transparent mastering for the MPC master bus:\r\ncorrective EQ,gentle parallel compression,stereo width mono bass,brickwall limiter and loudness display,includesbthe Rheezo Boom Bap preset.\r\nRequires MPC OS 3.10.1 or later with external Plugin Support enabled.free closed-source plugin by Rheezo -- instagram @RHEEZO.",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Rheezo - VST - Rheezo Master"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "screenshot",
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.3.6",
+   "latest_beta": null,
+   "updated": "2026-12-13",
+   "added": "2026-12-13",
+   "downloads": 0
+  }
+ ]
 }
