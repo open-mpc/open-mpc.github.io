@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T19:58:10Z",
+ "generated": "2026-12-14T23:26:16Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -119,7 +119,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 4,
+     "downloads": 6,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -153,7 +153,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-14",
-   "downloads": 4
+   "downloads": 6
   },
   {
    "id": "rheezo-drums",
@@ -246,7 +246,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 5,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -274,7 +274,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 5
+   "downloads": 7
   },
   {
    "id": "rheezo-master",
@@ -367,7 +367,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 7,
+     "downloads": 9,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -395,7 +395,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 7
+   "downloads": 9
   },
   {
    "id": "piment",
@@ -497,7 +497,7 @@
       "Plugin Skins/osc1.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 1,
+     "downloads": 6,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -583,7 +583,7 @@
       "Plugin Skins/line6a.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 0,
+     "downloads": 2,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -610,7 +610,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 1
+   "downloads": 8
   },
   {
    "id": "pitonic",
@@ -709,7 +709,7 @@
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 2,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -790,7 +790,7 @@
      "notes": "Compiled SDK package for Akai Force and MPC (ARM32 and ARM64). Distributed under PolyForm Noncommercial 1.0.0. Third-party notices are included. See the repository for installation instructions and manuals.\n\n**Which file should I download?** Install `piToniC-1.3.1-mpc-sdk.zip`. GitHub automatically generates the two **Source code** links from this public documentation repository. Those archives contain the manuals, screenshots and licences only. The audio engine source is private.",
      "yanked": false,
      "warnings": [],
-     "downloads": 7,
+     "downloads": 9,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -817,7 +817,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 9
+   "downloads": 16
   },
   {
    "id": "pittoresq",
@@ -917,7 +917,7 @@
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 1,
+     "downloads": 5,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -999,7 +999,7 @@
      "notes": "Consistent knob size and alignment across the native interface.",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 2,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1081,7 +1081,7 @@
      "notes": "![\u03c0TToresQ \u2014 8-voice drum machine with pattern sequencer](docs/images/cover.png)\r\n\r\n**An 8-voice drum machine with its own pattern sequencer, for Akai Force and MPC.** Each voice combines a morphing\r\noscillator or a wavetable with filtered noise, a pitch envelope, drive, EQ and its own sends to a shared reverb and delay.\r\n\r\n\u03c0TToresQ is built around **[Patternarium](https://soniccharge.com/patternarium)**, the generative kit library: **250 Patternarium kits** are included in the\r\nPRESET menu, with their twelve patterns each, and **IMPORT KIT** opens any other Patternarium kit (`.mtpreset`) with\r\nits sounds **and** its patterns.\r\n\r\n## Specifications\r\n\r\n- **BANK**: patterns A\u2013L, chains, STEP RATE, SWING, FILL RATE, MASTER, **IMPORT KIT** (`.mtpreset`).\r\n- **PATTERN**: the 8 tracks at a glance, in their order of play, and the 16 steps of the selected track\r\n  (TRIG / ACCENT / FILL). Independent tracks: LENGTH, DIVISION (incl. \u00ab 1 BAR / n \u00bb), ROTATE, AUTO ROT, SHIFT,\r\n  VELOCITY, PROBABILITY, HUMANIZE, PLAYHEAD (FWD / REV / PEND1 / PEND2 / URN). **SELECT** a step to set its own\r\n  VELOCITY, PROBABILITY, NUDGE and CONDITION (1:2 \u2026 4:4, 1ST, NOT 1ST).\r\n- **250 Patternarium presets** (generation G29) in the PRESET menu (sounds and patterns).\r\n- **MIXER**: one strip per voice with its meter, fader, REV / DEL sends, PAN and mute / solo; DELAY and REVERB\r\n  returns and MASTER with stereo meters.\r\n- **TONE, NOISE, CHARACTER**: the sound of each voice (SYNTH or WAVETABLE source, two complete sounds A / B, ALTER,\r\n  RAND VOICE). **EFFECTS**: Tidal Verb reverb and Dub Station delay.\r\n- One colour per track, on every page.\r\n- VST2 SDK package for Akai Force and MPC. Gen1 (ARM32) installed on Force. Gen2 (ARM64) included and awaiting hardware validation.\r\n- [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.0.0/LICENSE).\r\n\r\n[English user manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-user-manual-en.pdf)\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 2,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1108,7 +1108,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 1
+   "downloads": 9
   }
  ]
 }
