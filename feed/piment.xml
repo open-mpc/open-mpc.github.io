@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>πMenT: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/piment</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>πMenT 0.3.2</title><id>tag:mpc-vst-catalog,2026:piment@0.3.2</id><updated>2026-12-08T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.3.2-852053939-mpc-armv7.zip"/><author><name>Timo</name></author><summary># πMenT 0.3.2 Essayée et validée sur Akai Force Gen1 (MPC 3.10.1). Nouveautés depuis la 0.1.1 : - **Nouvelle interface** en quatre pages : OSC / MIX, FILTER / ENV, HARMONICS et PLAY, avec de gros potentiomètres et des poignées sur les enveloppes - **UNISON** : les quatre voix sur une même note, désaccordées et réparties en stéréo - **211 presets**, INIT en premier puis par ordre alphabétique ; 150 viennent de partages d'utilisateurs, [crédités ici](PRESETS.md) - **LATCH** bloque aussi les notes </summary></entry>
+<entry><title>πMenT 0.1.1</title><id>tag:mpc-vst-catalog,2026:piment@0.1.1</id><updated>2026-12-08T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.1.1-851576253-mpc-armv7.zip"/><author><name>Timo</name></author><summary># πMenT 0.1.1 Première release. Essayée et validée sur Akai Force Gen1 (MPC 3.10.1). - Deux oscillateurs, éditeur de 24 harmoniques, bruit, double filtre saturé LP / BP / HP - Modes MONO, DUO et 4 VOICES, glide, arpège avec LATCH - Graphes animés des ondes, du filtre, des enveloppes et du LFO - 61 presets, INIT compris Charge affichée par la Force pendant les essais de la 0.1.0 : 11 à 20 %, pics à 27 % en quatre voix avec arpège (la page Menu affichait 11 %). Gen2 (ARM64) : compilé, jamais essay</summary></entry>
+</feed>

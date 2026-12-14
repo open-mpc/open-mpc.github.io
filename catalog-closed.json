@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T12:51:57Z",
+ "generated": "2026-12-14T13:47:08Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -21,6 +21,140 @@
   "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
  },
  "plugins": [
+  {
+   "id": "mewdyfx",
+   "name": "MewdyFX",
+   "author": "MewdyFX",
+   "repo": "Fmoop/MewdyFX",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Eight stereo pedals in one insert, with 46 models. Tap to bypass a block, swap the order of drive and delay, or adjust each effect with eight Q-Links. Includes compression, pitch shifting, boost, overdrive, distortion, modulation, delay and reverb, with manual tempo sync and switchable tails.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Fmoop/MewdyFX/v1.0.1035/media/mewdyfx.png",
+   "style": "multi-fx",
+   "min_os": "3.10.1",
+   "tags": [
+    "pedalboard",
+    "routing",
+    "q-links",
+    "pitch-shifter",
+    "overdrive",
+    "delay",
+    "reverb",
+    "tempo-sync"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1035",
+     "size": 32018297,
+     "defer": true,
+     "sha256": "91ba23d5d4ca1c2f2a92fdaa8fa89b3491cfff59ca7315fae9e4a3d72bb9ed08",
+     "param_compat": 1,
+     "max_glibc": null,
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "mewdyfx",
+      "name": "MewdyFX Force",
+      "version": "1.0.1035",
+      "kind": "effect",
+      "uid": "4d774632",
+      "manufacturer": "MewdyFX",
+      "layout": "portable",
+      "so": "VST/mewdyfx-force-arm32.so",
+      "skin": "MewdyFX - VST - MewdyFX Force",
+      "folder": "portable/MewdyFX - VST - MewdyFX Force",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": null,
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Eight reorderable stereo DSP modules, 46 models, fixed high quality, model INIT, tempo sync and trails.",
+      "requires": "",
+      "source_repo": "Fmoop/MewdyFX",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "91ba23d5d4ca1c2f2a92fdaa8fa89b3491cfff59ca7315fae9e4a3d72bb9ed08",
+       "size": 32018297,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/mewdyfx-1.0.1035-876942437-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "6cbfff1fff3bf62bd8b9d52faa9d201c23cab4eaeb2d4e5ef1897978a0c966ef",
+       "size": 32016379,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/mewdyfx-1.0.1035-876942437-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Fmoop/MewdyFX/releases/download/v1.0.1035/MewdyFX-1.0.1035-mpc-sdk.zip",
+       "size": 32026193,
+       "sha256": "5142be58aa773d10caeecd312b5a7de1bff47e847ac2a0ddd7a1621a56b740b9"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/mewdyfx-1.0.1035-876942437-mpc-armv7.zip",
+     "date": "2026-12-13",
+     "channel": "stable",
+     "notes": "Eight stereo pedals share a single insert. Arrange 46 models across eight blocks, switch pedals on the touchscreen and shape each effect with eight Q-Links. [Hear the same phrase with drive before and after the delay](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/MewdyFX-Demo.mp4).\r\n\r\n**Download** `MewdyFX-1.0.1035-mpc-sdk.zip` under Assets. Extract the single plugin folder into `VST2 Plugins` on your SD card or USB drive. On MPC OS 3.10.1 or later, enable External Plugin Support. Choose **MewdyFX Force** as an insert and switch on a pedal. Back up a previous installation first.\r\n\r\n**Hardware test** \u00c2\u00b7 The developer reports 24 hours without problems on Akai Force, firmware 3.10.1, Build 1035. A Gen2 build is included with no Gen2 device test reported.\r\n\r\n**SHA-256** `5142be58aa773d10caeecd312b5a7de1bff47e847ac2a0ddd7a1621a56b740b9`\r\n\r\n[Installation and usage](https://github.com/Fmoop/MewdyFX/tree/v1.0.1035) \u00c2\u00b7 [Report an issue](https://github.com/Fmoop/MewdyFX/issues)",
+     "yanked": false,
+     "warnings": [
+      "max_glibc not recorded"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "Akai Force",
+       "firmware": "3.10.1",
+       "date": "2026-12-14"
+      }
+     ],
+     "vst2": {
+      "folder": "MewdyFX - VST - MewdyFX Force"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "verified",
+   "verified_on": [
+    "gen1"
+   ],
+   "bar_missing": [
+    "cpu-bench",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.1035",
+   "latest_beta": null,
+   "updated": "2026-12-13",
+   "added": "2026-12-14",
+   "downloads": 0
+  },
   {
    "id": "rheezo-drums",
    "name": "Rheezo Drums",
@@ -112,7 +246,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 2,
+     "downloads": 3,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -140,7 +274,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 2
+   "downloads": 3
   },
   {
    "id": "rheezo-master",
@@ -233,7 +367,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 3,
+     "downloads": 4,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -261,7 +395,720 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 3
+   "downloads": 4
+  },
+  {
+   "id": "piment",
+   "name": "\u03c0MenT",
+   "author": "Timo",
+   "repo": "timomacquis/piMenT-MPC",
+   "kind": "instrument",
+   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+   "summary": "Two-oscillator synthesizer for Akai Force and MPC with editable 24-harmonic waveforms, dual filters with overdrive, and mono, duo, four-voice and stereo unison modes. Includes two envelopes, an LFO, glide and a latching arpeggiator. Free for noncommercial use.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piMenT-MPC/b185732a993d108820c3f1e644ce909788290d75/docs/images/osc.png",
+   "homepage": "https://github.com/timomacquis/piMenT-MPC",
+   "style": "polysynth",
+   "min_os": "3.10.1",
+   "tags": [
+    "additive",
+    "arpeggiator"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "0.3.2",
+     "size": 9847561,
+     "defer": true,
+     "sha256": "001ea1994f497505650345e340cce022de316fd977bca75e5b7bf46050fa1f99",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "piment",
+      "name": "\u03c0MenT",
+      "version": "0.3.2",
+      "kind": "instrument",
+      "uid": "50694d74",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "piment.so",
+      "skin": "Timo - VST - \u03c0MenT",
+      "folder": "portable/Timo - VST - \u03c0MenT",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "Two-oscillator synthesizer with additive waves and a dual overdriven filter for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piMenT-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: attackHandle, attackShapeHandle, backgroundColour, decay1ShapeHandle, decayHandle, decayShapeHandle, delayHandle, envelopeName, envelopeStyle, envelopeType, fillColour, forceCurveShape, forceHideShapeHandles, handleArrowFillColourOnPressed, handleArrowLineColourOnPressed, handleFillColour, handleFillColourOnPressed, handleHeight, handleLineColour, handleLineColourOnPressed, handleLineWidth, handleLineWidthOnPressed, handleShape, handleTextColour, handleTextColourOnPressed, handleWidth, highlightColour, holdHandle, level1Handle, lineColour, lineWidth, releaseHandle, releaseShapeHandle, scaleColour, sustainHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "001ea1994f497505650345e340cce022de316fd977bca75e5b7bf46050fa1f99",
+       "size": 9847561,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.3.2-852053939-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "3fe736ea51863866bfeab32fabb64c080d1854390e993a302c9c04e1c56ff5c6",
+       "size": 9859962,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.3.2-852053939-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piMenT-MPC/releases/download/v0.3.2/piMenT-0.3.2-mpc-sdk.zip",
+       "size": 9901542,
+       "sha256": "b9458fc555846dd2a613d51d60c8895e98746e63f7a48452bc9323574bf35bbe"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.3.2-852053939-mpc-armv7.zip",
+     "date": "2026-12-08",
+     "channel": "stable",
+     "notes": "# \u03c0MenT 0.3.2\n\nEssay\u00e9e et valid\u00e9e sur Akai Force Gen1 (MPC 3.10.1). Nouveaut\u00e9s depuis la 0.1.1 :\n\n- **Nouvelle interface** en quatre pages : OSC / MIX, FILTER / ENV, HARMONICS et PLAY, avec de gros potentiom\u00e8tres et des poign\u00e9es sur les enveloppes\n- **UNISON** : les quatre voix sur une m\u00eame note, d\u00e9saccord\u00e9es et r\u00e9parties en st\u00e9r\u00e9o\n- **211 presets**, INIT en premier puis par ordre alphab\u00e9tique ; 150 viennent de partages d'utilisateurs, [cr\u00e9dit\u00e9s ici](PRESETS.md)\n- **LATCH** bloque aussi les notes sans arp\u00e8ge, pour les drones\n- **Q-Links** : un par potentiom\u00e8tre, sur deux banques\n- **HARMONICS** : une couleur par oscillateur, molette et Q-Links sur la m\u00eame harmonique\n- L'onde change sans craquement pendant une note\n\nLes projets de la 0.1.1 gardent leur son. La Force peut y afficher un autre nom de preset, car l'ordre a chang\u00e9.\n\nGen2 (ARM64) : tests r\u00e9ussis en \u00e9mulation, jamais essay\u00e9 sur appareil.\n\n**Installation :** copier le dossier `Timo - VST - \u03c0MenT` dans `VST2 Plugins`, puis red\u00e9marrer MPC.\n",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/filtre.png is 255500 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/harm1.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/harm2.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/lfo.png is 408744 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/osc1.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0MenT"
+     }
+    },
+    {
+     "version": "0.1.1",
+     "size": 982249,
+     "defer": true,
+     "sha256": "77cb9929c808b9def49b1cb7872ef6733324e711995b0dea76984e388e03ba67",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "piment",
+      "name": "\u03c0MenT",
+      "version": "0.1.1",
+      "kind": "instrument",
+      "uid": "50694d74",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "piment.so",
+      "skin": "Timo - VST - \u03c0MenT",
+      "folder": "portable/Timo - VST - \u03c0MenT",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "Two-oscillator synthesizer with additive waves and a dual overdriven filter for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piMenT-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: attackHandle, attackShapeHandle, backgroundColour, decay1ShapeHandle, decayHandle, decayShapeHandle, delayHandle, envelopeName, envelopeStyle, envelopeType, fillColour, forceCurveShape, forceHideShapeHandles, handleArrowFillColourOnPressed, handleArrowLineColourOnPressed, handleFillColour, handleFillColourOnPressed, handleHeight, handleLineColour, handleLineColourOnPressed, handleLineWidth, handleLineWidthOnPressed, handleShape, handleTextColour, handleTextColourOnPressed, handleWidth, highlightColour, holdHandle, level1Handle, lineColour, lineWidth, releaseHandle, releaseShapeHandle, scaleColour, sustainHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "77cb9929c808b9def49b1cb7872ef6733324e711995b0dea76984e388e03ba67",
+       "size": 982249,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.1.1-851576253-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "a821aeb6fe828dbb92d725a4ca4468633270c49503d70541df1e4185719cdca6",
+       "size": 994036,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.1.1-851576253-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piMenT-MPC/releases/download/v0.1.1/piMenT-0.1.1-mpc-sdk.zip",
+       "size": 1014578,
+       "sha256": "b2c24d20bd0498fa00b2fc2220c31fd49e29412b4ea6c15b9e72bcd7038ec3db"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/piment-0.1.1-851576253-mpc-armv7.zip",
+     "date": "2026-12-08",
+     "channel": "stable",
+     "notes": "# \u03c0MenT 0.1.1\n\nPremi\u00e8re release. Essay\u00e9e et valid\u00e9e sur Akai Force Gen1 (MPC 3.10.1).\n\n- Deux oscillateurs, \u00e9diteur de 24 harmoniques, bruit, double filtre satur\u00e9 LP / BP / HP\n- Modes MONO, DUO et 4 VOICES, glide, arp\u00e8ge avec LATCH\n- Graphes anim\u00e9s des ondes, du filtre, des enveloppes et du LFO\n- 61 presets, INIT compris\n\nCharge affich\u00e9e par la Force pendant les essais de la 0.1.0 : 11 \u00e0 20 %, pics \u00e0 27 % en quatre voix avec arp\u00e8ge (la page Menu affichait 11 %).\n\nGen2 (ARM64) : compil\u00e9, jamais essay\u00e9 sur appareil.\n\n**Installation :** copier le dossier `Timo - VST - \u03c0MenT` dans `VST2 Plugins`, puis red\u00e9marrer MPC.\n",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/line12t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/line6a.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0MenT"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "0.3.2",
+   "latest_beta": null,
+   "updated": "2026-12-08",
+   "added": "2026-12-14",
+   "downloads": 0
+  },
+  {
+   "id": "pitonic",
+   "name": "\u03c0ToniC",
+   "author": "Timo",
+   "repo": "timomacquis/piToniC-MPC",
+   "kind": "instrument",
+   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+   "summary": "8-voice drum machine inspired by microTonic, with synthesis, wavetables, WAV sample playback, live mixer meters, reverb and delay. Including 150 Patternarium drum kits. PolyForm Noncommercial licence.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piToniC-MPC/f5fdec2edc04f746c9c7a8ce4a8f20cdf2cbd36f/docs/images/1.4.0/tone-synth.png",
+   "homepage": "https://github.com/timomacquis/piToniC-MPC",
+   "style": "drum-machine",
+   "min_os": "3.10.1",
+   "tags": [
+    "percussion",
+    "drums"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.4.0",
+     "size": 9222798,
+     "defer": true,
+     "sha256": "e72262e4055a7882830ffc4712bb226591ef44eb3848fe1af9d22eb20c8f8023",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pitonic",
+      "name": "\u03c0ToniC",
+      "version": "1.4.0",
+      "kind": "instrument",
+      "uid": "50695443",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pitonic.so",
+      "skin": "Timo - VST - \u03c0ToniC",
+      "folder": "portable/Timo - VST - \u03c0ToniC",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "A Microtonic-inspired drum machine. \u03c0ToniC features 8 independent drum voices, each combining filtered noise with a morphing oscillator, a scanned wavetable or WAV sample playback. Its sound engine includes pitch modulation, amplitude envelopes, drive, EQ and individual voice controls. Shared stereo reverb and tempo-synced delay complete the engine.",
+      "requires": "",
+      "source_repo": "timomacquis/piToniC-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "e72262e4055a7882830ffc4712bb226591ef44eb3848fe1af9d22eb20c8f8023",
+       "size": 9222798,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "7328d3c631792e3feb950986632fa907bba3de3f065b0c0011889c0dfbf9cd9c",
+       "size": 9246012,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piToniC-MPC/releases/download/v1.4.0/piToniC-1.4.0-mpc-sdk.zip",
+       "size": 9520550,
+       "sha256": "48ec38d755b9f6877abd9fd3f4d47c83cc1b397e7c1abd483b2cd35a16f9f622"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-armv7.zip",
+     "date": "2026-12-08",
+     "channel": "stable",
+     "notes": "# \u03c0ToniC 1.4.0\n\nA new interface, with the same sound. Tested on Akai Force Gen1 (MPC 3.10.1).\n\n## What's new\n\n- Redesigned pages with large knobs and large graphs.\n- The filter, EQ, envelope and effect graphs now follow their settings smoothly. The filter graph shows the resonance.\n- PITCH MODE, FILTER MODE, NOISE ENVELOPE and CHOKE GROUP are now direct buttons, with no menu to open.\n- MIXER faders are more than twice as long, with the meters beside them.\n- New displays: oscillator / noise balance, velocity response, and a meter for the selected voice in CHARACTER.\n- CHARACTER Q-Links follow the order on screen: Osc and Noise velocity now come before Level.\n- Fixed: after switching to WAVETABLE, two PITCH knobs could show the wrong position.\n\nSounds, presets and 1.3 projects are unchanged.\n\n## Installation\n\nSave your project, back up the existing plugin folder outside `VST2 Plugins`, replace the complete folder and restart the device. See [installation instructions](https://github.com/timomacquis/piToniC-MPC/blob/v1.4.0/docs/INSTALLATION.md).\n\nThe package includes ARM32 (Gen1 / Force) and ARM64 (Gen2) builds. Gen2 has not been tested on hardware.\n\n[Downloads and checksums](https://github.com/timomacquis/piToniC-MPC/releases/tag/v1.4.0)\n",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0ToniC"
+     }
+    },
+    {
+     "version": "1.3.1",
+     "size": 2058373,
+     "defer": true,
+     "sha256": "b0c82b77c603394346e400960851a219e8d3ef934d6010f698edb6aaf4c5d2ed",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pitonic",
+      "name": "\u03c0ToniC",
+      "version": "1.3.1",
+      "kind": "instrument",
+      "uid": "50695443",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pitonic.so",
+      "skin": "Timo - VST - \u03c0ToniC",
+      "folder": "portable/Timo - VST - \u03c0ToniC",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "A Microtonic-inspired drum machine. \u03c0ToniC features 8 independent drum voices, each combining filtered noise with a morphing oscillator, a scanned wavetable or WAV sample playback. Its sound engine includes pitch modulation, amplitude envelopes, drive, EQ and individual voice controls. Shared stereo reverb and tempo-synced delay complete the engine.",
+      "requires": "",
+      "source_repo": "timomacquis/piToniC-MPC",
+      "license": "MIT AND LicenseRef-Patternarium",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "b0c82b77c603394346e400960851a219e8d3ef934d6010f698edb6aaf4c5d2ed",
+       "size": 2058373,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "db44ba746a55715ea273b63892a8d3b562734d98e85adf12be513e594103ddfa",
+       "size": 2073506,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piToniC-MPC/releases/download/v1.3.1/piToniC-1.3.1-mpc-sdk.zip",
+       "size": 2301081,
+       "sha256": "fe3b1a07d25dff68bdf8a191cf35356f0664fb951eb72a9509e2caa90939f0da"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-armv7.zip",
+     "date": "2026-12-08",
+     "channel": "stable",
+     "notes": "Compiled SDK package for Akai Force and MPC (ARM32 and ARM64). Distributed under PolyForm Noncommercial 1.0.0. Third-party notices are included. See the repository for installation instructions and manuals.\n\n**Which file should I download?** Install `piToniC-1.3.1-mpc-sdk.zip`. GitHub automatically generates the two **Source code** links from this public documentation repository. Those archives contain the manuals, screenshots and licences only. The audio engine source is private.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 6,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0ToniC"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.4.0",
+   "latest_beta": null,
+   "updated": "2026-12-08",
+   "added": "2026-12-14",
+   "downloads": 6
+  },
+  {
+   "id": "pittoresq",
+   "name": "\u03c0TToresQ",
+   "author": "Timo",
+   "repo": "timomacquis/piTToresQ-MPC",
+   "kind": "instrument",
+   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+   "summary": "Eight-voice drum machine and step sequencer for Akai Force and MPC. Each voice supports synthesis, wavetables or WAV samples. Includes a live mixer, Tidal Verb, Dub Station and 250 Patternarium kits. Free for noncommercial use under PolyForm Noncommercial 1.0.0.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/timomacquis/piTToresQ-MPC/e10bb53275a7e7a0ecf1f996c4c52317129819cf/docs/images/1.1.1/pattern.png",
+   "homepage": "https://github.com/timomacquis/piTToresQ-MPC",
+   "style": "drum-machine",
+   "min_os": "3.10.1",
+   "tags": [
+    "percussion",
+    "drums",
+    "sequencer"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "size": 10945894,
+     "defer": true,
+     "sha256": "6ebbe8f524236af4bd2aff56f63ab74481806ab3e3ae9af55f0d785720fc9b62",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pittoresq",
+      "name": "\u03c0TToresQ",
+      "version": "1.1.1",
+      "kind": "instrument",
+      "uid": "50694159",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pittoresq.so",
+      "skin": "Timo - VST - \u03c0TToresQ",
+      "folder": "portable/Timo - VST - \u03c0TToresQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piTToresQ-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "6ebbe8f524236af4bd2aff56f63ab74481806ab3e3ae9af55f0d785720fc9b62",
+       "size": 10945894,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "a544ac2e4b3a07a47d41ea7bb5c8fdc474ed55a8aa607e857fbb8687156c885c",
+       "size": 10971017,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.1.1/piTToresQ-1.1.1-mpc-sdk.zip",
+       "size": 11481968,
+       "sha256": "3bf6e612dd52f4abdc282469639717eea9fbfdd0c81f366f69a0cd180f897e71"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-armv7.zip",
+     "date": "2026-12-08",
+     "channel": "stable",
+     "notes": "# \u03c0TToresQ 1.1.1\n\n## Fran\u00e7ais\n\nNouvelle interface, m\u00eame son. Essay\u00e9e sur Akai Force Gen1 (MPC 3.10.1).\n\n- Sept pages redessin\u00e9es : grands potentiom\u00e8tres et grands graphes qui suivent les r\u00e9glages en continu. Le graphe du filtre montre la r\u00e9sonance.\n- PATTERN : 16 grands pas align\u00e9s sous la grille, par groupes de quatre.\n- BANK : liaisons entre motifs dessin\u00e9es, voyant orange sur le motif qui joue, cadre orange clignotant sur le suivant.\n- Une cha\u00eene de motifs va jusqu'au bout, m\u00eame si la s\u00e9quence de la Force boucle avant.\n- Choisir un motif de la cha\u00eene en cours pour l'\u00e9diter ne le met plus en attente.\n- Hauteur, filtre, enveloppe du bruit et choke : boutons directs, sans menu.\n- MIXER : faders plus longs, vum\u00e8tres \u00e0 c\u00f4t\u00e9.\n- Q-Links de CHARACTER dans l'ordre de l'\u00e9cran : Osc et Noise Velocity passent avant Level.\n- Corrig\u00e9 : la grille suit un pas modifi\u00e9 quand la piste utilise ROTATE. \u00c0 l'arr\u00eat, BANK indique le bon motif.\n\nLes sons, les presets et les projets 1.0 sont conserv\u00e9s.\n\n## English\n\nA new interface, with the same sound. Tested on Akai Force Gen1 (MPC 3.10.1).\n\n- Seven redesigned pages, with large knobs and large graphs that follow their settings smoothly. The filter graph shows the resonance.\n- PATTERN: 16 large steps lined up under the grid, in groups of four.\n- BANK: links drawn between patterns, an orange light on the playing pattern and a flashing orange frame on the next one.\n- A pattern chain plays to its end, even if the Force sequence loops sooner.\n- Choosing a pattern of the current chain to edit it no longer queues it.\n- Pitch, filter, noise envelope and choke modes are direct buttons, with no menu to open.\n- MIXER: longer faders, with the meters beside them.\n- CHARACTER Q-Links follow the order on screen: Osc and Noise Velocity come before Level.\n- Fixed: the grid follows an edited step when the track uses ROTATE. When stopped, BANK shows the right pattern.\n\nSounds, presets and 1.0 projects are kept.\n\nThe ZIP contains the Gen1 and Gen2 builds. Gen2 has not been tested on hardware.\n\n[Installation](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/INSTALLATION.md) \u00b7 [Mode d\u2019emploi FR](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/MODE-EMPLOI.md) \u00b7 [User manual EN](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/MANUAL.md)\n",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0TToresQ"
+     }
+    },
+    {
+     "version": "1.0.1",
+     "size": 2505767,
+     "defer": true,
+     "sha256": "69b70de0a10e2ff75f517a91aaef02339dc101e4345ece08b56a4ac4a8f88fc0",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pittoresq",
+      "name": "\u03c0TToresQ",
+      "version": "1.0.1",
+      "kind": "instrument",
+      "uid": "50694159",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pittoresq.so",
+      "skin": "Timo - VST - \u03c0TToresQ",
+      "folder": "portable/Timo - VST - \u03c0TToresQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piTToresQ-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "69b70de0a10e2ff75f517a91aaef02339dc101e4345ece08b56a4ac4a8f88fc0",
+       "size": 2505767,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "e471937f2516e4dd6ad5461879b216a212e82278542eb592c2735483519e7230",
+       "size": 2521799,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.1/piTToresQ-1.0.1-mpc-sdk.zip",
+       "size": 2978680,
+       "sha256": "2c3d4e02ed893303c250be5afcbd28f1a1bb7e552d5cc1dae64726d5d2674702"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-armv7.zip",
+     "date": "2026-12-07",
+     "channel": "stable",
+     "notes": "Consistent knob size and alignment across the native interface.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0TToresQ"
+     }
+    },
+    {
+     "version": "1.0.0",
+     "size": 2535808,
+     "defer": true,
+     "sha256": "9563357abcae2c26d5be489016d5232ac26fcb27474a492a8b02059c3a30a658",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pittoresq",
+      "name": "\u03c0TToresQ",
+      "version": "1.0.0",
+      "kind": "instrument",
+      "uid": "50694159",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pittoresq.so",
+      "skin": "Timo - VST - \u03c0TToresQ",
+      "folder": "portable/Timo - VST - \u03c0TToresQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piTToresQ-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "9563357abcae2c26d5be489016d5232ac26fcb27474a492a8b02059c3a30a658",
+       "size": 2535808,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "fd1b1b5f7fd6d04f65d9bb9ebe58ba1abf88d6a07ffde2861445e3168fa78db9",
+       "size": 2551838,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-mpc-sdk.zip",
+       "size": 3008633,
+       "sha256": "a4852742375475fbc8b665ea101c12f00638f011fcb8f84153bd330099088e83"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-armv7.zip",
+     "date": "2026-12-06",
+     "channel": "stable",
+     "notes": "![\u03c0TToresQ \u2014 8-voice drum machine with pattern sequencer](docs/images/cover.png)\r\n\r\n**An 8-voice drum machine with its own pattern sequencer, for Akai Force and MPC.** Each voice combines a morphing\r\noscillator or a wavetable with filtered noise, a pitch envelope, drive, EQ and its own sends to a shared reverb and delay.\r\n\r\n\u03c0TToresQ is built around **[Patternarium](https://soniccharge.com/patternarium)**, the generative kit library: **250 Patternarium kits** are included in the\r\nPRESET menu, with their twelve patterns each, and **IMPORT KIT** opens any other Patternarium kit (`.mtpreset`) with\r\nits sounds **and** its patterns.\r\n\r\n## Specifications\r\n\r\n- **BANK**: patterns A\u2013L, chains, STEP RATE, SWING, FILL RATE, MASTER, **IMPORT KIT** (`.mtpreset`).\r\n- **PATTERN**: the 8 tracks at a glance, in their order of play, and the 16 steps of the selected track\r\n  (TRIG / ACCENT / FILL). Independent tracks: LENGTH, DIVISION (incl. \u00ab 1 BAR / n \u00bb), ROTATE, AUTO ROT, SHIFT,\r\n  VELOCITY, PROBABILITY, HUMANIZE, PLAYHEAD (FWD / REV / PEND1 / PEND2 / URN). **SELECT** a step to set its own\r\n  VELOCITY, PROBABILITY, NUDGE and CONDITION (1:2 \u2026 4:4, 1ST, NOT 1ST).\r\n- **250 Patternarium presets** (generation G29) in the PRESET menu (sounds and patterns).\r\n- **MIXER**: one strip per voice with its meter, fader, REV / DEL sends, PAN and mute / solo; DELAY and REVERB\r\n  returns and MASTER with stereo meters.\r\n- **TONE, NOISE, CHARACTER**: the sound of each voice (SYNTH or WAVETABLE source, two complete sounds A / B, ALTER,\r\n  RAND VOICE). **EFFECTS**: Tidal Verb reverb and Dub Station delay.\r\n- One colour per track, on every page.\r\n- VST2 SDK package for Akai Force and MPC. Gen1 (ARM32) installed on Force. Gen2 (ARM64) included and awaiting hardware validation.\r\n- [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.0.0/LICENSE).\r\n\r\n[English user manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-user-manual-en.pdf)\r\n",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0TToresQ"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.1",
+   "latest_beta": null,
+   "updated": "2026-12-08",
+   "added": "2026-12-14",
+   "downloads": 0
   }
  ]
 }
