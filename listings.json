@@ -25,202 +25,6 @@
    ]
   },
   {
-   "id": "cristobaldion-436c-comp",
-   "name": "436C Comp",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/introducing-436c-comp-the-poor-mans-fairchild-now-on-your-mpc/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-436c-comp.png",
-   "summary": "A stereo variable-mu tube compressor inspired by a 1950s feedback compressor amplifier: a very soft knee and a ratio that rises from about 2:1 to 4:1 as you push it, with a touch of tube colour. Adds attack, a side-chain filter and M/S processing. Levels vocals, glues a drum bus or squashes a parallel send.",
-   "style": "dynamics",
-   "tags": [
-    "compressor",
-    "tube",
-    "variable-mu",
-    "vintage",
-    "mixing"
-   ]
-  },
-  {
-   "id": "cristobaldion-fusion",
-   "name": "Fusion",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-fusion.png",
-   "summary": "An analog console channel strip in one insert: a bus-compressor model fitted to measurements of a 1991 console bus compressor, and a four-band console EQ with high- and low-pass filters derived from published circuit drawings, in either order. Zero latency, and a silent track costs almost no CPU, so it is made for use on many tracks at once.",
-   "style": "mixing",
-   "tags": [
-    "channel-strip",
-    "compressor",
-    "eq",
-    "console",
-    "analog"
-   ]
-  },
-  {
-   "id": "cristobaldion-g-force-384",
-   "name": "G-Force 384",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-g-force-384.png",
-   "summary": "A stereo bus compressor whose behaviour is a model fitted to published control-voltage measurements of a 1991 console bus compressor at 90 settings, not tuned by ear. Linked stereo feedback detection, two-capacitor AUTO release, native or 2x processing, and no hidden limiter or clipper: make-up is off, a loudness match or a peak maximizer.",
-   "style": "dynamics",
-   "tags": [
-    "compressor",
-    "bus-compressor",
-    "glue",
-    "console",
-    "mixing",
-    "mastering"
-   ]
-  },
-  {
-   "id": "cristobaldion-gamma-specter-equalizer",
-   "name": "Gamma Specter Equalizer",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/gamma-specter-equalizer-a-master-bus-eq-with-visualizationfree/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-gamma-specter-equalizer.png",
-   "summary": "A mastering EQ with a live picture of the tonal balance: the display is tilted 4.5 dB per octave, so a well-balanced master draws a flat line. Low and high cuts, two shelves and two bells, each with its own IN button. An ANALOG engine derived from a console EQ circuit and a DIGITAL engine fitted to it give a true A/B of the same moves.",
-   "style": "mixing",
-   "tags": [
-    "eq",
-    "mastering",
-    "analyzer",
-    "tonal-balance"
-   ]
-  },
-  {
-   "id": "cristobaldion-gold-tube",
-   "name": "Gold Tube",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/introducing-gold-tube-pure-vacuum-tube-glow-for-your-mpc/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-gold-tube.png",
-   "summary": "A vacuum tube saturator and exciter. One big DRIVE knob goes from a touch of warmth to glowing saturation, and the tube behind the grille lights up the harder you hit it. FLAIR adds an airy presence lift for vocals, and a built-in tube de-esser keeps the sibilance in check.",
-   "style": "distortion",
-   "tags": [
-    "tube",
-    "saturation",
-    "exciter",
-    "vocal"
-   ]
-  },
-  {
-   "id": "cristobaldion-lofi-to-hifi-beat-tape",
-   "name": "LoFi-to-HiFi Beat-Tape",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/lofi-to-hifi-beat-tape-emulation-of-legendary-tape-decks-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fc13f14918796fa1e4df6e94dbe0481cd9406323/cristobaldion-lofi-to-hifi-beat-tape.png",
-   "summary": "Three tape machines measured with test tones, on one selector from lo-fi to hi-fi: a consumer cassette deck, a reference Japanese cassette deck and a legendary reel-to-reel. Each keeps its measured response, saturation, wow and flutter; you set the drive into the tape. Level-matched, optional 4x oversampling, turning reels on screen.",
-   "style": "saturation",
-   "tags": [
-    "tape",
-    "lo-fi",
-    "cassette",
-    "reel-to-reel",
-    "wow-flutter",
-    "analog"
-   ]
-  },
-  {
-   "id": "cristobaldion-model-1081-eq",
-   "name": "Model 1081 EQ",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/model-1081-eq-a-circuit-derived-console-eq-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fc13f14918796fa1e4df6e94dbe0481cd9406323/cristobaldion-model-1081-eq.png",
-   "summary": "A four-band console EQ with high- and low-pass filters, computed from a circuit model of published reissue drawings of a classic British console module with inductor presence bands. Every band, filter and switch of the drawings is in the model, with a round VU meter on a console-style panel. It stops computing on silence.",
-   "style": "mixing",
-   "tags": [
-    "eq",
-    "console",
-    "analog",
-    "circuit-modeling"
-   ]
-  },
-  {
-   "id": "cristobaldion-mpc-ds",
-   "name": "MPC-DS",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/mpc-ds-a-clean-multipurpose-de-esser-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-mpc-ds.png",
-   "summary": "A multipurpose de-esser for vocals, hi-hats, cymbals, overheads or a whole mix. Always 2x oversampled, stereo linked, 0.2 ms look-ahead, shelf or bell cut, a live response graph with detector and gain-reduction meters, and Delta listen to hear exactly what is removed.",
-   "style": "dynamics",
-   "tags": [
-    "de-esser",
-    "vocal",
-    "mixing"
-   ]
-  },
-  {
-   "id": "cristobaldion-mpl-1",
-   "name": "MPL-1",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-mpl-1.png",
-   "summary": "A clean look-ahead brickwall limiter that gets loud without the sound of a limiter working: always 2x oversampled, smooth gain changes, dual-stage release, bass hold and a true-peak stage. An early-digital display with bar meters and a LOUDNESS MATCH mode lets you hear what the limiting does at the same loudness.",
-   "style": "mixing",
-   "tags": [
-    "limiter",
-    "mastering",
-    "loudness",
-    "true-peak"
-   ]
-  },
-  {
-   "id": "cristobaldion-space-time-continuum",
-   "name": "Space-Time Continuum",
-   "author": "Chris (Cristobal) Dion",
-   "kind": "effect",
-   "source": "closed",
-   "price": "Free",
-   "shop_url": "https://www.cristobaldion.com/space-time-continuum-a-high-definition-reverb-for-the-mpc-free/",
-   "homepage": "https://www.cristobaldion.com",
-   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-space-time-continuum.png",
-   "summary": "A high-definition stereo algorithmic reverb, smooth and dense with no metallic ringing or grainy tail. A 16-line feedback delay network with low, mid and high decay times, early reflections calculated from a real room shape, very subtle modulation, and five algorithms, each with its own structure.",
-   "style": "reverb",
-   "tags": [
-    "algorithmic",
-    "fdn",
-    "room",
-    "hall",
-    "plate"
-   ]
-  },
-  {
    "id": "demo-free-listing",
    "name": "Demo Free Listing",
    "author": "Example Audio",
@@ -2215,6 +2019,29 @@
     "drums",
     "percussion"
    ]
+  },
+  {
+   "id": "ruminantaudioworks-laforge",
+   "name": "LaForge",
+   "author": "Ruminant Audio Works",
+   "kind": "effect",
+   "source": "closed",
+   "price": "\u00a315 launch price",
+   "shop_url": "https://mpc.ruminantaudioworks.com/laforge/",
+   "homepage": "https://mpc.ruminantaudioworks.com/",
+   "screenshot": "https://mpc.ruminantaudioworks.com/assets/laforge-mpc.png",
+   "summary": "Mastering limiter from TayPE for standalone MPC. Lift brings out quieter detail between peaks. Compare input and output LUFS, and use Quality for true-peak limiting. Gen 1 and Gen 2, MPC OS 3.10.1+. Try free for 14 days. One licence includes VST2 and VST3 for Mac and Windows.",
+   "style": "dynamics",
+   "tags": [
+    "limiter",
+    "loudness",
+    "mastering",
+    "true-peak"
+   ],
+   "support": {
+    "contact": "https://mpc.ruminantaudioworks.com/#community",
+    "response_days": 7
+   }
   },
   {
    "id": "ruminantaudioworks-vintage-vocoder",

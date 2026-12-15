@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T11:24:46Z",
+ "generated": "2026-12-15T12:53:16Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -22,9 +22,879 @@
  },
  "plugins": [
   {
+   "id": "cristobaldion-436c-comp",
+   "name": "436C Comp",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/436c-comp-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A stereo variable-mu tube compressor inspired by a 1950s feedback compressor amplifier: a very soft knee and a ratio that rises from about 2:1 to 4:1 as you push it, with a touch of tube colour. Adds attack, a side-chain filter and M/S processing. Levels vocals, glues a drum bus or squashes a parallel send.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-436c-comp.png",
+   "homepage": "https://www.cristobaldion.com/introducing-436c-comp-the-poor-mans-fairchild-now-on-your-mpc/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "compressor",
+    "tube",
+    "variable-mu",
+    "vintage",
+    "mixing"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "2.2.2",
+     "size": 2814737,
+     "defer": true,
+     "sha256": "ad8b8f768d923b652fdeb4c76d69d39fdacdb9c4ce8f870487055f560ceb6c97",
+     "param_compat": 2,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-436c-comp",
+      "name": "436C Comp",
+      "version": "2.2.2",
+      "kind": "effect",
+      "uid": "43686d48",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/436c-comp-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - 436C Comp",
+      "folder": "portable/Chris (Cristobal) Dion - VST - 436C Comp",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 2,
+      "about": "Stereo variable-mu feedback compressor built on the Altec 436C circuit (6BC8 push-pull gain cell, delay-bias detector, threshold sets the ratio), always 2x oversampled, with VU meter, Clean/Dirty character, program-dependent release, side-chain filter and M/S.",
+      "requires": "",
+      "source_repo": "cristobaldion/436c-comp-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ad8b8f768d923b652fdeb4c76d69d39fdacdb9c4ce8f870487055f560ceb6c97",
+       "size": 2814737,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-436c-comp-2.2.2-880887239-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "e940554e821ae4dc10fce8c8a222e6b578c1986f37813e71a6c6158c1c1cbeb6",
+       "size": 2820978,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-436c-comp-2.2.2-880887239-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/436c-comp-mpc/releases/download/v2.2.2/436c-comp-2.2.2-mpc-sdk.zip",
+       "size": 3015338,
+       "sha256": "ba467904e5e8cfb968ef4e3689e3ecc86c9a926344f87c66d683f8b2aef9bb5f"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-436c-comp-2.2.2-880887239-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "436C Comp 2.2.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo variable-mu tube compressor built on the 436C circuit: Clean/Dirty character, 436C/Program release, VOLUME as input gain. 2.2.2 (2026-12-08): stops working on silence within seconds after heavy gain reduction; sound unchanged bit for bit. 2.2.1: smooth VU needle and a screen half as heavy. MPC X CPU: about 3.6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `436c-comp-2.2.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/introducing-436c-comp-the-poor-mans-fairchild-now-on-your-mpc/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - 436C Comp"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "2.2.2",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-apex",
+   "name": "APEX",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/apex-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Stereo parallel harmonic exciter built from the schematics of a classic 1980s studio rack exciter and calibrated to its service manual's curves. Tune, Peaking, Null Fill, Harmonics, Timbre and Mix bring parts forward without just making them louder. ECO 2x, Clean 4x or Pristine 8x, all with ADAA, picked per MPC from measured aliasing and CPU.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/768107a8a0e0355d8db078aea40cc8ad153aeda0/cristobaldion-apex.png",
+   "homepage": "https://www.cristobaldion.com/apex-a-stereo-harmonic-exciter-for-the-mpc-free/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "exciter",
+    "air",
+    "brighten",
+    "saturation",
+    "circuit-modeling",
+    "stereo",
+    "oversampled",
+    "vintage"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "size": 1974315,
+     "defer": true,
+     "sha256": "c7c679faa97da8e86cb5387bbee4bfd4391432f696da8247ea2e7c9e9629ee9f",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-apex",
+      "name": "APEX",
+      "version": "1.1.1",
+      "kind": "effect",
+      "uid": "43654673",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/apex-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - APEX",
+      "folder": "portable/Chris (Cristobal) Dion - VST - APEX",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Stereo parallel harmonic exciter with ECO 2x, Clean 4x and Pristine 8x quality",
+      "requires": "",
+      "source_repo": "cristobaldion/apex-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "c7c679faa97da8e86cb5387bbee4bfd4391432f696da8247ea2e7c9e9629ee9f",
+       "size": 1974315,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-apex-1.1.1-882018538-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "9260089cedd569beee463e99430dba628b60abe0e3a4d7ab46dfd286e218173e",
+       "size": 1981899,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-apex-1.1.1-882018538-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/apex-mpc/releases/download/v1.1.1/apex-1.1.1-mpc-sdk.zip",
+       "size": 2054884,
+       "sha256": "dfdf17bdbacd89e7fac2302a8b90032145e0e82e160e96deeb76202b44eac725"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-apex-1.1.1-882018538-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "APEX 1.1.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo parallel harmonic exciter built from the schematics of a classic 1980s rack exciter and calibrated to its service manual: Tune, Peaking, Null Fill, Harmonics, Timbre, Mix, NR Mode A/B. Quality ECO 2x / Clean 4x / Pristine 8x, ADAA in every mode, 40 samples of latency. 1.1.1 (2026-12-14): now under Chris (Cristobal) Dion, Quality and the MPC's screen always match what plays, MPC XL Q-Links, lighter knobs; sound unchanged. MPC X CPU: about 7 % per instance (ECO, its default there).\n\nInstall it with Open MPC's Plugin Manager, or unzip `apex-1.1.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/apex-a-stereo-harmonic-exciter-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - APEX"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.1",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-fusion",
+   "name": "Fusion",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/fusion-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "An analog console channel strip in one insert: a bus-compressor model fitted to measurements of a 1991 console bus compressor, and a four-band console EQ with high- and low-pass filters derived from published circuit drawings, in either order. Zero latency, and a silent track costs almost no CPU, so it is made for use on many tracks at once.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-fusion.png",
+   "homepage": "https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "channel-strip",
+    "compressor",
+    "eq",
+    "console",
+    "analog"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.3",
+     "size": 2059244,
+     "defer": true,
+     "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-fusion",
+      "name": "Fusion",
+      "version": "1.0.3",
+      "kind": "effect",
+      "uid": "434c7539",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/fusion-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Fusion",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Fusion",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Fusion - Analog Console Strip: the G-Force 384 bus-compressor model (native rate, attack, release, optional Auto Gain) and the circuit-derived four-band console EQ of Model 1081 EQ, in either order, with filters, level, pan and a stereo LED meter, on one page. Zero latency.",
+      "requires": "",
+      "source_repo": "cristobaldion/fusion-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
+       "size": 2059244,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "fdafec5e3e0bfc39f0451cf12617dcd47180d14169ef8d90152fe4fcdb53f8b0",
+       "size": 2064882,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/fusion-mpc/releases/download/v1.0.3/fusion-1.0.3-mpc-sdk.zip",
+       "size": 2895278,
+       "sha256": "fccc0e4d3413157f834943986f6cd3fb4a27f915cb94211ed9d3a64ab1af948c"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Fusion 1.0.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nAnalog console strip: the G-Force 384 bus compressor and the Model 1081 EQ in either order (ORDER switch). 1.0.3 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.2: waits for the compressor to recover fully before stopping on silence. MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `fusion-1.0.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Fusion"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.3",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-g-force-384",
+   "name": "G-Force 384",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/g-force-384-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A stereo bus compressor whose behaviour is a model fitted to published control-voltage measurements of a 1991 console bus compressor at 90 settings, not tuned by ear. Linked stereo feedback detection, two-capacitor AUTO release, native or 2x processing, and no hidden limiter or clipper: make-up is off, a loudness match or a peak maximizer.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-g-force-384.png",
+   "homepage": "https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "compressor",
+    "bus-compressor",
+    "glue",
+    "console",
+    "mixing",
+    "mastering"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.2",
+     "size": 1934785,
+     "defer": true,
+     "sha256": "2cbeb62ba7bee00ef8b47d52a5fe7e0de22afd7128a6bccf96fdf699bae11924",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-g-force-384",
+      "name": "G-Force 384",
+      "version": "1.1.2",
+      "kind": "effect",
+      "uid": "434b7071",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/g-force-384-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - G-Force 384",
+      "folder": "portable/Chris (Cristobal) Dion - VST - G-Force 384",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "G-Force - Model 384 Bus Compressor: a stereo bus compressor modelled on measured control-voltage data from a 1991 console bus compressor. Native or 2x processing, VU gain-reduction meter.",
+      "requires": "",
+      "source_repo": "cristobaldion/g-force-384-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "2cbeb62ba7bee00ef8b47d52a5fe7e0de22afd7128a6bccf96fdf699bae11924",
+       "size": 1934785,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-g-force-384-1.1.2-880889699-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "8095b771bf358090b3577b4c209ba950d8153f93bf1977853a8d4f588c1392b5",
+       "size": 1939702,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-g-force-384-1.1.2-880889699-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/g-force-384-mpc/releases/download/v1.1.2/g-force-384-1.1.2-mpc-sdk.zip",
+       "size": 2021038,
+       "sha256": "faf42c8d548d29cd77421738adc5ad5fae3d073faa8227e702d4211233dd7408"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-g-force-384-1.1.2-880889699-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "G-Force 384 1.1.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo bus compressor modelled on measured data of a 1991 console bus compressor, with a Maximize mode. 1.1.2 (2026-12-08): about 30 % less CPU at the default settings, and it stops working within seconds on silence even after heavy compression; sound unchanged. MPC X CPU: about 1.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `g-force-384-1.1.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - G-Force 384"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.2",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-gamma-specter-equalizer",
+   "name": "Gamma Specter Equalizer",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/gamma-specter-equalizer-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A mastering EQ with a live picture of the tonal balance: the display is tilted 4.5 dB per octave, so a well-balanced master draws a flat line. Low and high cuts, two shelves and two bells, each with its own IN button. An ANALOG engine derived from a console EQ circuit and a DIGITAL engine fitted to it give a true A/B of the same moves.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-gamma-specter-equalizer.png",
+   "homepage": "https://www.cristobaldion.com/gamma-specter-equalizer-a-master-bus-eq-with-visualizationfree/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "eq",
+    "mastering",
+    "analyzer",
+    "tonal-balance"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.4.1",
+     "size": 2228876,
+     "defer": true,
+     "sha256": "04c1b955be3fa5a3d1c7433e11d79e95e9668cc34a7390cc514b6dd22ee1852b",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-gamma-specter-equalizer",
+      "name": "Gamma Specter Equalizer",
+      "version": "1.4.1",
+      "kind": "effect",
+      "uid": "43313970",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/gamma-specter-equalizer-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Gamma Specter Equalizer",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Gamma Specter Equalizer",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Master Bus Equalizer with two engines, ANALOG (a circuit-derived four-band console EQ with HP/LP filters) and DIGITAL (a clean double-precision equivalent): low cut, low shelf, two bells, high shelf and high cut, each with its own IN, zero latency, and a smooth tonal-balance display of its output.",
+      "requires": "",
+      "source_repo": "cristobaldion/gamma-specter-equalizer-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "04c1b955be3fa5a3d1c7433e11d79e95e9668cc34a7390cc514b6dd22ee1852b",
+       "size": 2228876,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gamma-specter-equalizer-1.4.1-880891033-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "8a5fd91e91d9906267123df1b7c16302f1ca6cd77c626c40151fa1b72cbb9d66",
+       "size": 2242396,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gamma-specter-equalizer-1.4.1-880891033-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/gamma-specter-equalizer-mpc/releases/download/v1.4.1/gamma-specter-equalizer-1.4.1-mpc-sdk.zip",
+       "size": 3235111,
+       "sha256": "2c39155c1c49e3ea959246b80d47cd462d44cb488b731948d66ee75cf4431c35"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gamma-specter-equalizer-1.4.1-880891033-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Gamma Specter Equalizer 1.4.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nMastering EQ for the master bus with two engines, ANALOG (the Model 1081 EQ circuit) and DIGITAL (clean filters fitted to the same curves), on one panel, with a live picture of the tonal balance. 1.4.1 (2026-12-03): stops working on silence, and the display's long-term curve holds during silence. MPC X CPU: about 5.9 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `gamma-specter-equalizer-1.4.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/gamma-specter-equalizer-a-master-bus-eq-with-visualizationfree/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Gamma Specter Equalizer"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.4.1",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-gold-tube",
+   "name": "Gold Tube",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/gold-tube-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A vacuum tube saturator and exciter. One big DRIVE knob goes from a touch of warmth to glowing saturation, and the tube behind the grille lights up the harder you hit it. FLAIR adds an airy presence lift for vocals, and a built-in tube de-esser keeps the sibilance in check.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-gold-tube.png",
+   "homepage": "https://www.cristobaldion.com/introducing-gold-tube-pure-vacuum-tube-glow-for-your-mpc/",
+   "style": "distortion",
+   "min_os": "3.10.1",
+   "tags": [
+    "tube",
+    "saturation",
+    "exciter",
+    "vocal"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "2.1.3",
+     "size": 3291234,
+     "defer": true,
+     "sha256": "9a8c8521dcab7959c825d60a09ad629a796d7a050eaf9ff64608c5d9ee58605a",
+     "param_compat": 2,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-gold-tube",
+      "name": "Gold Tube",
+      "version": "2.1.3",
+      "kind": "effect",
+      "uid": "434c366b",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/gold-tube-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Gold Tube",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Gold Tube",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 2,
+      "about": "Stereo vacuum-tube saturator and exciter with an inductor-style FLAIR presence bell, Beauty and Beast tube engines and a tube de-esser, 2x oversampled.",
+      "requires": "",
+      "source_repo": "cristobaldion/gold-tube-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "9a8c8521dcab7959c825d60a09ad629a796d7a050eaf9ff64608c5d9ee58605a",
+       "size": 3291234,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gold-tube-2.1.3-880892264-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "257089b45da2e409cfd5f2a38387f7e0a0be70fd7d713b140fef9fc1b93fe6b6",
+       "size": 3298825,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gold-tube-2.1.3-880892264-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/gold-tube-mpc/releases/download/v2.1.3/gold-tube-2.1.3-mpc-sdk.zip",
+       "size": 3389067,
+       "sha256": "d3765680c1a20c07b99c563a81362a382a542836d9bc148bafb4293e161a2153"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-gold-tube-2.1.3-880892264-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Gold Tube 2.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nVacuum tube saturator and exciter with two engines, BEAUTY and BEAST, plus FLAIR presence and a de-esser. 2.1.3 (2026-12-08): screen about half as heavy (opens sooner), sound unchanged. 2.1.2: both engines at 4x oversampling with anti-aliasing on the whole tube curve. MPC X CPU: about 7.2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `gold-tube-2.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/introducing-gold-tube-pure-vacuum-tube-glow-for-your-mpc/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Gold Tube"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "2.1.3",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-lofi-to-hifi-beat-tape",
+   "name": "LoFi-to-HiFi Beat-Tape",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/lofi-to-hifi-beat-tape-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Three tape machines measured with test tones, on one selector from lo-fi to hi-fi: a consumer cassette deck, a reference Japanese cassette deck and a legendary reel-to-reel. Each keeps its measured response, saturation, wow and flutter; you set the drive into the tape. Level-matched, optional 4x oversampling, turning reels on screen.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fc13f14918796fa1e4df6e94dbe0481cd9406323/cristobaldion-lofi-to-hifi-beat-tape.png",
+   "homepage": "https://www.cristobaldion.com/lofi-to-hifi-beat-tape-emulation-of-legendary-tape-decks-for-the-mpc-free/",
+   "style": "lofi-tape",
+   "min_os": "3.10.1",
+   "tags": [
+    "tape",
+    "lo-fi",
+    "cassette",
+    "reel-to-reel",
+    "wow-flutter",
+    "analog"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.2",
+     "size": 1824616,
+     "defer": true,
+     "sha256": "db0ec5c731fe833b1e122cc7c8c4d488266a8c35276cc66b77f83c27a45f3c60",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-lofi-to-hifi-beat-tape",
+      "name": "LoFi-to-HiFi Beat-Tape",
+      "version": "1.1.2",
+      "kind": "effect",
+      "uid": "4352636b",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/lofi-to-hifi-beat-tape-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - LoFi-to-HiFi Beat-Tape",
+      "folder": "portable/Chris (Cristobal) Dion - VST - LoFi-to-HiFi Beat-Tape",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LoFi-to-HiFi Beat-Tape: three tape machines measured with test tones, on one selector from lo-fi to hi-fi (consumer cassette deck, reference Japanese cassette deck, legendary reel-to-reel). Tape, Drive, Volume.",
+      "requires": "",
+      "source_repo": "cristobaldion/lofi-to-hifi-beat-tape-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "db0ec5c731fe833b1e122cc7c8c4d488266a8c35276cc66b77f83c27a45f3c60",
+       "size": 1824616,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-lofi-to-hifi-beat-tape-1.1.2-880898568-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "e62f44c75ad38a5678e5f65c60a68c17d014eabb3dc2f81c08899fdc665150c8",
+       "size": 1833855,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-lofi-to-hifi-beat-tape-1.1.2-880898568-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/lofi-to-hifi-beat-tape-mpc/releases/download/v1.1.2/lofi-to-hifi-beat-tape-1.1.2-mpc-sdk.zip",
+       "size": 1913678,
+       "sha256": "3d9d932eb5a49f9c4c129f1ca3ee78ec68823156e21cbda6db8653ece7bb5490"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-lofi-to-hifi-beat-tape-1.1.2-880898568-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "LoFi-to-HiFi Beat-Tape 1.1.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nTape effect with three machines from lo-fi to hi-fi (Consumer Cassette Deck, Reference Japanese Tape Deck, Reel-to-Reel), Drive and Volume, turning hubs and tape counter. 1.1.2 (2026-12-08): about 7 % less CPU, sound unchanged bit for bit. 1.1.1: anti-aliased tape saturation (2X now about as clean as the old 4X). MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `lofi-to-hifi-beat-tape-1.1.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/lofi-to-hifi-beat-tape-emulation-of-legendary-tape-decks-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - LoFi-to-HiFi Beat-Tape"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.2",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
    "id": "mewdyfx",
    "name": "MewdyFX",
-   "author": "MewdyFX",
+   "author": "FMooP",
    "repo": "Fmoop/MewdyFX",
    "kind": "effect",
    "license": "LicenseRef-Freeware",
@@ -119,7 +989,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 14,
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -158,7 +1028,376 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-14",
-   "downloads": 14
+   "downloads": 16
+  },
+  {
+   "id": "cristobaldion-model-1081-eq",
+   "name": "Model 1081 EQ",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/model-1081-eq-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A four-band console EQ with high- and low-pass filters, computed from a circuit model of published reissue drawings of a classic British console module with inductor presence bands. Every band, filter and switch of the drawings is in the model, with a round VU meter on a console-style panel. It stops computing on silence.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fc13f14918796fa1e4df6e94dbe0481cd9406323/cristobaldion-model-1081-eq.png",
+   "homepage": "https://www.cristobaldion.com/model-1081-eq-a-circuit-derived-console-eq-for-the-mpc-free/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "eq",
+    "console",
+    "analog",
+    "circuit-modeling"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.2",
+     "size": 2047660,
+     "defer": true,
+     "sha256": "3742e336e780e679538bf3d6adf96f59008a3c727885ac89378ec1306874c861",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-model-1081-eq",
+      "name": "Model 1081 EQ",
+      "version": "1.0.2",
+      "kind": "effect",
+      "uid": "4379724e",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/model-1081-eq-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Model 1081 EQ",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Model 1081 EQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Circuit-derived four-band EQ with HP/LP filters, modelled on published reissue drawings of a classic British console EQ. Not an exact emulation.",
+      "requires": "",
+      "source_repo": "cristobaldion/model-1081-eq-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "3742e336e780e679538bf3d6adf96f59008a3c727885ac89378ec1306874c861",
+       "size": 2047660,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-model-1081-eq-1.0.2-880897575-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "598783457857b843f34ed79c2e78957e27369e186029406bf378747b225acc7f",
+       "size": 2063937,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-model-1081-eq-1.0.2-880897575-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/model-1081-eq-mpc/releases/download/v1.0.2/model-1081-eq-1.0.2-mpc-sdk.zip",
+       "size": 2879656,
+       "sha256": "1cec2020ac4bccf53cac354f831ab4c8ec63e7e9c6da87c109c85e215278c76b"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-model-1081-eq-1.0.2-880897575-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Model 1081 EQ 1.0.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nCircuit-derived four-band console EQ with high-pass and low-pass filters (from the reissue drawings, not an exact emulation), navy-and-yellow panel with a round VU meter. 1.0.2 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.1: stops working on silence. MPC X CPU: about 3.8 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `model-1081-eq-1.0.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/model-1081-eq-a-circuit-derived-console-eq-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Model 1081 EQ"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.2",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-mpc-ds",
+   "name": "MPC-DS",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/mpc-ds-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A multipurpose de-esser for vocals, hi-hats, cymbals, overheads or a whole mix. Always 2x oversampled, stereo linked, 0.2 ms look-ahead, shelf or bell cut, a live response graph with detector and gain-reduction meters, and Delta listen to hear exactly what is removed.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-mpc-ds.png",
+   "homepage": "https://www.cristobaldion.com/mpc-ds-a-clean-multipurpose-de-esser-for-the-mpc-free/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "de-esser",
+    "vocal",
+    "mixing"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.2.2",
+     "size": 4852721,
+     "defer": true,
+     "sha256": "a875a4e2c25e16de2a9499ebbeceec3c8747066148e34934364ec58f6caaf4a5",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-mpc-ds",
+      "name": "MPC-DS",
+      "version": "1.2.2",
+      "kind": "effect",
+      "uid": "43414f39",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/mpc-ds-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - MPC-DS",
+      "folder": "portable/Chris (Cristobal) Dion - VST - MPC-DS",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Multipurpose stereo-linked de-esser: Shelf or Bell cut, Threshold fader, Range and Release, response graph, detector and vertical gain-reduction meters, Delta listen. Always 2x oversampled, 0.2 ms look-ahead, 0.9 ms latency. DSP ported from NULL JSFX DeEsser (MIT).",
+      "requires": "",
+      "source_repo": "cristobaldion/mpc-ds-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "a875a4e2c25e16de2a9499ebbeceec3c8747066148e34934364ec58f6caaf4a5",
+       "size": 4852721,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-ds-1.2.2-880893678-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "87fa5f8cff88c723dddbbd275494dd9cab9b737bd30391d1e618cabeac5a95ed",
+       "size": 4860583,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-ds-1.2.2-880893678-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/mpc-ds-mpc/releases/download/v1.2.2/mpc-ds-1.2.2-mpc-sdk.zip",
+       "size": 4923706,
+       "sha256": "e1b71a211b440b3ff20ed1a346fe309aedf925ac4e6bfd2ad090cb237ec897ac"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-ds-1.2.2-880893678-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "MPC-DS 1.2.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nMultipurpose de-esser: Shelf or Bell cut, live response graph, Delta listen. 1.2.2 (2026-12-08): a wider BELL cut that catches moving sibilance, and a much lighter screen. MPC X CPU: about 2.7 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-ds-1.2.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-ds-a-clean-multipurpose-de-esser-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - MPC-DS"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.2.2",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "cristobaldion-mpl-1",
+   "name": "MPL-1",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/mpl-1-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A clean look-ahead brickwall limiter that gets loud without the sound of a limiter working: always oversampled (2x or 4x), smooth gain changes, dual-stage release, bass hold and a true-peak stage. An early-digital display with bar meters and a LOUDNESS MATCH mode lets you hear what the limiting does at the same loudness.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-mpl-1.png",
+   "homepage": "https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "limiter",
+    "mastering",
+    "loudness",
+    "true-peak"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.8.1",
+     "size": 955610,
+     "defer": true,
+     "sha256": "a7b82d7d45e4df8acac9e76394e7b52866b2b65aeece36a92b46ac8b0662b101",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-mpl-1",
+      "name": "MPL-1",
+      "version": "1.8.1",
+      "kind": "effect",
+      "uid": "43334177",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/mpl-1-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - MPL-1",
+      "folder": "portable/Chris (Cristobal) Dion - VST - MPL-1",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Loud, punchy look-ahead brickwall limiter: 2x oversampled with a soft pre-clip stage (4x on a switch), true-peak aware, dual-stage release, loudness-matched monitoring and loudness meters.",
+      "requires": "",
+      "source_repo": "cristobaldion/mpl-1-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)",
+      "TUI:data:Slider version 4 (2.15.1 uses 1, 3)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "a7b82d7d45e4df8acac9e76394e7b52866b2b65aeece36a92b46ac8b0662b101",
+       "size": 955610,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-1-1.8.1-880895284-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "05f775522603adb3eaae2e8d895a0c27703217a671de5cf2f142dcf7f77d2ca5",
+       "size": 962054,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-1-1.8.1-880895284-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/mpl-1-mpc/releases/download/v1.8.1/mpl-1-1.8.1-mpc-sdk.zip",
+       "size": 1040880,
+       "sha256": "208bcc48988f4bf8d78f8f2c6d73f8b5f365a6e88066b14ff48d47459868f676"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-1-1.8.1-880895284-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "MPL-1 1.8.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nLoud, punchy look-ahead brickwall limiter for the master bus, always oversampled (2X/4X). 1.8.1 (2026-12-08): about 4 % less CPU, sound unchanged bit for bit. 1.8.0: much lighter screen (opens faster) and a new GR Meter reading. MPC X CPU: about 7.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpl-1-1.8.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - MPL-1"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.8.1",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
   },
   {
    "id": "rheezo-drums",
@@ -251,7 +1490,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 13,
+     "downloads": 15,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -279,7 +1518,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 13
+   "downloads": 15
   },
   {
    "id": "rheezo-master",
@@ -372,7 +1611,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 15,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -400,7 +1639,255 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 15
+   "downloads": 17
+  },
+  {
+   "id": "cristobaldion-space-time-continuum",
+   "name": "Space-Time Continuum",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/space-time-continuum-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A high-definition stereo algorithmic reverb, smooth and dense with no metallic ringing or grainy tail. A 16-line feedback delay network with low, mid and high decay times, early reflections calculated from a real room shape, very subtle modulation, and five algorithms, each with its own structure.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/fd80ab964cff5bfa08482fc9f6a44bc50dfcbad6/cristobaldion-space-time-continuum.png",
+   "homepage": "https://www.cristobaldion.com/space-time-continuum-a-high-definition-reverb-for-the-mpc-free/",
+   "style": "reverb",
+   "min_os": "3.10.1",
+   "tags": [
+    "algorithmic",
+    "fdn",
+    "room",
+    "hall",
+    "plate"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.2.3",
+     "size": 2553371,
+     "defer": true,
+     "sha256": "9b49c5560fad1279b831e17e13d79fbc619adc1bad2e281189fbfd6f2651293f",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-space-time-continuum",
+      "name": "Space-Time Continuum",
+      "version": "1.2.3",
+      "kind": "effect",
+      "uid": "43543745",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/space-time-continuum-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Space-Time Continuum",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Space-Time Continuum",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "High-definition algorithmic reverb: five algorithms (Concert Hall, Scoring Stage, Vocal Chamber, Studio Room, Studio Plate) on a 16-line feedback delay network with frequency-dependent decay, geometric early reflections and Eco and HD quality modes.",
+      "requires": "",
+      "source_repo": "cristobaldion/space-time-continuum-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "9b49c5560fad1279b831e17e13d79fbc619adc1bad2e281189fbfd6f2651293f",
+       "size": 2553371,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-space-time-continuum-1.2.3-880896408-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "64f567c010406a820ed46db3bd2f0033d302c9ef7cbaeca1296906e1ad5539b6",
+       "size": 2571577,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-space-time-continuum-1.2.3-880896408-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/space-time-continuum-mpc/releases/download/v1.2.3/space-time-continuum-1.2.3-mpc-sdk.zip",
+       "size": 2684699,
+       "sha256": "6230aa4a1fc12150dd1d9f87cb711ab91743f27118292f843bef8271cc690d95"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-space-time-continuum-1.2.3-880896408-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Space-Time Continuum 1.2.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nHigh-definition algorithmic reverb: complete algorithms on the keys, ECO/HD quality, six main knobs. 1.2.3 (2026-12-08): about 31 % less CPU than 1.2.1 in all (1.2.2 and 1.2.3), sound unchanged bit for bit. MPC X CPU: about 9.9 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `space-time-continuum-1.2.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/space-time-continuum-a-high-definition-reverb-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Space-Time Continuum"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.2.3",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
+  },
+  {
+   "id": "valley",
+   "name": "Valley",
+   "author": "Precipice Audio",
+   "repo": "precipiceaudio/valley",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "The pumping sidechain sound with no sidechain: just add it as an insert on any audio track, program or submix. No routing, no kick needed. Pick how deep (Amount), how often (Rate, 1/1 to 1/16) and the curve from eight shapes, including Pump and Punch, with a Soften dial to remove clicks. Locks to the MPC's tempo and bar position. Free to use.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/precipiceaudio/valley/v1.0.0/valley-screenshot.png",
+   "homepage": "https://github.com/precipiceaudio/valley",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "sidechain",
+    "ducker",
+    "pumping",
+    "tempo-sync",
+    "house"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "size": 1905246,
+     "defer": true,
+     "sha256": "b212088fbe6b0688378e3850b63e73e56693fd651fc15ed46b4c7101f371ba61",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "valley",
+      "name": "Valley",
+      "version": "1.0.0",
+      "kind": "effect",
+      "uid": "507a4a45",
+      "manufacturer": "Precipice Audio",
+      "layout": "portable",
+      "so": "VST/valley-arm32.so",
+      "skin": "Precipice Audio - VST - Valley",
+      "folder": "portable/Precipice Audio - VST - Valley",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Valley: the pumping sidechain sound with no sidechain. Add it as an insert on any audio track, program or submix; no routing needed. Pick how deep (Amount), how often (Rate, 1/1 to 1/16) and the curve (Shape). Locks to the MPC's tempo and song position.",
+      "requires": "",
+      "source_repo": "precipiceaudio/valley",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "b212088fbe6b0688378e3850b63e73e56693fd651fc15ed46b4c7101f371ba61",
+       "size": 1905246,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/valley-1.0.0-882003404-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "aa0376f16a911df5a4d07bab7d45f3fc9759ec5fc379b58bd842d960208971bd",
+       "size": 1912194,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/valley-1.0.0-882003404-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/precipiceaudio/valley/releases/download/v1.0.0/valley-1.0.0-mpc-sdk.zip",
+       "size": 1968749,
+       "sha256": "edfb7b6dfd931500c26a1d85e082af6d651177ca5cd806e841809f4fe5c80345"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/valley-1.0.0-882003404-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "First release of Valley: the pumping sidechain sound with no sidechain. Just add it as an insert on any audio track, program or submix - no routing needed.\r\n\r\nDownload `valley-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Valley` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Works on 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Precipice Audio - VST - Valley"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.0",
+   "latest_beta": null,
+   "updated": "2026-12-14",
+   "added": "2026-12-15",
+   "downloads": 0
   },
   {
    "id": "piment",
@@ -502,7 +1989,7 @@
       "Plugin Skins/osc1.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -588,7 +2075,7 @@
       "Plugin Skins/line6a.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 6,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -615,7 +2102,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 18
+   "downloads": 20
   },
   {
    "id": "pitonic",
@@ -714,7 +2201,7 @@
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -795,7 +2282,7 @@
      "notes": "Compiled SDK package for Akai Force and MPC (ARM32 and ARM64). Distributed under PolyForm Noncommercial 1.0.0. Third-party notices are included. See the repository for installation instructions and manuals.\n\n**Which file should I download?** Install `piToniC-1.3.1-mpc-sdk.zip`. GitHub automatically generates the two **Source code** links from this public documentation repository. Those archives contain the manuals, screenshots and licences only. The audio engine source is private.",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -822,7 +2309,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 30
+   "downloads": 32
   },
   {
    "id": "pittoresq",
@@ -922,7 +2409,7 @@
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1004,7 +2491,7 @@
      "notes": "Consistent knob size and alignment across the native interface.",
      "yanked": false,
      "warnings": [],
-     "downloads": 6,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1086,7 +2573,7 @@
      "notes": "![\u03c0TToresQ \u2014 8-voice drum machine with pattern sequencer](docs/images/cover.png)\r\n\r\n**An 8-voice drum machine with its own pattern sequencer, for Akai Force and MPC.** Each voice combines a morphing\r\noscillator or a wavetable with filtered noise, a pitch envelope, drive, EQ and its own sends to a shared reverb and delay.\r\n\r\n\u03c0TToresQ is built around **[Patternarium](https://soniccharge.com/patternarium)**, the generative kit library: **250 Patternarium kits** are included in the\r\nPRESET menu, with their twelve patterns each, and **IMPORT KIT** opens any other Patternarium kit (`.mtpreset`) with\r\nits sounds **and** its patterns.\r\n\r\n## Specifications\r\n\r\n- **BANK**: patterns A\u2013L, chains, STEP RATE, SWING, FILL RATE, MASTER, **IMPORT KIT** (`.mtpreset`).\r\n- **PATTERN**: the 8 tracks at a glance, in their order of play, and the 16 steps of the selected track\r\n  (TRIG / ACCENT / FILL). Independent tracks: LENGTH, DIVISION (incl. \u00ab 1 BAR / n \u00bb), ROTATE, AUTO ROT, SHIFT,\r\n  VELOCITY, PROBABILITY, HUMANIZE, PLAYHEAD (FWD / REV / PEND1 / PEND2 / URN). **SELECT** a step to set its own\r\n  VELOCITY, PROBABILITY, NUDGE and CONDITION (1:2 \u2026 4:4, 1ST, NOT 1ST).\r\n- **250 Patternarium presets** (generation G29) in the PRESET menu (sounds and patterns).\r\n- **MIXER**: one strip per voice with its meter, fader, REV / DEL sends, PAN and mute / solo; DELAY and REVERB\r\n  returns and MASTER with stereo meters.\r\n- **TONE, NOISE, CHARACTER**: the sound of each voice (SYNTH or WAVETABLE source, two complete sounds A / B, ALTER,\r\n  RAND VOICE). **EFFECTS**: Tidal Verb reverb and Dub Station delay.\r\n- One colour per track, on every page.\r\n- VST2 SDK package for Akai Force and MPC. Gen1 (ARM32) installed on Force. Gen2 (ARM64) included and awaiting hardware validation.\r\n- [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.0.0/LICENSE).\r\n\r\n[English user manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-user-manual-en.pdf)\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 6,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1113,7 +2600,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 22
+   "downloads": 25
   }
  ]
 }
