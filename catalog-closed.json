@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-16T06:36:09Z",
+ "generated": "2026-12-16T11:26:21Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -116,8 +116,10 @@
      "channel": "stable",
      "notes": "436C Comp 2.2.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo variable-mu tube compressor built on the 436C circuit: Clean/Dirty character, 436C/Program release, VOLUME as input gain. 2.2.2 (2026-12-08): stops working on silence within seconds after heavy gain reduction; sound unchanged bit for bit. 2.2.1: smooth VU needle and a screen half as heavy. MPC X CPU: about 3.6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `436c-comp-2.2.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/introducing-436c-comp-the-poor-mans-fairchild-now-on-your-mpc/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 15,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +146,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 15
+   "downloads": 19
   },
   {
    "id": "cristobaldion-apex",
@@ -242,8 +244,10 @@
      "channel": "stable",
      "notes": "APEX 1.1.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo parallel harmonic exciter built from the schematics of a classic 1980s rack exciter and calibrated to its service manual: Tune, Peaking, Null Fill, Harmonics, Timbre, Mix, NR Mode A/B. Quality ECO 2x / Clean 4x / Pristine 8x, ADAA in every mode, 40 samples of latency. 1.1.1 (2026-12-14): now under Chris (Cristobal) Dion, Quality and the MPC's screen always match what plays, MPC XL Q-Links, lighter knobs; sound unchanged. MPC X CPU: about 7 % per instance (ECO, its default there).\n\nInstall it with Open MPC's Plugin Manager, or unzip `apex-1.1.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/apex-a-stereo-harmonic-exciter-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 17,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -270,7 +274,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 17
+   "downloads": 19
   },
   {
    "id": "cristobaldion-fusion",
@@ -366,8 +370,10 @@
      "channel": "stable",
      "notes": "Fusion 1.0.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nAnalog console strip: the G-Force 384 bus compressor and the Model 1081 EQ in either order (ORDER switch). 1.0.3 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.2: waits for the compressor to recover fully before stopping on silence. MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `fusion-1.0.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 17,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -394,7 +400,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 17
+   "downloads": 18
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -491,8 +497,10 @@
      "channel": "stable",
      "notes": "G-Force 384 1.2.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo bus compressor modelled on measured data of a 1991 console bus compressor, with a Maximize mode. 1.1.2 (2026-12-08): about 30 % less CPU at the default settings, and it stops working within seconds on silence even after heavy compression; sound unchanged. MPC X CPU: about 1.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `g-force-384-1.2.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 12,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 15,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -572,8 +580,10 @@
      "channel": "stable",
      "notes": "G-Force 384 1.1.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo bus compressor modelled on measured data of a 1991 console bus compressor, with a Maximize mode. 1.1.2 (2026-12-08): about 30 % less CPU at the default settings, and it stops working within seconds on silence even after heavy compression; sound unchanged. MPC X CPU: about 1.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `g-force-384-1.1.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/g-force-384-a-measured-bus-compressor-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 14,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 15,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -600,7 +610,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 26
+   "downloads": 30
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -694,8 +704,10 @@
      "channel": "stable",
      "notes": "Gamma Specter Equalizer 1.4.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nMastering EQ for the master bus with two engines, ANALOG (the Model 1081 EQ circuit) and DIGITAL (clean filters fitted to the same curves), on one panel, with a live picture of the tonal balance. 1.4.1 (2026-12-03): stops working on silence, and the display's long-term curve holds during silence. MPC X CPU: about 5.9 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `gamma-specter-equalizer-1.4.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/gamma-specter-equalizer-a-master-bus-eq-with-visualizationfree/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 16,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -722,7 +734,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 16
+   "downloads": 18
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -817,8 +829,10 @@
      "channel": "stable",
      "notes": "Gold Tube 2.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nVacuum tube saturator and exciter with two engines, BEAUTY and BEAST, plus FLAIR presence and a de-esser. 2.1.3 (2026-12-08): screen about half as heavy (opens sooner), sound unchanged. 2.1.2: both engines at 4x oversampling with anti-aliasing on the whole tube curve. MPC X CPU: about 7.2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `gold-tube-2.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/introducing-gold-tube-pure-vacuum-tube-glow-for-your-mpc/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 14,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -845,7 +859,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 14
+   "downloads": 16
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -942,8 +956,10 @@
      "channel": "stable",
      "notes": "LoFi-to-HiFi Beat-Tape 1.3.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nTape effect with three machines from lo-fi to hi-fi (Consumer Cassette Deck, Reference Japanese Tape Deck, Reel-to-Reel), Drive and Volume, turning hubs and tape counter. 1.1.2 (2026-12-08): about 7 % less CPU, sound unchanged bit for bit. 1.1.1: anti-aliased tape saturation (2X now about as clean as the old 4X). MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `lofi-to-hifi-beat-tape-1.3.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/lofi-to-hifi-beat-tape-emulation-of-legendary-tape-decks-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 10,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1023,8 +1039,10 @@
      "channel": "stable",
      "notes": "LoFi-to-HiFi Beat-Tape 1.1.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nTape effect with three machines from lo-fi to hi-fi (Consumer Cassette Deck, Reference Japanese Tape Deck, Reel-to-Reel), Drive and Volume, turning hubs and tape counter. 1.1.2 (2026-12-08): about 7 % less CPU, sound unchanged bit for bit. 1.1.1: anti-aliased tape saturation (2X now about as clean as the old 4X). MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `lofi-to-hifi-beat-tape-1.1.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/lofi-to-hifi-beat-tape-emulation-of-legendary-tape-decks-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 15,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1051,7 +1069,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 25
+   "downloads": 29
   },
   {
    "id": "mewdyfx",
@@ -1149,9 +1167,10 @@
      "notes": "Eight stereo pedals share a single insert. Arrange 46 models across eight blocks, switch pedals on the touchscreen and shape each effect with eight Q-Links. [Hear the same phrase with drive before and after the delay](https://github.com/Fmoop/MewdyFX/blob/v1.0.1035/media/MewdyFX-Demo.mp4).\r\n\r\n**Download** `MewdyFX-1.0.1035-mpc-sdk.zip` under Assets. Extract the single plugin folder into `VST2 Plugins` on your SD card or USB drive. On MPC OS 3.10.1 or later, enable External Plugin Support. Choose **MewdyFX Force** as an insert and switch on a pedal. Back up a previous installation first.\r\n\r\n**Hardware test** \u00c2\u00b7 The developer reports 24 hours without problems on Akai Force, firmware 3.10.1, Build 1035. A Gen2 build is included with no Gen2 device test reported.\r\n\r\n**SHA-256** `5142be58aa773d10caeecd312b5a7de1bff47e847ac2a0ddd7a1621a56b740b9`\r\n\r\n[Installation and usage](https://github.com/Fmoop/MewdyFX/tree/v1.0.1035) \u00c2\u00b7 [Report an issue](https://github.com/Fmoop/MewdyFX/issues)",
      "yanked": false,
      "warnings": [
-      "max_glibc not recorded"
+      "max_glibc not recorded",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 28,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1190,7 +1209,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-14",
-   "downloads": 28
+   "downloads": 30
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -1285,8 +1304,10 @@
      "channel": "stable",
      "notes": "Model 1081 EQ 1.0.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nCircuit-derived four-band console EQ with high-pass and low-pass filters (from the reissue drawings, not an exact emulation), navy-and-yellow panel with a round VU meter. 1.0.2 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.1: stops working on silence. MPC X CPU: about 3.8 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `model-1081-eq-1.0.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/model-1081-eq-a-circuit-derived-console-eq-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 15,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1313,7 +1334,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 15
+   "downloads": 17
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -1407,8 +1428,10 @@
      "channel": "stable",
      "notes": "MPC-DS 1.2.2 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nMultipurpose de-esser: Shelf or Bell cut, live response graph, Delta listen. 1.2.2 (2026-12-08): a wider BELL cut that catches moving sibilance, and a much lighter screen. MPC X CPU: about 2.7 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-ds-1.2.2-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-ds-a-clean-multipurpose-de-esser-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 14,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1435,7 +1458,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 14
+   "downloads": 16
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -1531,8 +1554,10 @@
      "channel": "stable",
      "notes": "MPL-1 1.9.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nLoud, punchy look-ahead brickwall limiter for the master bus, always oversampled (2X/4X). 1.8.1 (2026-12-08): about 4 % less CPU, sound unchanged bit for bit. 1.8.0: much lighter screen (opens faster) and a new GR Meter reading. MPC X CPU: about 7.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpl-1-1.9.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 11,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1613,8 +1638,10 @@
      "channel": "stable",
      "notes": "MPL-1 1.8.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nLoud, punchy look-ahead brickwall limiter for the master bus, always oversampled (2X/4X). 1.8.1 (2026-12-08): about 4 % less CPU, sound unchanged bit for bit. 1.8.0: much lighter screen (opens faster) and a new GR Meter reading. MPC X CPU: about 7.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpl-1-1.8.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 12,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1641,7 +1668,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 23
+   "downloads": 26
   },
   {
    "id": "rheezo-drums",
@@ -1732,9 +1759,10 @@
      "notes": "A simple console-style channel strip for onedrum at a time: \r\nanalogue drive, 4-band EQ and a fast, punchy compressor on a single page.\r\nKick Punch, Snare Crack, Hats Clean and Drum Glue presets included.\r\nRequires MPC OS 3.10.1 or later with external Plugin Support enabled.\r\nFree closed-source plugin by Rheezo\r\ninstagram @RHEEZO",
      "yanked": false,
      "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 29,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1762,7 +1790,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 29
+   "downloads": 31
   },
   {
    "id": "rheezo-master",
@@ -1853,9 +1881,10 @@
      "notes": "transparent mastering for the MPC master bus:\r\ncorrective EQ,gentle parallel compression,stereo width mono bass,brickwall limiter and loudness display,includesbthe Rheezo Boom Bap preset.\r\nRequires MPC OS 3.10.1 or later with external Plugin Support enabled.free closed-source plugin by Rheezo -- instagram @RHEEZO.",
      "yanked": false,
      "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1883,7 +1912,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 31
+   "downloads": 32
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -1979,8 +2008,10 @@
      "channel": "stable",
      "notes": "Space-Time Continuum 1.2.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nHigh-definition algorithmic reverb: complete algorithms on the keys, ECO/HD quality, six main knobs. 1.2.3 (2026-12-08): about 31 % less CPU than 1.2.1 in all (1.2.2 and 1.2.3), sound unchanged bit for bit. MPC X CPU: about 9.9 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `space-time-continuum-1.2.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/space-time-continuum-a-high-definition-reverb-for-the-mpc-free/",
      "yanked": false,
-     "warnings": [],
-     "downloads": 15,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2007,7 +2038,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 15
+   "downloads": 17
   },
   {
    "id": "valley",
@@ -2103,8 +2134,10 @@
      "channel": "stable",
      "notes": "First release of Valley: the pumping sidechain sound with no sidechain. Just add it as an insert on any audio track, program or submix - no routing needed.\r\n\r\nDownload `valley-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Valley` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Works on 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 16,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2131,7 +2164,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 16
+   "downloads": 17
   },
   {
    "id": "pi3pix",
@@ -2230,9 +2263,10 @@
      "warnings": [
       "Plugin Skins/trait_b.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait_bf.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+      "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 7,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2259,7 +2293,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 7
+   "downloads": 11
   },
   {
    "id": "piment",
@@ -2359,9 +2393,10 @@
       "Plugin Skins/harm2.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/lfo.png is 408744 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/osc1.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+      "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 23,
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2445,9 +2480,10 @@
      "warnings": [
       "Plugin Skins/line12t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/line6a.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+      "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 16,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2474,7 +2510,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 39
+   "downloads": 41
   },
   {
    "id": "pitonic",
@@ -2571,9 +2607,10 @@
      "warnings": [
       "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2653,8 +2690,10 @@
      "channel": "stable",
      "notes": "Compiled SDK package for Akai Force and MPC (ARM32 and ARM64). Distributed under PolyForm Noncommercial 1.0.0. Third-party notices are included. See the repository for installation instructions and manuals.\n\n**Which file should I download?** Install `piToniC-1.3.1-mpc-sdk.zip`. GitHub automatically generates the two **Source code** links from this public documentation repository. Those archives contain the manuals, screenshots and licences only. The audio engine source is private.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 23,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2681,7 +2720,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 54
+   "downloads": 56
   },
   {
    "id": "pittoresq",
@@ -2779,9 +2818,10 @@
      "warnings": [
       "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2862,8 +2902,10 @@
      "channel": "stable",
      "notes": "Consistent knob size and alignment across the native interface.",
      "yanked": false,
-     "warnings": [],
-     "downloads": 16,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2944,8 +2986,10 @@
      "channel": "stable",
      "notes": "![\u03c0TToresQ \u2014 8-voice drum machine with pattern sequencer](docs/images/cover.png)\r\n\r\n**An 8-voice drum machine with its own pattern sequencer, for Akai Force and MPC.** Each voice combines a morphing\r\noscillator or a wavetable with filtered noise, a pitch envelope, drive, EQ and its own sends to a shared reverb and delay.\r\n\r\n\u03c0TToresQ is built around **[Patternarium](https://soniccharge.com/patternarium)**, the generative kit library: **250 Patternarium kits** are included in the\r\nPRESET menu, with their twelve patterns each, and **IMPORT KIT** opens any other Patternarium kit (`.mtpreset`) with\r\nits sounds **and** its patterns.\r\n\r\n## Specifications\r\n\r\n- **BANK**: patterns A\u2013L, chains, STEP RATE, SWING, FILL RATE, MASTER, **IMPORT KIT** (`.mtpreset`).\r\n- **PATTERN**: the 8 tracks at a glance, in their order of play, and the 16 steps of the selected track\r\n  (TRIG / ACCENT / FILL). Independent tracks: LENGTH, DIVISION (incl. \u00ab 1 BAR / n \u00bb), ROTATE, AUTO ROT, SHIFT,\r\n  VELOCITY, PROBABILITY, HUMANIZE, PLAYHEAD (FWD / REV / PEND1 / PEND2 / URN). **SELECT** a step to set its own\r\n  VELOCITY, PROBABILITY, NUDGE and CONDITION (1:2 \u2026 4:4, 1ST, NOT 1ST).\r\n- **250 Patternarium presets** (generation G29) in the PRESET menu (sounds and patterns).\r\n- **MIXER**: one strip per voice with its meter, fader, REV / DEL sends, PAN and mute / solo; DELAY and REVERB\r\n  returns and MASTER with stereo meters.\r\n- **TONE, NOISE, CHARACTER**: the sound of each voice (SYNTH or WAVETABLE source, two complete sounds A / B, ALTER,\r\n  RAND VOICE). **EFFECTS**: Tidal Verb reverb and Dub Station delay.\r\n- One colour per track, on every page.\r\n- VST2 SDK package for Akai Force and MPC. Gen1 (ARM32) installed on Force. Gen2 (ARM64) included and awaiting hardware validation.\r\n- [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.0.0/LICENSE).\r\n\r\n[English user manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-user-manual-en.pdf)\r\n",
      "yanked": false,
-     "warnings": [],
-     "downloads": 16,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2972,7 +3016,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 52
+   "downloads": 55
   }
  ]
 }
