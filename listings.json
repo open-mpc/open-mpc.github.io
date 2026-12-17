@@ -2059,6 +2059,42 @@
     "vocoder",
     "midi"
    ]
+  },
+  {
+   "id": "vd-mid-tube-eq",
+   "name": "VD Mid Tube EQ",
+   "author": "VD Audio",
+   "kind": "effect",
+   "source": "closed",
+   "price": "Free",
+   "shop_url": "https://github.com/vadzaa-jpg/vd-mid-tube-eq-mpc/releases",
+   "homepage": "https://vd-audio-plugins.com/free-eq.html?src=openmpc",
+   "screenshot": "https://raw.githubusercontent.com/vadzaa-jpg/vd-mid-tube-eq-mpc/c46eabc33f5b40d9e1098d7fb8294f83fa65e50c/screenshot.png",
+   "summary": "Three-band tube midrange EQ: low peak from 200 Hz to 1 kHz, dip from 200 Hz to 7 kHz, high peak from 1.5 to 5 kHz. A circuit model checked against an ngspice simulation on desktop. Free, closed source, MPC SDK zip. Early build 0.1.1, not yet tested on MPC hardware: reports welcome.",
+   "style": "filter-eq",
+   "tags": [
+    "eq",
+    "tube",
+    "mixing"
+   ]
+  },
+  {
+   "id": "vd-tube-eq",
+   "name": "VD Tube EQ",
+   "author": "VD Audio",
+   "kind": "effect",
+   "source": "closed",
+   "price": "Free",
+   "shop_url": "https://github.com/vadzaa-jpg/vd-tube-eq-mpc/releases",
+   "homepage": "https://vd-audio-plugins.com/free-eq.html?src=openmpc",
+   "screenshot": "https://raw.githubusercontent.com/vadzaa-jpg/vd-tube-eq-mpc/b59a306c0689db6734c66163ea26d20d4e388020/screenshot.png",
+   "summary": "Passive tube program EQ: low shelf at 20, 30, 60 or 100 Hz with separate boost and cut, high boost from 3 to 16 kHz with bandwidth, high cut. A circuit model checked against an ngspice simulation on desktop. Free, closed source, MPC SDK zip. Early build 0.1.1, not yet tested on MPC hardware: reports welcome.",
+   "style": "filter-eq",
+   "tags": [
+    "eq",
+    "tube",
+    "mixing"
+   ]
   }
  ]
 }
