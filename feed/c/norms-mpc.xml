@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>norms for MPC: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/c/norms-mpc</id>
-<updated>2026-12-09T00:00:00Z</updated>
+<updated>2026-12-18T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
-<entry><title>norms for MPC: 4 plugins updated</title><id>tag:mpc-vst-catalog,2026:c/norms-mpc@2026-12-09</id><updated>2026-12-09T00:00:00Z</updated><link href="https://github.com/iridescence-audio/norms-mpc/releases"/><author><name>iridescence</name></author><summary>Loopback 1.0.1, norms 0.20.0, norms 0.19.4, Pd Patch Host 0.1.3</summary></entry>
+<entry><title>norms for MPC: 2 plugins updated</title><id>tag:mpc-vst-catalog,2026:c/norms-mpc@2026-12-18</id><updated>2026-12-18T00:00:00Z</updated><link href="https://github.com/iridescence-audio/norms-mpc/releases"/><author><name>iridescence</name></author><summary>norms 0.20.1, Pd Patch Host 0.1.4</summary></entry>
+<entry><title>Loopback 1.0.1</title><id>tag:mpc-vst-catalog,2026:loopback@1.0.1</id><updated>2026-12-09T00:00:00Z</updated><link href="https://github.com/iridescence-audio/norms-mpc/releases/download/loopback-v1.0.1/Loopback-1.0.1-mpc-armv7.zip"/><author><name>iridescence</name></author><summary>Internal resampling: an audio track records Main 1/2, Out 3/4 or Out 5/6 through Input 1,2. Hooks the MPC app's own ALSA read/write calls inside its process (no root, no files changed); one hook per MPC app. Tested on Live II, MPC OS 3.10.1.</summary></entry>
 </feed>
