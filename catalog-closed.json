@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18T22:36:55Z",
+ "generated": "2026-12-19T02:26:26Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -21,6 +21,131 @@
   "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
  },
  "plugins": [
+  {
+   "id": "cristobaldion-1976",
+   "name": "1976",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/1976-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A fast, punchy stereo FET compressor modelled on the circuit of a classic 1970s studio limiting amplifier: a feedback detector, a very fast attack, and four ratio buttons plus ALL that change both the ratio and how the detector reacts. Input, Threshold and Output gain staging, Mix for parallel compression, oversampled.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/9718fd533df3360a9a680fe744d3777d6a33db1a/cristobaldion-1976.png",
+   "homepage": "https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "compressor",
+    "fet",
+    "vintage",
+    "circuit-modeling",
+    "drums",
+    "vocal",
+    "oversampled"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.3",
+     "size": 1187170,
+     "defer": true,
+     "sha256": "595b00d34faf68fa0a1b9ecbb246c69def795e42df76c3d58fc5bc591e8dbad4",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-1976",
+      "name": "1976",
+      "version": "1.1.3",
+      "kind": "effect",
+      "uid": "4375636a",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/1976-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - 1976",
+      "folder": "portable/Chris (Cristobal) Dion - VST - 1976",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "1976: stereo feedback FET compressor with Input, Threshold and Output gain staging",
+      "requires": "",
+      "source_repo": "cristobaldion/1976-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "595b00d34faf68fa0a1b9ecbb246c69def795e42df76c3d58fc5bc591e8dbad4",
+       "size": 1187170,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-1976-1.1.3-898796584-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "d3b399082c5d04ef65fad05393d3f328b71b22270c92105dff882dd627cca50e",
+       "size": 1198992,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-1976-1.1.3-898796584-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/1976-mpc/releases/download/v1.1.3/1976-1.1.3-mpc-sdk.zip",
+       "size": 1258032,
+       "sha256": "1e73c2fddb42ad49eff1c8886b7f0ac35e58942ae7a307be1e9141a01f9c4e49"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-1976-1.1.3-898796584-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - 1976"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.3",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-19",
+   "downloads": 0
+  },
   {
    "id": "cristobaldion-436c-comp",
    "name": "436C Comp",
@@ -119,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -146,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 54
+   "downloads": 55
   },
   {
    "id": "cristobaldion-apex",
@@ -247,7 +372,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 57,
+     "downloads": 58,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -274,7 +399,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 57
+   "downloads": 58
   },
   {
    "id": "creaturesx8",
@@ -374,7 +499,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 17,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -413,7 +538,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 17
+   "downloads": 19
   },
   {
    "id": "cristobaldion-fusion",
@@ -437,109 +562,23 @@
    ],
    "source_available": false,
    "distribution": "release",
-   "versions": [
-    {
-     "version": "1.0.3",
-     "size": 2059244,
-     "defer": true,
-     "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
-     "param_compat": 1,
-     "max_glibc": "2.29",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "cristobaldion-fusion",
-      "name": "Fusion",
-      "version": "1.0.3",
-      "kind": "effect",
-      "uid": "434c7539",
-      "manufacturer": "Chris (Cristobal) Dion",
-      "layout": "portable",
-      "so": "VST/fusion-arm32.so",
-      "skin": "Chris (Cristobal) Dion - VST - Fusion",
-      "folder": "portable/Chris (Cristobal) Dion - VST - Fusion",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.29",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "Fusion - Analog Console Strip: the G-Force 384 bus-compressor model (native rate, attack, release, optional Auto Gain) and the circuit-derived four-band console EQ of Model 1081 EQ, in either order, with filters, level, pan and a stereo LED meter, on one page. Zero latency.",
-      "requires": "",
-      "source_repo": "cristobaldion/fusion-mpc",
-      "source": "closed",
-      "license": "LicenseRef-Freeware",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
-      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
-       "size": 2059244,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "fdafec5e3e0bfc39f0451cf12617dcd47180d14169ef8d90152fe4fcdb53f8b0",
-       "size": 2064882,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/cristobaldion/fusion-mpc/releases/download/v1.0.3/fusion-1.0.3-mpc-sdk.zip",
-       "size": 2895278,
-       "sha256": "fccc0e4d3413157f834943986f6cd3fb4a27f915cb94211ed9d3a64ab1af948c"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip",
-     "date": "2026-12-14",
-     "channel": "stable",
-     "notes": "Fusion 1.0.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nAnalog console strip: the G-Force 384 bus compressor and the Model 1081 EQ in either order (ORDER switch). 1.0.3 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.2: waits for the compressor to recover fully before stopping on silence. MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `fusion-1.0.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
-     "yanked": false,
-     "warnings": [
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 47,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Chris (Cristobal) Dion - VST - Fusion"
-     }
-    }
-   ],
+   "versions": [],
    "maintenance": {
     "archived": false,
     "open_issues": 0,
     "unanswered": 0
    },
-   "tier": "listed",
+   "tier": "experimental",
    "verified_on": [],
    "bar_missing": [
-    "cpu-bench",
-    "tested",
-    "tested-gen2"
+    "stable-release"
    ],
    "featured": false,
-   "latest": "1.0.3",
+   "latest": null,
    "latest_beta": null,
-   "updated": "2026-12-14",
+   "updated": "",
    "added": "2026-12-15",
-   "downloads": 47
+   "downloads": 48
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -639,7 +678,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -722,7 +761,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -749,7 +788,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 81
+   "downloads": 83
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -846,7 +885,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -873,7 +912,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 51
+   "downloads": 52
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -971,7 +1010,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 52,
+     "downloads": 53,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -998,7 +1037,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 52
+   "downloads": 53
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -1098,7 +1137,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 45,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1181,7 +1220,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 34,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1208,7 +1247,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 79
+   "downloads": 81
   },
   {
    "id": "mewdyfx",
@@ -1308,7 +1347,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 20,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1401,7 +1440,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 28,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1495,7 +1534,7 @@
       "max_glibc not recorded",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1534,7 +1573,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-14",
-   "downloads": 98
+   "downloads": 102
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -1632,7 +1671,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 47,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1659,7 +1698,133 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 47
+   "downloads": 48
+  },
+  {
+   "id": "cristobaldion-mpc-2a",
+   "name": "MPC-2A",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/mpc-2a-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A smooth optical tube levelling amplifier, modelled on the circuit of a classic 1960s optical compressor. The light cell sets attack and release from the music and remembers it, so the release starts fast and slows the longer it works. Input, Threshold, Output and a Compress/Limit switch, with the whole circuit 2x oversampled.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/9718fd533df3360a9a680fe744d3777d6a33db1a/cristobaldion-mpc-2a.png",
+   "homepage": "https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "compressor",
+    "opto",
+    "tube",
+    "vintage",
+    "circuit-modeling",
+    "vocal",
+    "limiter",
+    "oversampled"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.0",
+     "size": 3759208,
+     "defer": true,
+     "sha256": "4769d1e10677a0f18d69fe3e848840bd957db6bd4a68f29eb5650f262abce3fc",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-mpc-2a",
+      "name": "MPC-2A",
+      "version": "1.1.0",
+      "kind": "effect",
+      "uid": "43493273",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/mpc-2a-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - MPC-2A",
+      "folder": "portable/Chris (Cristobal) Dion - VST - MPC-2A",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "MPC-2A: optical tube levelling amplifier with Compress and Limit modes",
+      "requires": "",
+      "source_repo": "cristobaldion/mpc-2a-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "4769d1e10677a0f18d69fe3e848840bd957db6bd4a68f29eb5650f262abce3fc",
+       "size": 3759208,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-2a-1.1.0-898755598-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "f8420fa53284a07c7140da2976d27359d2dd8c6b1b54e05770520cc52c117272",
+       "size": 3767008,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-2a-1.1.0-898755598-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/mpc-2a-mpc/releases/download/v1.1.0/mpc-2a-1.1.0-mpc-sdk.zip",
+       "size": 4563379,
+       "sha256": "cb2272e6b3d7d0e736a8aac95fac62601c5dc2adaf05b53f93e1cd74559350f9"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpc-2a-1.1.0-898755598-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "MPC-2A 1.1.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nOptical tube compressor modelled on the circuit of a classic 1960s optical levelling amplifier: Input, Threshold, Output and Compress / Limit, programme-dependent attack and release from the optical cell's memory, gain-reduction meter and clip lamps. 1.1.0 (2026-12-15): the circuit runs at twice the sample rate with an anti-aliased detector (bright material stays clean), 31 samples of latency, stops processing on silence; compression unchanged. MPC X CPU: about 9.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-2a-1.1.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - MPC-2A"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.0",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-19",
+   "downloads": 0
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -1756,7 +1921,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 45,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1783,7 +1948,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 45
+   "downloads": 46
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -1882,7 +2047,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1966,7 +2131,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1993,7 +2158,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 75
+   "downloads": 77
   },
   {
    "id": "rheezo-drums",
@@ -2087,7 +2252,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2115,7 +2280,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 54
+   "downloads": 55
   },
   {
    "id": "rheezo-master",
@@ -2209,7 +2374,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 56,
+     "downloads": 57,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2237,7 +2402,131 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 56
+   "downloads": 57
+  },
+  {
+   "id": "cristobaldion-sonteq",
+   "name": "SONTEQ",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/sonteq-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "A five-band stereo mastering EQ for fine moves: a 50/100 Hz low shelf, a 10 kHz air shelf and three overlapping bells with continuous gain and shape. Built from a circuit model whose bands interact as in hardware, it follows that model within 0.03 dB up to 20 kHz, at about 2 % CPU on an MPC X.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/openmpc-media/9718fd533df3360a9a680fe744d3777d6a33db1a/cristobaldion-sonteq.png",
+   "homepage": "https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "mastering",
+    "eq",
+    "parametric-eq",
+    "circuit-modeling",
+    "stereo"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "size": 1325354,
+     "defer": true,
+     "sha256": "86eec60ab32cee6577cdeec22e4a4e2d0c88d5397e0a87d188d68f772e67343f",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-sonteq",
+      "name": "SONTEQ",
+      "version": "1.0.1",
+      "kind": "effect",
+      "uid": "43535451",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/sonteq-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - SONTEQ",
+      "folder": "portable/Chris (Cristobal) Dion - VST - SONTEQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Five-band stereo mastering equalizer",
+      "requires": "",
+      "source_repo": "cristobaldion/sonteq-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "86eec60ab32cee6577cdeec22e4a4e2d0c88d5397e0a87d188d68f772e67343f",
+       "size": 1325354,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-sonteq-1.0.1-898706586-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "ac1441978e0039aa3c498fc252555ac93b58aa2b4f837acd096a6bca8c9a3ffe",
+       "size": 1330607,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-sonteq-1.0.1-898706586-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/sonteq-mpc/releases/download/v1.0.1/sonteq-1.0.1-mpc-sdk.zip",
+       "size": 1423103,
+       "sha256": "c33adb84fbc8355b6a98d3d3d7262f0dd8c1c73f9380ce3b0c264be48016fbd6"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-sonteq-1.0.1-898706586-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "SONTEQ 1.0.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nFive-band stereo mastering equalizer: low and high shelves (low at 50 or 100 Hz, high at 10 kHz) and three overlapping bells with Frequency, Shape and Gain, plus an Input trim. The bands interact as in the modelled circuit; no saturation or noise is added. 16 samples of latency, stops processing on silence. 1.0.0 (2026-12-15): first release. MPC X CPU: about 2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `sonteq-1.0.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - SONTEQ"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.1",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-19",
+   "downloads": 0
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -2336,7 +2625,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 47,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2363,7 +2652,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 47
+   "downloads": 48
   },
   {
    "id": "summit",
@@ -2458,7 +2747,7 @@
      "notes": "First release of Summit: a dreamy granular effect for any track. It turns the last few seconds of whatever plays into a drifting cloud of grains, with Mist, a huge, soft reverb, on its own level.\r\n\r\nDownload `summit-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Summit` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Built for 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2485,7 +2774,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 23
+   "downloads": 25
   },
   {
    "id": "valley",
@@ -2584,7 +2873,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 39,
+     "downloads": 40,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2611,7 +2900,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 39
+   "downloads": 40
   },
   {
    "id": "vintage-vocoder-fx",
@@ -2709,7 +2998,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2736,7 +3025,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 9
+   "downloads": 10
   },
   {
    "id": "vintage-vocoder-sender",
@@ -2830,7 +3119,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2858,7 +3147,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 10
+   "downloads": 11
   },
   {
    "id": "pi3pix",
@@ -2960,7 +3249,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 39,
+     "downloads": 40,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2987,7 +3276,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 39
+   "downloads": 40
   },
   {
    "id": "piment",
@@ -3090,7 +3379,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3177,7 +3466,7 @@
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 36,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3204,7 +3493,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 80
+   "downloads": 82
   },
   {
    "id": "pitonic",
@@ -3304,7 +3593,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 59,
+     "downloads": 60,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3387,7 +3676,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3414,7 +3703,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 102
+   "downloads": 104
   },
   {
    "id": "pittoresq",
@@ -3515,7 +3804,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 42,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3599,7 +3888,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 36,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3683,7 +3972,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 36,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3710,7 +3999,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 114
+   "downloads": 117
   }
  ]
 }
