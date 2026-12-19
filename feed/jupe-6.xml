@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Jupe-6: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/jupe-6</id>
-<updated>2026-12-03T00:00:00Z</updated>
+<updated>2026-12-19T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Jupe-6 1.0.1</title><id>tag:mpc-vst-catalog,2026:jupe-6@1.0.1</id><updated>2026-12-19T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/jupe-6-1.0.1-905912471-mpc-armv7.zip"/><author><name>sd88me</name></author><summary>**Jupe-6 has a new picture in the MPC's Sounds browser, and an icon on the Track Edit button.** In Sounds mode the Jupe-6 tile now shows the Jupe-6 lettering over its panel, and a track playing it gets a round icon on its TRACK EDIT button in Main mode. Nothing else changed: same sound, parameters and ID. The plugin files are the ones from 1.0.0.</summary></entry>
 <entry><title>Jupe-6 1.0.0</title><id>tag:mpc-vst-catalog,2026:jupe-6@1.0.0</id><updated>2026-12-03T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/jupe-6-1.0.0-840537686-mpc-armv7.zip"/><author><name>sd88me</name></author><summary>First release of Jupe-6, a circuit-modelled six-voice analog polysynth for the Akai MPC, after the Roland Jupiter-6 (not affiliated with Roland). ![The PERFORM page](https://github.com/sd88me/mpc-vst-jupe6/blob/v1.0.0/docs/images/perform.png?raw=true) - CEM3340 VCOs, BA662 mixer, the two-section IR3109 multimode filter solved per sample, CEM3360 VCA - Filter built from the JP-6's resistor arrays (reconstructed values, see docs/circuit.md) - Assign modes, arpeggio, glide, bender and LFO-2 - 40 fa</summary></entry>
 </feed>

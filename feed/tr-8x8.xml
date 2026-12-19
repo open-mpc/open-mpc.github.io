@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>8X8: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/tr-8x8</id>
-<updated>2026-11-21T00:00:00Z</updated>
+<updated>2026-12-19T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>8X8 1.0.2</title><id>tag:mpc-vst-catalog,2026:tr-8x8@1.0.2</id><updated>2026-12-19T00:00:00Z</updated><link href="https://github.com/sd88me/mpc-vst-TR-MPC/releases/download/8x8-vst-v1.0.2/8X8-1.0.2-mpc-aarch64.zip"/><author><name>sd88me</name></author><summary>**8X8 has a new picture in the MPC's Sounds browser, and an icon on the Track Edit button.** In Sounds mode the 8X8 tile now shows the 8X8 name over its panel, and a track playing it gets a round icon on its TRACK EDIT button in Main mode. Nothing else changed: same sound, parameters and ID. The plugin files are the ones from 1.0.1.</summary></entry>
 <entry><title>8X8 1.0.1</title><id>tag:mpc-vst-catalog,2026:tr-8x8@1.0.1</id><updated>2026-11-21T00:00:00Z</updated><link href="https://github.com/sd88me/mpc-vst-TR-MPC/releases/download/8x8-vst-v1.0.1/8X8-1.0.1-mpc-aarch64.zip"/><author><name>sd88me</name></author><summary>Circuit-solved TR-808 (Lemus) with 8W8's panel, drive, distortion and effects, for MPC Gen2. ## Requirements - A Gen2 MPC OS standalone device (64-bit ARM, aarch64: MPC Live III and the other 64-bit models) on MPC OS 3.x. The installer refuses anything else (the 32-bit Force, MPC Live / Live II, One, X and Key 61 need the `-mpc-armv7.zip` build). - **Root shell access** (SSH) to the device. Stock MPC OS doesn't offer this; you need a modded unit. - Gen2 devices keep plugins in the internal drive</summary></entry>
 </feed>
