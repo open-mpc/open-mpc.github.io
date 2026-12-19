@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-19T02:26:26Z",
+ "generated": "2026-12-19T03:28:07Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -244,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -271,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 55
+   "downloads": 56
   },
   {
    "id": "cristobaldion-apex",
@@ -372,7 +372,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 58,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -399,7 +399,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 58
+   "downloads": 59
   },
   {
    "id": "creaturesx8",
@@ -499,7 +499,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 19,
+     "downloads": 20,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -538,7 +538,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 19
+   "downloads": 20
   },
   {
    "id": "cristobaldion-fusion",
@@ -562,21 +562,107 @@
    ],
    "source_available": false,
    "distribution": "release",
-   "versions": [],
+   "versions": [
+    {
+     "version": "1.0.3",
+     "size": 2059244,
+     "defer": true,
+     "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-fusion",
+      "name": "Fusion",
+      "version": "1.0.3",
+      "kind": "effect",
+      "uid": "434c7539",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/fusion-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - Fusion",
+      "folder": "portable/Chris (Cristobal) Dion - VST - Fusion",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Fusion - Analog Console Strip: the G-Force 384 bus-compressor model (native rate, attack, release, optional Auto Gain) and the circuit-derived four-band console EQ of Model 1081 EQ, in either order, with filters, level, pan and a stereo LED meter, on one page. Zero latency.",
+      "requires": "",
+      "source_repo": "cristobaldion/fusion-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "e0d35db80076ef67423a38260c24a2b3fa15e90bf36cf6966a9d31c3ab4e88ce",
+       "size": 2059244,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "fdafec5e3e0bfc39f0451cf12617dcd47180d14169ef8d90152fe4fcdb53f8b0",
+       "size": 2064882,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/cristobaldion/fusion-mpc/releases/download/v1.0.3/fusion-1.0.3-mpc-sdk.zip",
+       "size": 2895278,
+       "sha256": "fccc0e4d3413157f834943986f6cd3fb4a27f915cb94211ed9d3a64ab1af948c"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-fusion-1.0.3-880888441-mpc-armv7.zip",
+     "date": "2026-12-14",
+     "channel": "stable",
+     "notes": "Fusion 1.0.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nAnalog console strip: the G-Force 384 bus compressor and the Model 1081 EQ in either order (ORDER switch). 1.0.3 (2026-12-08): slightly less CPU, sound unchanged bit for bit. 1.0.2: waits for the compressor to recover fully before stopping on silence. MPC X CPU: about 4.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `fusion-1.0.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/fusion-an-analog-console-channel-strip-for-the-mpc-free/",
+     "yanked": false,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 48,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - Fusion"
+     }
+    }
+   ],
    "maintenance": {
     "archived": false,
     "open_issues": 0,
     "unanswered": 0
    },
-   "tier": "experimental",
+   "tier": "listed",
    "verified_on": [],
    "bar_missing": [
-    "stable-release"
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
    ],
    "featured": false,
-   "latest": null,
+   "latest": "1.0.3",
    "latest_beta": null,
-   "updated": "",
+   "updated": "2026-12-14",
    "added": "2026-12-15",
    "downloads": 48
   },
@@ -678,7 +764,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 49,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -761,7 +847,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 34,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -788,7 +874,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 83
+   "downloads": 86
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -885,7 +971,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 52,
+     "downloads": 53,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -912,7 +998,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 52
+   "downloads": 53
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -1010,7 +1096,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 53,
+     "downloads": 54,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1037,7 +1123,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 53
+   "downloads": 54
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -1137,7 +1223,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 46,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1220,7 +1306,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 35,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1247,7 +1333,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 81
+   "downloads": 83
   },
   {
    "id": "mewdyfx",
@@ -1347,7 +1433,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 22,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1440,7 +1526,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1534,7 +1620,7 @@
       "max_glibc not recorded",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1573,7 +1659,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-14",
-   "downloads": 102
+   "downloads": 105
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -1671,7 +1757,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1698,7 +1784,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 48
+   "downloads": 49
   },
   {
    "id": "cristobaldion-mpc-2a",
@@ -1921,7 +2007,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 46,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1948,7 +2034,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 46
+   "downloads": 48
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -2047,7 +2133,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 45,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2131,7 +2217,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 32,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2158,7 +2244,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 77
+   "downloads": 79
   },
   {
    "id": "rheezo-drums",
@@ -2252,7 +2338,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2280,7 +2366,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 55
+   "downloads": 56
   },
   {
    "id": "rheezo-master",
@@ -2374,7 +2460,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 57,
+     "downloads": 58,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2402,7 +2488,7 @@
    "latest_beta": null,
    "updated": "2026-12-13",
    "added": "2026-12-13",
-   "downloads": 57
+   "downloads": 58
   },
   {
    "id": "cristobaldion-sonteq",
@@ -2625,7 +2711,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2652,7 +2738,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 48
+   "downloads": 49
   },
   {
    "id": "summit",
@@ -2747,7 +2833,7 @@
      "notes": "First release of Summit: a dreamy granular effect for any track. It turns the last few seconds of whatever plays into a drifting cloud of grains, with Mist, a huge, soft reverb, on its own level.\r\n\r\nDownload `summit-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Summit` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Built for 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2774,7 +2860,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 25
+   "downloads": 26
   },
   {
    "id": "valley",
@@ -2873,7 +2959,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 40,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2900,7 +2986,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 40
+   "downloads": 41
   },
   {
    "id": "vintage-vocoder-fx",
@@ -2998,7 +3084,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3025,7 +3111,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 10
+   "downloads": 11
   },
   {
    "id": "vintage-vocoder-sender",
@@ -3119,7 +3205,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 11,
+     "downloads": 12,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3147,7 +3233,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 11
+   "downloads": 12
   },
   {
    "id": "pi3pix",
@@ -3249,7 +3335,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 40,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3276,7 +3362,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 40
+   "downloads": 41
   },
   {
    "id": "piment",
@@ -3379,7 +3465,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 45,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3466,7 +3552,7 @@
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3493,7 +3579,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 82
+   "downloads": 84
   },
   {
    "id": "pitonic",
@@ -3593,7 +3679,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3676,7 +3762,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3703,7 +3789,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 104
+   "downloads": 106
   },
   {
    "id": "pittoresq",
@@ -3804,7 +3890,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3888,7 +3974,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3972,7 +4058,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3999,7 +4085,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 117
+   "downloads": 120
   }
  ]
 }
