@@ -31,7 +31,7 @@ test('counts distinct people across versions, and per version', async () => {
   await db.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?)').bind('acid-303', 'u1').run()
   await db.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?)').bind('acid-303', 'u3').run()
   const { body } = await get()
-  assert.deepEqual(body.counts['acid-303'], { working: 2, likes: 2, versions: { '1.0.0': 1, '1.1.0': 2 }, recent: 2 }) // both reported just now
+  assert.deepEqual(body.counts['acid-303'], { working: 2, likes: 2, versions: { '1.0.0': 1, '1.1.0': 2 }, recent: 2, recent_likes: 2 }) // both reported and liked just now
 })
 
 test('hidden reports and hidden users never count', async () => {
@@ -125,4 +125,15 @@ test('with the edge cache on, counts are served from it for 5 minutes, even whil
     const stale = await read()
     assert.equal(stale.status, 200); assert.equal(stale.body.counts['acid-303'].likes, 1)
   } finally { await cmf.dispose() }
+})
+
+test('likes from the last 7 days are counted as recent_likes, older ones are not', async () => {
+  await user('rl1'); await user('rl2'); await user('rl3'); await user('rl4', 1)
+  const like = (u, when) => db.prepare(`INSERT INTO likes (plugin_id, user_id, created_at) VALUES ('rl-test', ?, ${when})`).bind(u).run()
+  await like('rl1', "datetime('now', '-1 day')"); await like('rl2', "datetime('now', '-6 days')")
+  await like('rl3', "datetime('now', '-8 days')"); await like('rl4', "datetime('now')")   // too old; hidden user
+  const { body } = await get()
+  assert.equal(body.counts['rl-test'].likes, 3)
+  assert.equal(body.counts['rl-test'].recent_likes, 2)
+  assert.equal(body.counts['smp-test']?.recent_likes, undefined)   // only present when someone liked it in the last 7 days
 })
