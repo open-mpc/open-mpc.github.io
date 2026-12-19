@@ -1,7 +1,7 @@
-// Aggregate counts for every plugin, in five grouped queries (one D1 batch). Hidden reports and hidden users never count, and a
+// Aggregate counts for every plugin, in six grouped queries (one D1 batch). Hidden reports and hidden users never count, and a
 // person counts once per plugin however many reports they filed (docs/COMMUNITY_SIGNALS.md).
 export async function readCounts(db) {
-  const [all, byVersion, likes, sample, recent] = await db.batch([
+  const [all, byVersion, likes, sample, recent, recentLikes] = await db.batch([
     db.prepare(`SELECT r.plugin_id AS id, COUNT(DISTINCT r.user_id) AS n
                 FROM working_reports r JOIN "user" u ON u.id = r.user_id
                 WHERE r.hidden = 0 AND u.hidden = 0 GROUP BY r.plugin_id`),
@@ -20,6 +20,10 @@ export async function readCounts(db) {
     db.prepare(`SELECT r.plugin_id AS id, COUNT(DISTINCT r.user_id) AS n
                 FROM working_reports r JOIN "user" u ON u.id = r.user_id
                 WHERE r.hidden = 0 AND u.hidden = 0 AND r.created_at >= datetime('now', '-7 days') GROUP BY r.plugin_id`),
+    // people who liked it in the last 7 days: Trending counts these too, weighted below a Works for me report
+    db.prepare(`SELECT l.plugin_id AS id, COUNT(*) AS n
+                FROM likes l JOIN "user" u ON u.id = l.user_id
+                WHERE u.hidden = 0 AND l.created_at >= datetime('now', '-7 days') GROUP BY l.plugin_id`),
   ])
   const out = {}
   const slot = id => { if (!out[id]) out[id] = { working: 0, likes: 0, versions: {} }; return out[id] }
@@ -28,6 +32,7 @@ export async function readCounts(db) {
   for (const r of likes.results) slot(r.id).likes = r.n
   for (const r of sample.results) slot(r.id).sample = r.n   // only present when someone reported it on a Sample
   for (const r of recent.results) slot(r.id).recent = r.n   // only present when someone reported it in the last 7 days
+  for (const r of recentLikes.results) slot(r.id).recent_likes = r.n   // only present when someone liked it in the last 7 days
   return out
 }
 
