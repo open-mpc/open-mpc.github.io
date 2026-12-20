@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-20T21:42:59Z",
+ "generated": "2026-12-20T22:48:16Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 45,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 45
+   "downloads": 47
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -244,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 86,
+     "downloads": 87,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -271,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 86
+   "downloads": 87
   },
   {
    "id": "cristobaldion-apex",
@@ -372,7 +372,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 87,
+     "downloads": 89,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -399,7 +399,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 87
+   "downloads": 89
   },
   {
    "id": "creaturesx8",
@@ -499,7 +499,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -538,7 +538,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 48
+   "downloads": 49
   },
   {
    "id": "cristobaldion-fusion",
@@ -637,7 +637,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 77,
+     "downloads": 78,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -664,7 +664,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 77
+   "downloads": 78
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -764,7 +764,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 80,
+     "downloads": 82,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -847,7 +847,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -874,7 +874,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 140
+   "downloads": 143
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -971,7 +971,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 83,
+     "downloads": 84,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -998,7 +998,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 83
+   "downloads": 84
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -1096,7 +1096,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 82,
+     "downloads": 83,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1123,7 +1123,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 82
+   "downloads": 83
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -1223,7 +1223,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 81,
+     "downloads": 84,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1306,7 +1306,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 61,
+     "downloads": 62,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1333,7 +1333,255 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 142
+   "downloads": 146
+  },
+  {
+   "id": "lw-chill",
+   "name": "LW-CHILL - Resonance Suppressor",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Dynamic resonance suppressor for AKAI MPC. Tames harsh resonances and tonal buildup without dulling the mix.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw-chill.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "spectral",
+    "dynamic-eq",
+    "mixing"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "size": 21249458,
+     "defer": true,
+     "sha256": "5217fd99cf231862080e06518bd78c548e199cfdec41cff7b0016f80c0a7c6d3",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-chill",
+      "name": "LW-CHILL - Resonance Suppressor",
+      "version": "1.0.0",
+      "kind": "effect",
+      "uid": "4c774368",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lwchill-arm32.so",
+      "skin": "LIVEWIRED - VST - LW-CHILL - Resonance Suppressor",
+      "folder": "portable/LIVEWIRED - VST - LW-CHILL - Resonance Suppressor",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW-CHILL for AKAI MPC: dynamic resonance suppressor. Finds harsh, ringing frequencies in real time and pulls only those down, the rest of the sound stays untouched. Depth, Sharpness, Selectivity, Soft/Hard mode, two movable sensitivity bands, Attack, Release, frequency range, Linked/Stereo/Mid-Side, Delta listen, HQ/Eco quality. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "5217fd99cf231862080e06518bd78c548e199cfdec41cff7b0016f80c0a7c6d3",
+       "size": 21249458,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.0-901525196-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "00bd046cb26fe5521252f40f8143b1c78c3f6e22b58bb6089d3ea13e89345c3e",
+       "size": 21260481,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.0-901525196-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-chill-v1.0.0/lw-chill-1.0.0-mpc-sdk.zip",
+       "size": 21384140,
+       "sha256": "da885c4c2d8fe48ef4fba779a4ca3dd4c9b9b01bde8dbe63d64a20fea364f612"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.0-901525196-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/k1.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW-CHILL - Resonance Suppressor"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.0",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw-comb",
+   "name": "LW-COMB - Resonant Comb Filter",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Resonant comb filter for AKAI MPC for metallic tones, flanging sweeps and pitched resonances.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw-comb.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "filter-eq",
+   "min_os": "3.10.1",
+   "tags": [
+    "filter",
+    "resonator",
+    "feedback"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "size": 30139986,
+     "defer": true,
+     "sha256": "ddb682845bd4e2e63fb145dcb0b28d2ad7e4ff8761e93bd070a8d3b45a674d9e",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-comb",
+      "name": "LW-COMB - Resonant Comb Filter",
+      "version": "1.0.1",
+      "kind": "effect",
+      "uid": "4c774362",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw-comb-arm32.so",
+      "skin": "LIVEWIRED - VST - LW-COMB - Resonant Comb Filter",
+      "folder": "portable/LIVEWIRED - VST - LW-COMB - Resonant Comb Filter",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW-COMB - Resonant Comb Filter: tuned feedback comb with Comb, Flange and String modes, feedback +/-, damping, 1-3 stages, stereo spread, drive, low cut and Auto Gain. Two LFOs (free or synced to the MPC tempo, 5 waves, target pitch/feedback/damp/mix, stereo phase) and an envelope follower. 48 presets. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ddb682845bd4e2e63fb145dcb0b28d2ad7e4ff8761e93bd070a8d3b45a674d9e",
+       "size": 30139986,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-comb-1.0.1-901526241-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "20cd419e7cd33567e81710366666e0ebb7b8aeab00cba9f6fa1e2bc01685620e",
+       "size": 30146978,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-comb-1.0.1-901526241-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-comb-v1.0.1/lw-comb-1.0.1-mpc-sdk.zip",
+       "size": 30211105,
+       "sha256": "3c551339e53a8e8b39dbf4cd8a39c6342538175887b06a5cbf1c6988d8fb99f2"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-comb-1.0.1-901526241-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW-COMB - Resonant Comb Filter"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.1",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
   },
   {
    "id": "lw-duophase",
@@ -1427,7 +1675,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 8,
+     "downloads": 9,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1454,7 +1702,133 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-20",
-   "downloads": 8
+   "downloads": 9
+  },
+  {
+   "id": "lw-master",
+   "name": "LW-MASTER - Mastering Suite",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Mastering suite for AKAI MPC with EQ, dynamics, stereo width and limiting in one plugin.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw-master.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "mastering",
+    "limiter",
+    "eq",
+    "stereo-width"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "0.9.3",
+     "size": 2656627,
+     "defer": true,
+     "sha256": "12c4acbbbdcc95a4c9778b1a088a0b72b954f8a462f6ecadf4d81a45ce0352a4",
+     "param_compat": 0,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-master",
+      "name": "LW-MASTER",
+      "version": "0.9.3",
+      "kind": "effect",
+      "uid": "4c774d73",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw-master-arm32.so",
+      "skin": "LIVEWIRED - VST - LW-MASTER",
+      "folder": "portable/LIVEWIRED - VST - LW-MASTER",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "LW-MASTER: mastering suite for a master project. TONE (six-band EQ with live graph, adaptive balance towards a target curve, low end), four-band DYN, IMPACT, DETAIL and IMAGER, COLOUR, look-ahead true-peak LIMITER, loudness and true-peak meters, LEARN assistant. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, image, overlayType, polarityType, scaleType, showMinusSign, withNumbers, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "12c4acbbbdcc95a4c9778b1a088a0b72b954f8a462f6ecadf4d81a45ce0352a4",
+       "size": 2656627,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.3-901527236-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "1d6441e453b62e4d30feaed66e7d91085461a5e3344033edf4258a91fc96b1a9",
+       "size": 2667885,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.3-901527236-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-master-v0.9.3/lw-master-0.9.3-mpc-sdk.zip",
+       "size": 2828418,
+       "sha256": "a3c1f3629f97ecf3d299b57046adfeb8e74d1a046dada563b385c1d95e16d967"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.3-901527236-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW-MASTER"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "0.9.3",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
   },
   {
    "id": "lw-master1",
@@ -1553,7 +1927,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1580,7 +1954,1107 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-20",
-   "downloads": 9
+   "downloads": 10
+  },
+  {
+   "id": "lw-raum",
+   "name": "LW-RAUM - 3D Space Processor",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "3D space processor for AKAI MPC that places sounds in a wide, spatial stereo field.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw-raum.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "reverb",
+   "min_os": "3.10.1",
+   "tags": [
+    "3d",
+    "spatial",
+    "stereo-width"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "size": 16199925,
+     "defer": true,
+     "sha256": "9a2042ed8fea1e56d5cc9a47b15e776578034897632e2983d9bf1f954727dc42",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-raum",
+      "name": "LW-RAUM - 3D Space Processor",
+      "version": "1.0.0",
+      "kind": "effect",
+      "uid": "4c77526d",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw-raum-arm32.so",
+      "skin": "LIVEWIRED - VST - LW-RAUM - 3D Space Processor",
+      "folder": "portable/LIVEWIRED - VST - LW-RAUM - 3D Space Processor",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW-RAUM - 3D Space Processor for AKAI MPC: place a track anywhere around the listener (angle, height, distance, width) on headphones or loudspeakers. Touch pad, room reflections with real directions, reverb tail, Doppler, and a motion engine (orbit, pendulum, fly-by, figure 8, spiral, random) free or synced to the MPC tempo. 32 presets. Own DSP and own design. Head filter data derived from the SADIE II database, Copyright 2018 University of York, Apache License 2.0. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, image, overlayType, polarityType, scaleType, showMinusSign, withNumbers, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "9a2042ed8fea1e56d5cc9a47b15e776578034897632e2983d9bf1f954727dc42",
+       "size": 16199925,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-raum-1.0.0-901527478-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "36d4ab733a0851257d1b00cfe56740dca57213a4878fa83b5dc7e2d4f3842c36",
+       "size": 16210556,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-raum-1.0.0-901527478-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-raum-v1.0.0/lw-raum-1.0.0-mpc-sdk.zip",
+       "size": 16335898,
+       "sha256": "2f199b39fa0af1463995f7e9af8c7f84fbe7eed42993d26274a99b927322241e"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-raum-1.0.0-901527478-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW-RAUM - 3D Space Processor"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.0",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw-stripe500",
+   "name": "LW-STRIPE500 - Console Channel Strip (EQ + Preamp)",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "500-series-style channel strip for AKAI MPC: preamp plus 3- and 4-band EQ sections.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw-stripe500.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "mixing",
+   "min_os": "3.10.1",
+   "tags": [
+    "channel-strip",
+    "eq",
+    "console"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.6",
+     "size": 3684257,
+     "defer": true,
+     "sha256": "135e5b7c9a02304e0620e66b0a3ee866bc6eb327c80bd16e357477f81a8e13be",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-stripe500",
+      "name": "LW-STRIPE500",
+      "version": "1.1.6",
+      "kind": "effect",
+      "uid": "4c775335",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw-stripe500-arm32.so",
+      "skin": "LIVEWIRED - VST - LW-STRIPE500",
+      "folder": "portable/LIVEWIRED - VST - LW-STRIPE500",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW-STRIPE500: 500-series style mic/line preamp (pad, polarity, 50 Hz cut, sharp output clip) and a stepped 4-band EQ with a 3-band layout. Own DSP and own design, fitted to measurements. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "135e5b7c9a02304e0620e66b0a3ee866bc6eb327c80bd16e357477f81a8e13be",
+       "size": 3684257,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-stripe500-1.1.6-901528275-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "79cad279d294094d12f8cabdb0688b21592e89bae7c26ed402d7f86e3db0950f",
+       "size": 3693564,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-stripe500-1.1.6-901528275-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-stripe500-v1.1.6/lw-stripe500-1.1.6-mpc-sdk.zip",
+       "size": 3811879,
+       "sha256": "d246138c8594d2f1d7c1ee453395dea0c3a2025de65126ade8ea012306e593b6"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-stripe500-1.1.6-901528275-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW-STRIPE500"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.6",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw102",
+   "name": "LW102 - Master Tape Machine",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Master tape machine for AKAI MPC with tape saturation, headroom control and auto gain.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw102.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "lofi-tape",
+   "min_os": "3.10.1",
+   "tags": [
+    "tape",
+    "reel-to-reel",
+    "saturation",
+    "mastering"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.4.1",
+     "size": 12384535,
+     "defer": true,
+     "sha256": "f2faf55bd83763c2024003f82c5d383f2e2be4685b64d822eefb6a77fece0f17",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw102",
+      "name": "LW102 - Tape Machine",
+      "version": "1.4.1",
+      "kind": "effect",
+      "uid": "4c773132",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw102-arm32.so",
+      "skin": "LIVEWIRED - VST - LW102 - Tape Machine",
+      "folder": "portable/LIVEWIRED - VST - LW102 - Tape Machine",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW102: two-track master tape machine. Record drive with the saturation of four tape formulas, 3.75 to 30 ips with the matching head bump and treble, calibration level, head width, NAB or CCIR EQ, bias, input transformer, wow and flutter, hiss, VU meters. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "f2faf55bd83763c2024003f82c5d383f2e2be4685b64d822eefb6a77fece0f17",
+       "size": 12384535,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.4.1-911590420-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "bb3c6328a8e3955fccccaf6e304a4b5a32339daa5df3c74f0aadce315b896681",
+       "size": 12385971,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.4.1-911590420-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw102-v1.4.1/lw102-1.4.1-mpc-sdk.zip",
+       "size": 12466580,
+       "sha256": "f5db2b401d28e01c850a5cf69e58b76aa1a1551e704eff492d66fb733bba6c1b"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.4.1-911590420-mpc-armv7.zip",
+     "date": "2026-12-20",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.4.1: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW102 - Tape Machine"
+     }
+    },
+    {
+     "version": "1.3.2",
+     "size": 12332828,
+     "defer": true,
+     "sha256": "f03a37f954f7446231437fd4aa3a9a4f65e7ad778a7b92edbae3452976934b7d",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw102",
+      "name": "LW102 - Tape Machine",
+      "version": "1.3.2",
+      "kind": "effect",
+      "uid": "4c773132",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw102-arm32.so",
+      "skin": "LIVEWIRED - VST - LW102 - Tape Machine",
+      "folder": "portable/LIVEWIRED - VST - LW102 - Tape Machine",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW102: two-track master tape machine. Record drive with the saturation of four tape formulas, 3.75 to 30 ips with the matching head bump and treble, calibration level, head width, NAB or CCIR EQ, bias, input transformer, wow and flutter, hiss, VU meters. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "f03a37f954f7446231437fd4aa3a9a4f65e7ad778a7b92edbae3452976934b7d",
+       "size": 12332828,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.3.2-901528505-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "59e1ae5526c23cecc16b566f5acbcc870538068d7f5ed3271207d8d6bdc1cf63",
+       "size": 12334784,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.3.2-901528505-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw102-v1.3.2/lw102-1.3.2-mpc-sdk.zip",
+       "size": 12413993,
+       "sha256": "2b5b90cad72bd6c525677afd9e0106e1376befa7500593331754ab579bb8d126"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw102-1.3.2-901528505-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW102 - Tape Machine"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.4.1",
+   "latest_beta": null,
+   "updated": "2026-12-20",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw1580",
+   "name": "LW1580 - Digital Delay & Pitch",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Early-80s-style studio digital delay with pitch shifting for AKAI MPC.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw1580.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "delay",
+   "min_os": "3.10.1",
+   "tags": [
+    "pitch-shifter",
+    "digital",
+    "vintage"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.5",
+     "size": 3801604,
+     "defer": true,
+     "sha256": "2af68fcb06000f397095893c756712956521262c9de8fff8370f1f0b1c246ede",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw1580",
+      "name": "LW1580 - Digital Delay & Pitch",
+      "version": "1.0.5",
+      "kind": "effect",
+      "uid": "4c596237",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw1580---digital-delay---pitch-arm32.so",
+      "skin": "LIVEWIRED - VST - LW1580 - Digital Delay & Pitch",
+      "folder": "portable/LIVEWIRED - VST - LW1580 - Digital Delay & Pitch",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW1580 - Digital Delay & Pitch: Tape echo after the 70s echo boxes: intensity up to runaway self-oscillation, darkening repeats, motor wow, saturation per pass, free or tempo synced. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "2af68fcb06000f397095893c756712956521262c9de8fff8370f1f0b1c246ede",
+       "size": 3801604,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw1580-1.0.5-901528998-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "54683109c058d2089d7ed0df3a03a34a5089259e42df0107c1e7040ba56f5807",
+       "size": 3808145,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw1580-1.0.5-901528998-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw1580-v1.0.5/lw1580-1.0.5-mpc-sdk.zip",
+       "size": 3875507,
+       "sha256": "c86dbcb6cfa6aae7d48fbe498158a1b4c95cf982fd3e5f7780962b5a79260c06"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw1580-1.0.5-901528998-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW1580 - Digital Delay & Pitch"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.5",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw16",
+   "name": "LW16 - 80s Digital Reverb",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "80s-style 16-bit digital reverb for AKAI MPC with classic halls, plates and nonlinear programs.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw16.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "reverb",
+   "min_os": "3.10.1",
+   "tags": [
+    "digital",
+    "vintage"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "0.9.6",
+     "size": 8404598,
+     "defer": true,
+     "sha256": "02d0d61eb0151aaa17f5695c51633dc57d723d0eea14ee6200dfeb0d22b4c51a",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw16",
+      "name": "LW16 - 80s Digital Reverb",
+      "version": "0.9.6",
+      "kind": "effect",
+      "uid": "4c42566c",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw16-arm32.so",
+      "skin": "LIVEWIRED - VST - LW16 - 80s Digital Reverb",
+      "folder": "portable/LIVEWIRED - VST - LW16 - 80s Digital Reverb",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "LW16: 16-bit digital reverb in the character of the classic early-80s studio rack reverbs. 13 programs: Ambience, Rooms, Halls, Plates, Nonlin, Reverse, Echo and Chorus reverb, with pre-delay, decay and low/high decay filter. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "02d0d61eb0151aaa17f5695c51633dc57d723d0eea14ee6200dfeb0d22b4c51a",
+       "size": 8404598,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.6-911591069-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "1345fd08e4a96f31881fa184ed1cacbb094cfffb84cff8f841764e5f954751a8",
+       "size": 8412650,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.6-911591069-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw16-v0.9.6/lw16-0.9.6-mpc-sdk.zip",
+       "size": 8491577,
+       "sha256": "313cac2710a22cac27d0ece84899493ac53dd825cf6e0de214e3c287c11ff54b"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.6-911591069-mpc-armv7.zip",
+     "date": "2026-12-20",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.6: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW16 - 80s Digital Reverb"
+     }
+    },
+    {
+     "version": "0.9.5",
+     "size": 8404071,
+     "defer": true,
+     "sha256": "ff898699ae0fe101ed839cfa71fdefca5487208efe788d7a0d177b5d3aeb3f12",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw16",
+      "name": "LW16 - 80s Digital Reverb",
+      "version": "0.9.5",
+      "kind": "effect",
+      "uid": "4c42566c",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw16-arm32.so",
+      "skin": "LIVEWIRED - VST - LW16 - 80s Digital Reverb",
+      "folder": "portable/LIVEWIRED - VST - LW16 - 80s Digital Reverb",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "LW16: 16-bit digital reverb in the character of the classic early-80s studio rack reverbs. 13 programs: Ambience, Rooms, Halls, Plates, Nonlin, Reverse, Echo and Chorus reverb, with pre-delay, decay and low/high decay filter. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ff898699ae0fe101ed839cfa71fdefca5487208efe788d7a0d177b5d3aeb3f12",
+       "size": 8404071,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.5-901529281-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "188a6bb5ab29a4d64698d13bd0c9c1a8a5d84943b10c38f0dfc24a5195065fe1",
+       "size": 8412042,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.5-901529281-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw16-v0.9.5/lw16-0.9.5-mpc-sdk.zip",
+       "size": 8490441,
+       "sha256": "73681b39497372f89401dde66199ac2d58137d396ccd312dab7438a0a2942cbb"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw16-0.9.5-901529281-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW16 - 80s Digital Reverb"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "0.9.6",
+   "latest_beta": null,
+   "updated": "2026-12-20",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw160",
+   "name": "LW160 - Punchy VCA Compressor",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Punchy VCA compressor for AKAI MPC for snappy drums and bass.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw160.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "compressor",
+    "punch",
+    "drums"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.2.4",
+     "size": 4855049,
+     "defer": true,
+     "sha256": "f8e398e9339d389baadc1e26207ccd393d5c21809260742cb3dfa7e0c43c5cec",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw160",
+      "name": "LW160 - VCA Compressor",
+      "version": "1.2.4",
+      "kind": "effect",
+      "uid": "4c773136",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw160-arm32.so",
+      "skin": "LIVEWIRED - VST - LW160 - VCA Compressor",
+      "folder": "portable/LIVEWIRED - VST - LW160 - VCA Compressor",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW160: RMS-detecting VCA compressor / limiter in the style of the classic three-knob studio VCA compressor. Threshold, Compression (1:1 to infinity:1), Output Gain, side-chain filter, mix, VU meter. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "f8e398e9339d389baadc1e26207ccd393d5c21809260742cb3dfa7e0c43c5cec",
+       "size": 4855049,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.4-911285630-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "6d7a6262198883f2cdc460fbae23446e460ea531592500c0cd70ea534b6000e6",
+       "size": 4861532,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.4-911285630-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw160-v1.2.4/lw160-1.2.4-mpc-sdk.zip",
+       "size": 4930066,
+       "sha256": "7e5e33841358467be74fafbf751316f246d01ab0f32e0356c0639eac142a9ba0"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.4-911285630-mpc-armv7.zip",
+     "date": "2026-12-20",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.4: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW160 - VCA Compressor"
+     }
+    },
+    {
+     "version": "1.2.3",
+     "size": 4854480,
+     "defer": true,
+     "sha256": "71281193c47841a20d2ee4f44a9bafdf01f9d30daf6992810cd895ee4cef29c1",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw160",
+      "name": "LW160 - VCA Compressor",
+      "version": "1.2.3",
+      "kind": "effect",
+      "uid": "4c773136",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw160-arm32.so",
+      "skin": "LIVEWIRED - VST - LW160 - VCA Compressor",
+      "folder": "portable/LIVEWIRED - VST - LW160 - VCA Compressor",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW160: RMS-detecting VCA compressor / limiter in the style of the classic three-knob studio VCA compressor. Threshold, Compression (1:1 to infinity:1), Output Gain, side-chain filter, mix, VU meter. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "71281193c47841a20d2ee4f44a9bafdf01f9d30daf6992810cd895ee4cef29c1",
+       "size": 4854480,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.3-901529751-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "ced56fb6411c90d37c0ded3003959897157e7ce176e4018b9404af53cf77af14",
+       "size": 4861021,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.3-901529751-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw160-v1.2.3/lw160-1.2.3-mpc-sdk.zip",
+       "size": 4928993,
+       "sha256": "211ac0541a728ce5da588ec1b57bb2e8338a72d10b91fa0e378810186b08cda2"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw160-1.2.3-901529751-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW160 - VCA Compressor"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.2.4",
+   "latest_beta": null,
+   "updated": "2026-12-20",
+   "added": "2026-12-20",
+   "downloads": 0
+  },
+  {
+   "id": "lw201",
+   "name": "LW201 - Tape Echo + Spring",
+   "author": "LIVEWIRED",
+   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Space-echo-style tape delay with spring reverb for AKAI MPC. Wow, flutter and tape saturation included.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Ygetm999/Ygetm999-lw-manager-packages/10c0e9f99e0b17d4a82b6da3c00a3be9b04e2c14/media/lw201.jpg",
+   "homepage": "https://eugenegetman.com",
+   "style": "delay",
+   "min_os": "3.10.1",
+   "tags": [
+    "tape-echo",
+    "spring",
+    "wow-flutter"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.3.1",
+     "size": 3664855,
+     "defer": true,
+     "sha256": "d524f02545b119e6323feab91c07d7e99824ab9b7c4ab03e818b94f9af6946bb",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw201",
+      "name": "LW201 Tape Echo",
+      "version": "1.3.1",
+      "kind": "effect",
+      "uid": "4c73467a",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw201-tape-echo-arm32.so",
+      "skin": "LIVEWIRED - VST - LW201 Tape Echo",
+      "folder": "portable/LIVEWIRED - VST - LW201 Tape Echo",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW201 Tape Echo: Tape echo + spring reverb after the 70s tape-loop echo units: three heads, head switch, intensity runaway, wow, worn tape, splice thump. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "d524f02545b119e6323feab91c07d7e99824ab9b7c4ab03e818b94f9af6946bb",
+       "size": 3664855,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw201-1.3.1-901529997-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "816bcd2433270bd3e95a7094a3c657ec20698224ee2f3fbb4eae46ba0af446b4",
+       "size": 3670953,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw201-1.3.1-901529997-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw201-v1.3.1/lw201-1.3.1-mpc-sdk.zip",
+       "size": 3740646,
+       "sha256": "c2d3d580e7ae33e23d0bb3c43611aa958f72eaa10120f5636a5d52640427c6a0"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw201-1.3.1-901529997-mpc-armv7.zip",
+     "date": "2026-12-18",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW201 Tape Echo"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.3.1",
+   "latest_beta": null,
+   "updated": "2026-12-18",
+   "added": "2026-12-20",
+   "downloads": 0
   },
   {
    "id": "lw250",
@@ -1676,7 +3150,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.3: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 4,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1757,7 +3231,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1784,7 +3258,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-20",
-   "downloads": 11
+   "downloads": 15
   },
   {
    "id": "lw2a",
@@ -1879,7 +3353,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.4: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 4,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1960,7 +3434,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 11,
+     "downloads": 12,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1987,7 +3461,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-20",
-   "downloads": 11
+   "downloads": 16
   },
   {
    "id": "lwq",
@@ -2081,7 +3555,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.9: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 3,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2162,7 +3636,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2189,7 +3663,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-20",
-   "downloads": 9
+   "downloads": 13
   },
   {
    "id": "mewdyfx",
@@ -2289,7 +3763,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2382,7 +3856,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2476,7 +3950,7 @@
       "max_glibc not recorded",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 77,
+     "downloads": 78,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2515,7 +3989,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-14",
-   "downloads": 187
+   "downloads": 190
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -2613,7 +4087,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 79,
+     "downloads": 81,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2640,7 +4114,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 79
+   "downloads": 81
   },
   {
    "id": "cristobaldion-mpc-2a",
@@ -2739,7 +4213,7 @@
      "notes": "MPC-2A 1.1.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nOptical tube compressor modelled on the circuit of a classic 1960s optical levelling amplifier: Input, Threshold, Output and Compress / Limit, programme-dependent attack and release from the optical cell's memory, gain-reduction meter and clip lamps. 1.1.0 (2026-12-15): the circuit runs at twice the sample rate with an anti-aliased detector (bright material stays clean), 31 samples of latency, stops processing on silence; compression unchanged. MPC X CPU: about 9.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-2a-1.1.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2766,7 +4240,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 43
+   "downloads": 44
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -2863,7 +4337,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 78,
+     "downloads": 79,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2890,7 +4364,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 78
+   "downloads": 79
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -2987,7 +4461,7 @@
      "notes": "MPL-1 1.12.0 for standalone MPC, by Chris (Cristobal) Dion.\n\nInput Trim, Threshold, Gain and True Peak now share one page. Hold and release follow the music. Latency stays at 68 samples. True Peak starts off. On MPC Sample, use Threshold and Trim, with Gain and True Peak on Shift.\n\n**Before you update, save a copy of your project and keep your old ZIP.** The plugin ID stays the same. Threshold and Gain carry over. Timing is automatic, stereo link is fixed at 75%, peak shaping runs at 4\u00d7 and the sample ceiling is \u22120.5 dBFS. Old manual timing, link, ceiling, oversampling and Power settings no longer apply. Check insert bypass and bounce any audio you need to recall exactly.\n\nUse Open MPC\u2019s Plugin Manager or unzip `mpl-1-1.12.0-mpc-sdk.zip` and copy the plugin folder into `VST2 Plugins` on an MPC drive. Requires MPC OS 3.10.1 or later with Enable Enhancements and External Plugin Support enabled under Preferences \u2192 Enhancements (Beta). For Knob FX on MPC Sample, use firmware 1.4.0 or later and enable MIDI Config \u2192 Dev Enhancements (Beta) \u2192 Custom Plug-In Support.\n\n[Setup, full download and user guide](https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/)\n\nFreeware, provided AS IS. MPC and Akai Professional are trademarks of inMusic Brands, Inc. This independent plugin has no affiliation with inMusic Brands, Inc.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1,
+     "downloads": 3,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3071,7 +4545,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 77,
+     "downloads": 78,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3155,7 +4629,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3182,7 +4656,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-15",
-   "downloads": 138
+   "downloads": 142
   },
   {
    "id": "rheezo-drums",
@@ -3275,7 +4749,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 7,
+     "downloads": 8,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3358,7 +4832,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 4,
+     "downloads": 5,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3442,7 +4916,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 83,
+     "downloads": 84,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3477,7 +4951,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 94
+   "downloads": 97
   },
   {
    "id": "rheezo-master",
@@ -3570,7 +5044,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 8,
+     "downloads": 9,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3655,7 +5129,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3690,7 +5164,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 93
+   "downloads": 95
   },
   {
    "id": "cristobaldion-sonteq",
@@ -3787,7 +5261,7 @@
      "notes": "SONTEQ 1.0.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nFive-band stereo mastering equalizer: low and high shelves (low at 50 or 100 Hz, high at 10 kHz) and three overlapping bells with Frequency, Shape and Gain, plus an Input trim. The bands interact as in the modelled circuit; no saturation or noise is added. 16 samples of latency, stops processing on silence. 1.0.0 (2026-12-15): first release. MPC X CPU: about 2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `sonteq-1.0.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3814,7 +5288,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 37
+   "downloads": 38
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -3913,7 +5387,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 80,
+     "downloads": 82,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3940,7 +5414,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 80
+   "downloads": 82
   },
   {
    "id": "summit",
@@ -4035,7 +5509,7 @@
      "notes": "First release of Summit: a dreamy granular effect for any track. It turns the last few seconds of whatever plays into a drifting cloud of grains, with Mist, a huge, soft reverb, on its own level.\r\n\r\nDownload `summit-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Summit` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Built for 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
      "warnings": [],
-     "downloads": 60,
+     "downloads": 63,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4062,7 +5536,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 60
+   "downloads": 63
   },
   {
    "id": "valley",
@@ -4161,7 +5635,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 69,
+     "downloads": 72,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4188,7 +5662,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 69
+   "downloads": 72
   },
   {
    "id": "vintage-vocoder-fx",
@@ -4286,7 +5760,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 41,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4313,7 +5787,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 41
+   "downloads": 42
   },
   {
    "id": "vintage-vocoder-sender",
@@ -4407,7 +5881,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 41,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4435,7 +5909,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 41
+   "downloads": 42
   },
   {
    "id": "pi3pix",
@@ -4537,7 +6011,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 68,
+     "downloads": 71,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4564,7 +6038,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 68
+   "downloads": 71
   },
   {
    "id": "piment",
@@ -4667,7 +6141,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 74,
+     "downloads": 77,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4754,7 +6228,7 @@
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 63,
+     "downloads": 64,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4781,7 +6255,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 137
+   "downloads": 141
   },
   {
    "id": "pitonic",
@@ -4881,7 +6355,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 93,
+     "downloads": 94,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4964,7 +6438,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 69,
+     "downloads": 70,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4991,7 +6465,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 162
+   "downloads": 164
   },
   {
    "id": "pittoresq",
@@ -5092,7 +6566,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 75,
+     "downloads": 77,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5176,7 +6650,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 63,
+     "downloads": 64,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5260,7 +6734,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 63,
+     "downloads": 64,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5287,7 +6761,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 201
+   "downloads": 205
   }
  ]
 }
