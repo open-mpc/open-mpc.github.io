@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-20T12:39:01Z",
+ "generated": "2026-12-20T13:34:12Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 37
+   "downloads": 38
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -244,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 82,
+     "downloads": 83,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -271,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 82
+   "downloads": 83
   },
   {
    "id": "cristobaldion-apex",
@@ -372,7 +372,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 83,
+     "downloads": 84,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -399,7 +399,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 83
+   "downloads": 84
   },
   {
    "id": "creaturesx8",
@@ -499,7 +499,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -538,7 +538,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 43
+   "downloads": 44
   },
   {
    "id": "cristobaldion-fusion",
@@ -637,7 +637,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 72,
+     "downloads": 73,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -664,7 +664,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 72
+   "downloads": 73
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -764,7 +764,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 76,
+     "downloads": 77,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -847,7 +847,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 57,
+     "downloads": 58,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -874,7 +874,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 133
+   "downloads": 135
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -971,7 +971,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 78,
+     "downloads": 79,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -998,7 +998,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 78
+   "downloads": 79
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -1096,7 +1096,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 77,
+     "downloads": 78,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1123,7 +1123,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 77
+   "downloads": 78
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -1223,7 +1223,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 76,
+     "downloads": 77,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1306,7 +1306,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 58,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1333,7 +1333,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 134
+   "downloads": 136
   },
   {
    "id": "lw-duophase",
@@ -1676,7 +1676,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 1,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1703,7 +1703,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-20",
-   "downloads": 0
+   "downloads": 1
   },
   {
    "id": "lw2a",
@@ -1798,7 +1798,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 1,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1825,7 +1825,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-20",
-   "downloads": 0
+   "downloads": 1
   },
   {
    "id": "lwq",
@@ -2046,7 +2046,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2139,7 +2139,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 52,
+     "downloads": 53,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2233,7 +2233,7 @@
       "max_glibc not recorded",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 74,
+     "downloads": 75,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2272,7 +2272,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-14",
-   "downloads": 176
+   "downloads": 179
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -2370,7 +2370,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 75,
+     "downloads": 76,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2397,7 +2397,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 75
+   "downloads": 76
   },
   {
    "id": "cristobaldion-mpc-2a",
@@ -2496,7 +2496,7 @@
      "notes": "MPC-2A 1.1.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nOptical tube compressor modelled on the circuit of a classic 1960s optical levelling amplifier: Input, Threshold, Output and Compress / Limit, programme-dependent attack and release from the optical cell's memory, gain-reduction meter and clip lamps. 1.1.0 (2026-12-15): the circuit runs at twice the sample rate with an anti-aliased detector (bright material stays clean), 31 samples of latency, stops processing on silence; compression unchanged. MPC X CPU: about 9.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-2a-1.1.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 35,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2523,7 +2523,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 35
+   "downloads": 37
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -2620,7 +2620,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 73,
+     "downloads": 74,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2647,7 +2647,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 73
+   "downloads": 74
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -2746,7 +2746,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 71,
+     "downloads": 72,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2830,7 +2830,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2857,7 +2857,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 126
+   "downloads": 128
   },
   {
    "id": "rheezo-drums",
@@ -2882,6 +2882,89 @@
    "source_available": false,
    "distribution": "release",
    "versions": [
+    {
+     "version": "1.3.1",
+     "size": 3541751,
+     "defer": true,
+     "sha256": "ceb510a05c02e77173940f42bdc525f6b40610e59d3adef7bd0eed2c5a45e990",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "rheezo-drums",
+      "name": "Rheezo Drums",
+      "version": "1.3.1",
+      "kind": "effect",
+      "uid": "52445331",
+      "manufacturer": "Rheezo",
+      "layout": "portable",
+      "so": "VST/rheezo-drums-arm32.so",
+      "skin": "Rheezo - VST - Rheezo Drums",
+      "folder": "portable/Rheezo - VST - Rheezo Drums",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Rheezo Drums: a simple console-style channel strip for one drum at a time - trim, drive, low cut, sidechain detector filter, 4-band EQ and a fast, punchy hard-knee compressor. No Mix, no switches, no hidden pages.",
+      "requires": "",
+      "source_repo": "donrizalito210/rheezo-mpc-plugin",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "ceb510a05c02e77173940f42bdc525f6b40610e59d3adef7bd0eed2c5a45e990",
+       "size": 3541751,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.3.1-910666224-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "2a3308c54c7c15445998361bd00351d80ca35d521e361fc19c15f89f4db73e17",
+       "size": 3547890,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.3.1-910666224-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/rheezo-drums-1.3.1-910666224-mpc-armv7.zip",
+     "date": "2026-12-20",
+     "channel": "stable",
+     "notes": "A console-style drum channel strip for the MPC: input trim and drive, low cut, 4-band EQ, hard-knee compression and output, with 14 presets for kick, snare and hats.\r\n\r\nNew in v1.3.1 (the v1.3.0 build was never published): a completely new interface matching Rheezo Master \u2014 four integrated 3D console blocks in aged grey metal with the logo engraved into the surface, framed help page and reduced QR code on the help tab only. Also new: a Sidechain knob (20-200 Hz) that makes the compressor ignore lows below the chosen frequency, so the kick pumps the rest less; at 20 Hz it is off and the sound is exactly as before. All 14 presets are reworked around the Sidechain. Existing projects keep their settings.\r\n\r\nRequires MPC OS 3.10.1 or later with External Plugin Support enabled. Free closed-source plugin by Rheezo \u2014 Instagram @RHEEZO.",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC Key 61",
+       "firmware": "3.11.0",
+       "date": "2026-12-20"
+      }
+     ],
+     "vst2": {
+      "folder": "Rheezo - VST - Rheezo Drums"
+     }
+    },
     {
      "version": "1.2.1",
      "size": 4355427,
@@ -2950,7 +3033,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 1,
+     "downloads": 2,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3034,7 +3117,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 80,
+     "downloads": 81,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3065,11 +3148,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "1.2.1",
+   "latest": "1.3.1",
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 81
+   "downloads": 83
   },
   {
    "id": "rheezo-master",
@@ -3247,7 +3330,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 82,
+     "downloads": 83,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3282,7 +3365,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 82
+   "downloads": 83
   },
   {
    "id": "cristobaldion-sonteq",
@@ -3379,7 +3462,7 @@
      "notes": "SONTEQ 1.0.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nFive-band stereo mastering equalizer: low and high shelves (low at 50 or 100 Hz, high at 10 kHz) and three overlapping bells with Frequency, Shape and Gain, plus an Input trim. The bands interact as in the modelled circuit; no saturation or noise is added. 16 samples of latency, stops processing on silence. 1.0.0 (2026-12-15): first release. MPC X CPU: about 2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `sonteq-1.0.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 30,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3406,7 +3489,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 30
+   "downloads": 31
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -3505,7 +3588,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 73,
+     "downloads": 74,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3532,7 +3615,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 73
+   "downloads": 74
   },
   {
    "id": "summit",
@@ -3627,7 +3710,7 @@
      "notes": "First release of Summit: a dreamy granular effect for any track. It turns the last few seconds of whatever plays into a drifting cloud of grains, with Mist, a huge, soft reverb, on its own level.\r\n\r\nDownload `summit-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Summit` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Built for 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
      "warnings": [],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3654,7 +3737,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 54
+   "downloads": 55
   },
   {
    "id": "valley",
@@ -3753,7 +3836,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 66,
+     "downloads": 67,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3780,7 +3863,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 66
+   "downloads": 67
   },
   {
    "id": "vintage-vocoder-fx",
@@ -3878,7 +3961,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 36,
+     "downloads": 37,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3905,7 +3988,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 36
+   "downloads": 37
   },
   {
    "id": "vintage-vocoder-sender",
@@ -3999,7 +4082,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4027,7 +4110,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 37
+   "downloads": 38
   },
   {
    "id": "pi3pix",
@@ -4129,7 +4212,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 64,
+     "downloads": 65,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4156,7 +4239,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 64
+   "downloads": 65
   },
   {
    "id": "piment",
@@ -4259,7 +4342,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 69,
+     "downloads": 70,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4346,7 +4429,7 @@
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4373,7 +4456,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 129
+   "downloads": 131
   },
   {
    "id": "pitonic",
@@ -4473,7 +4556,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 88,
+     "downloads": 89,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4556,7 +4639,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 66,
+     "downloads": 67,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4583,7 +4666,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 154
+   "downloads": 156
   },
   {
    "id": "pittoresq",
@@ -4684,7 +4767,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 70,
+     "downloads": 71,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4768,7 +4851,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4852,7 +4935,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 60,
+     "downloads": 61,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4879,7 +4962,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 190
+   "downloads": 193
   }
  ]
 }
