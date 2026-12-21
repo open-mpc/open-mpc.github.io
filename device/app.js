@@ -470,17 +470,17 @@ function grid(title, crumb, head) {
   const pills = [F.kind && !onShelf && ['kind', kindLabel[F.kind]], F.style && ['style', styleOptLabel(F.style)], F.dev && ['dev', F.dev], F.source && ['source', F.source === 'closed' ? 'Closed source' : 'Open source'],
     F.tested && ['tested', F.tested === 'mine' ? 'Tested on ' + devLabel() : 'Tested on any device'], F.q && ['q', '“' + F.q + '”'], ...F.tags.map(t => ['tag:' + t, t])].filter(Boolean);
   $('#view').innerHTML = `${head || `<div class="head"><div><h1>${esc(title)}</h1></div></div>`}
-  <div class="bar">
+  <div class="bar fbar">
     ${dropdown('kind', F.kind ? kindLabel[F.kind] : 'Kind', F.kind, opts('kind', [['', 'All kinds'], ...['instrument', 'effect', 'midi', 'addin'].filter(k => kinds[k]).map(k => [k, kindLabel[k], kinds[k]])], F.kind))}
     ${dropdown('style', F.style ? styleOptLabel(F.style) : 'Style', F.style, opts('style', [['', 'All styles'], ...styleOpts], F.style))}
     ${dropdown('tags', F.tags.length ? 'Tags · ' + F.tags.length : 'Tags', F.tags, tagOpts, true)}
     ${dropdown('dev', F.dev || 'Developer', F.dev, opts('dev', [['', 'All developers'], ...devOpts], F.dev), true)}
     ${dropdown('tested', F.tested ? 'Tested' : 'Quality', F.tested, opts('tested', [['', 'Anything listed'], ['mine', 'Tested on my ' + devLabel()], ['any', 'Tested on any device']], F.tested))}
     ${dropdown('source', F.source ? (F.source === 'closed' ? 'Closed source' : 'Open source') : 'Source', F.source, opts('source', [['', 'Open and closed'], ['open', 'Open source', srcs.open], ['closed', 'Closed source', srcs.closed]], F.source))}
-    <div class="right">${dropdown('sort', 'Sort: ' + SORTS.find(s => s[0] === F.sort)[1], '', opts('sort', SORTS, F.sort))}
+    <div class="right"><button class="ghost ftog" type="button" data-ftog>Filters${pills.length ? ' · ' + pills.length : ''}</button>${dropdown('sort', 'Sort: ' + SORTS.find(s => s[0] === F.sort)[1], '', opts('sort', SORTS, F.sort))}
     <div class="seg" role="group" aria-label="View"><button type="button" data-view="grid" aria-pressed="${F.view === 'grid'}">Grid</button><button type="button" data-view="list" aria-pressed="${F.view === 'list'}">List</button></div></div>
   </div>
-  <div class="bar"><label class="chk"><input type="checkbox" id="spread" ${F.spread ? 'checked' : ''}>Spread developers</label><label class="chk"><input type="checkbox" id="exp" ${F.exp ? 'checked' : ''}>Show experimental</label>
+  <div class="bar fchk"><label class="chk"><input type="checkbox" id="spread" ${F.spread ? 'checked' : ''}>Spread developers</label><label class="chk"><input type="checkbox" id="exp" ${F.exp ? 'checked' : ''}>Show experimental</label>
     <div class="right"><button class="ghost" type="button" id="save">Save this filter</button>${pills.length ? '<button class="ghost" type="button" id="clear">Clear all</button>' : ''}</div></div>
   ${pills.length ? `<div class="pills">${pills.map(([k, l]) => `<button class="pill" type="button" data-rm="${esc(k)}">${esc(l)}</button>`).join('')}</div>` : ''}
   <p class="count">${base.length} plugins${items.length !== base.length ? `, shown as ${items.length} cards (collections fold into one)` : ''}</p>
@@ -544,7 +544,7 @@ function developer(s) {
     ${tipBtn((mine.find(e => e.tip) || {}).tip, name)}<button class="btn${follows.has(name) ? ' primary' : ''}" type="button" data-follow="${esc(name)}">${follows.has(name) ? 'Following' : 'Follow'}</button></div>
     ${cs.length ? `<h3>Collections</h3><div class="grid">${cs.map(c => collCard(c, E.filter(e => e.col === c.id))).join('')}</div>` : ''}
     <div class="head" style="margin-top:28px"><h3 style="margin:0">Plugins <small>${loose.length}</small></h3>
-      <div class="seg" role="group" aria-label="Sort">${DS.map(([v, l]) => `<button type="button" data-devsort="${v}" aria-pressed="${devSort === v}">${l}</button>`).join('')}</div></div>
+      <select class="devsel" data-devsortsel aria-label="Sort">${DS.map(([v, l]) => `<option value="${v}"${devSort === v ? ' selected' : ''}>${l}</option>`).join('')}</select><div class="seg devseg" role="group" aria-label="Sort">${DS.map(([v, l]) => `<button type="button" data-devsort="${v}" aria-pressed="${devSort === v}">${l}</button>`).join('')}</div></div>
     <div class="grid" style="margin-top:14px">${loose.map(card).join('')}</div>`;
 }
 function collection(id) {
@@ -564,16 +564,39 @@ function pack(id) {
     <p class="note">Example pack picked automatically from the catalog. Real packs would be curated JSON files in the registry.</p><div class="grid" style="margin-top:14px">${p.m.map(card).join('')}</div>`;
 }
 const DEVSORTS = [['n', 'Plugins', 'plugins'], ['dl', 'Downloads', 'downloads'], ['wf', 'Works for me', 'Works for me'], ['lk', 'Likes', 'likes'], ['t', 'Tested', 'tested'], ['ad', 'Newest', ''], ['a', 'Name', '']];
-let devsSort = 'n';
+let devsSort = 'n', devsView = 'bars', devsQ = '', devsF = 'all';
+const DEVFILTERS = [['all', 'Everyone'], ['active', 'Updated in the last 30 days'], ['tested', 'Has device-tested plugins']];
+function devsData() {
+  const [key, , unit] = DEVSORTS.find(x => x[0] === devsSort), q = devsQ.trim().toLowerCase();
+  const list = devs.filter(d => (!q || d.a.toLowerCase().includes(q)) && (devsF === 'all' || (devsF === 'active' ? days(d.up) <= 30 : d.t > 0)))
+    .sort((x, y) => key === 'a' ? x.a.localeCompare(y.a) : key === 'ad' ? y.ad.localeCompare(x.ad) : y[key] - x[key] || y.dl - x.dl);
+  return {key, unit, list};
+}
+function devsRows() {
+  const {key, unit, list} = devsData();
+  if (!list.length) return '<p class="lead">No developer matches.</p>';
+  if (devsView === 'bars') {
+    const max = Math.max(1, ...list.map(d => typeof d[key] === 'number' ? d[key] : 0));
+    const val = d => key === 'ad' ? `<b>${ago(d.ad)}</b>newest plugin` : key === 'a' ? `<b>${d.n}</b>plugins` : `<b>${key === 'dl' ? kfmt(d.dl) : d[key]}</b>${unit}`;
+    return list.map(d => `<a class="devrow" href="#dev-${esc(slug(d.a))}"><div><b>${esc(d.a)}</b><br><small>${d.n} plugins · ${d.t} tested · ${kfmt(d.dl)} downloads · ${d.wf} working · ${d.lk} likes</small></div><div class="barw">${typeof d[key] === 'number' ? `<i style="width:${d[key] / max * 100}%"></i>` : ''}</div><div class="v">${val(d)}</div></a>`).join('');
+  }
+  return `<div class="devgrid">${list.map(d => `<article class="devcard"><a class="dvhead" href="#dev-${esc(slug(d.a))}"><b>${esc(d.a)}</b><small>${d.n} plugin${d.n === 1 ? '' : 's'} · last update ${ago(d.up)}</small></a>
+    <div class="dvthumbs">${d.top.map(e => `<a href="#p-${esc(e.id)}" title="${esc(e.n)}">${thumb(e)}</a>`).join('')}</div>
+    <dl class="dvstats"><div><dt>Downloads</dt><dd>${kfmt(d.dl)}</dd></div><div><dt>Works for me</dt><dd>${d.wf}</dd></div><div><dt>Likes</dt><dd>${d.lk}</dd></div></dl>
+    <div class="dvtest" title="${d.t} of ${d.n} plugins tested on a device by the developer"><span><i style="width:${d.t / d.n * 100}%"></i></span>Tested ${d.t} of ${d.n}</div>
+    <div class="dvfoot"><small>${d.g2 ? 'Gen2 ' + d.g2 : ''}${d.g2 && d.g1 ? ' · ' : ''}${d.g1 ? 'Gen1-only ' + d.g1 : ''}</small><button class="btn${follows.has(d.a) ? ' primary' : ''}" type="button" data-follow="${esc(d.a)}">${follows.has(d.a) ? 'Following' : 'Follow'}</button></div></article>`).join('')}</div>`;
+}
 function developers() {
   crumbs([['Developers', 'developers']]);
-  const [key, , unit] = DEVSORTS.find(x => x[0] === devsSort);
-  const list = devs.slice().sort((x, y) => key === 'a' ? x.a.localeCompare(y.a) : key === 'ad' ? y.ad.localeCompare(x.ad) : y[key] - x[key] || y.dl - x.dl);
-  const max = Math.max(1, ...list.map(d => typeof d[key] === 'number' ? d[key] : 0));
-  const val = d => key === 'ad' ? `<b>${ago(d.ad)}</b>newest plugin` : key === 'a' ? `<b>${d.n}</b>plugins` : `<b>${key === 'dl' ? kfmt(d.dl) : d[key]}</b>${unit}`;
+  const sum = k => devs.reduce((t, d) => t + d[k], 0);
+  const stat = (v, l) => `<div><b>${v}</b><span>${l}</span></div>`;
   $('#view').innerHTML = `<div class="head"><div><h1>Developers</h1><p class="lead">${devs.length} people and teams publish to the catalog. Follow one to see their new plugins in your feed.</p></div></div>
+    <div class="devtotals">${stat(devs.length, 'developers')}${stat(sum('n'), 'plugins')}${stat(sum('dl') >= 1e6 ? (sum('dl') / 1e6).toFixed(1) + 'M' : kfmt(sum('dl')), 'downloads')}${stat(sum('t'), 'tested on a device')}${stat(sum('wf'), 'Works for me')}${stat(sum('lk'), 'likes')}</div>
+    <div class="devtools"><input id="devq" type="search" placeholder="Find a developer" value="${esc(devsQ)}" aria-label="Find a developer">
+      <select id="devf" aria-label="Show">${DEVFILTERS.map(([v, l]) => `<option value="${v}"${devsF === v ? ' selected' : ''}>${l}</option>`).join('')}</select>
+      <div class="seg" role="group" aria-label="View">${[['bars', 'Compare'], ['cards', 'Cards']].map(([v, l]) => `<button type="button" data-devsview="${v}" aria-pressed="${devsView === v}">${l}</button>`).join('')}</div></div>
     <div class="seg" role="group" aria-label="Sort developers" style="margin:4px 0 12px;display:inline-flex;flex-wrap:wrap">${DEVSORTS.map(([v, l]) => `<button type="button" data-devssort="${v}" aria-pressed="${devsSort === v}">${l}</button>`).join('')}</div>
-    ${list.map(d => `<a class="devrow" href="#dev-${esc(slug(d.a))}"><div><b>${esc(d.a)}</b><br><small>${d.n} plugins · ${d.t} tested · ${kfmt(d.dl)} downloads · ${d.wf} working · ${d.lk} likes</small></div><div class="barw">${typeof d[key] === 'number' ? `<i style="width:${d[key] / max * 100}%"></i>` : ''}</div><div class="v">${val(d)}</div></a>`).join('')}`;
+    <div id="devlist">${devsRows()}</div>`;
 }
 function listPage(title, ids, emptyText) {
   const list = ids.map(i => byId[i]).filter(Boolean);
@@ -907,8 +930,10 @@ document.addEventListener('click', ev => {
   if (d.like) { toggleLike(d.like, t); return; }
   if (d.report) { if (!me) signInDialog(); else reportDialog(byId[d.report]); return; }
   if (d.follow) { follows.has(d.follow) ? follows.delete(d.follow) : follows.add(d.follow); store.set('fd', [...follows]); route(); return; }
+  if (d.devsview) { devsView = d.devsview; developers(); return; }
   if (d.devssort) { devsSort = d.devssort; developers(); return; }
   if (d.aplat !== undefined) { appPlat = d.aplat; const y = scrollY; route(); scrollTo(0, y); return; }
+  if (d.ftog !== undefined) { $('#view').classList.toggle('fopen'); return; }
   if (d.devsort) { devSort = d.devsort; const y = scrollY; route(); scrollTo(0, y); return; }
   if (d.devt) { const on = devices.includes(d.devt); if (on && devices.length === 1) return; devices = on ? devices.filter(x => x !== d.devt) : ['gen1', 'gen2', 'sample'].filter(x => x === d.devt || devices.includes(x)); store.set('devices', devices); syncDev(); const y = scrollY; if (location.hash.startsWith('#all')) renderGrid(); else route(); scrollTo(0, y); return; }
   if (d.install) { t.textContent = 'Sent to the Plugin Manager queue (prototype)'; return; }
@@ -945,8 +970,11 @@ document.addEventListener('click', ev => {
 });
 document.addEventListener('change', ev => {
   if (ev.target.id === 'spread') { F.spread = ev.target.checked; renderGrid(); }
+  if (ev.target.id === 'devf') { devsF = ev.target.value; document.getElementById('devlist').innerHTML = devsRows(); }
   if (ev.target.id === 'exp') { F.exp = ev.target.checked; renderGrid(); }
+  if (ev.target.matches('[data-devsortsel]')) { devSort = ev.target.value; const y = scrollY; route(); scrollTo(0, y); }
 });
+document.addEventListener('input', ev => { if (ev.target.id === 'devq') { devsQ = ev.target.value; document.getElementById('devlist').innerHTML = devsRows(); } });
 let qt;
 $('#q').addEventListener('input', ev => {
   clearTimeout(qt);
@@ -967,7 +995,8 @@ fetch(BASE + 'browse.json').then(r => r.json()).then(data => {
   for (const [k, v] of Object.entries(D.styles)) for (const s of v) styleLabel[k + ':' + s.id] = s.label;
   for (const e of E) if (e.k === 'midi') styleLabel['midi:' + e.st] = styleLabel['midi:' + e.st] || styleLabel['instrument:' + e.st] || e.st;
   const m = {};
-  for (const e of E) { const d = m[e.a] ||= {a: e.a, n: 0, t: 0, dl: 0, wf: 0, lk: 0, ad: ''}; d.n++; d.t += e.vo.length ? 1 : 0; d.dl += e.dl; d.wf += e.wf; d.lk += e.lk; if ((e.ad || '') > d.ad) d.ad = e.ad; }
+  for (const e of E) { const d = m[e.a] ||= {a: e.a, n: 0, t: 0, dl: 0, wf: 0, lk: 0, ad: '', up: '', g1: 0, g2: 0, all: []}; d.n++; d.t += e.vo.length ? 1 : 0; d.dl += e.dl; d.wf += e.wf; d.lk += e.lk; if ((e.ad || '') > d.ad) d.ad = e.ad; if ((e.up || '') > d.up) d.up = e.up; e.g2 ? d.g2++ : d.g1++; d.all.push(e); }
+  for (const d of Object.values(m)) { d.top = d.all.filter(e => e.t >= 0).sort((x, y) => score(y) - score(x) || y.dl - x.dl).slice(0, 3); delete d.all; }
   devs = Object.values(m).sort((a, b) => b.n - a.n || b.dl - a.dl);
   syncDev();
   if (PMD) PMD.attach({setDevices(l) { devices = l; syncDev(); }, rerender() { route(); }, entry: id => byId[id], thumb, notes: notesHtml, ago, about: e => (styleLabel[e.k + ':' + e.st] || e.st) + ' · ' + kindLabel[e.k]});
@@ -978,3 +1007,4 @@ fetch(BASE + 'browse.json').then(r => r.json()).then(data => {
   accountInit(boot);
 }).catch(err => { $('#view').innerHTML = '<p class="loading">Could not load the catalog index.</p>'; console.error(err); });
 }
+
