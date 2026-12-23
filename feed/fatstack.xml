@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Fatstack: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/fatstack</id>
-<updated>2026-12-21T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Fatstack 1.3.0</title><id>tag:mpc-vst-catalog,2026:fatstack@1.3.0</id><updated>2026-12-22T00:00:00Z</updated><link href="https://github.com/freqheads/fatstack-mpc/releases/download/fatstack-mpc-v1.3.0/Fatstack-1.3.0-mpc-armv7.zip"/><author><name>FreqHeads</name></author><summary># Fatstack 1.3 - Restore selected-parameter outlines through each control's native focused background, preserving the orange border pixels, narrow Output outline and footer label fit. - Draw the oversampling arrow in its popup button and the selected-row highlight in its close target, so interactive widgets paint their own indicators. - Keep the existing audio, parameter IDs, Q-Links and touch bounds. Estimated decoded UI image storage is 9.19 MB versus 8.48 MB in 1.2.0, using shared, native-siz</summary></entry>
 <entry><title>Fatstack 1.2.0</title><id>tag:mpc-vst-catalog,2026:fatstack@1.2.0</id><updated>2026-12-21T00:00:00Z</updated><link href="https://github.com/freqheads/fatstack-mpc/releases/download/fatstack-mpc-v1.2.0/Fatstack-1.2.0-mpc-armv7.zip"/><author><name>FreqHeads</name></author><summary># Fatstack 1.2.0 Fatstack by FreqHeads adds weight, warmth and punch through stereo saturation, peak compression and tone shaping. It is very close sonically to Sausage Fattener. - Reduce estimated decoded MPC UI image memory from **54.30 MB to 8.48 MB — an 84.4% reduction** (51.79 MiB → 8.08 MiB). Shared artwork, cropped full-resolution ring tiles and narrow meter strips preserve the full-resolution background, original meter scale and all 65 animation positions. This is an RGBA asset estimate;</summary></entry>
 </feed>
