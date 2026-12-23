@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23T08:05:47Z",
+ "generated": "2026-12-23T10:56:49Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 85
+   "downloads": 86
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -244,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 114,
+     "downloads": 115,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -271,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 114
+   "downloads": 115
   },
   {
    "id": "cristobaldion-apex",
@@ -372,7 +372,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 117,
+     "downloads": 118,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -399,7 +399,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 117
+   "downloads": 118
   },
   {
    "id": "chordspace-droner",
@@ -497,11 +497,17 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ChordSpace - VST - Droner', it holds ['ChordSpace - VST - Droner', 'INSTALL.txt']"
      ],
-     "downloads": 40,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
-     "tested": [],
+     "tested": [
+      {
+       "device": "MPC Live II",
+       "firmware": "3.11.0",
+       "date": "2026-12-23"
+      }
+     ],
      "vst2": {
       "folder": "ChordSpace - VST - Droner"
      }
@@ -512,11 +518,12 @@
     "open_issues": 0,
     "unanswered": 0
    },
-   "tier": "listed",
-   "verified_on": [],
+   "tier": "verified",
+   "verified_on": [
+    "gen1"
+   ],
    "bar_missing": [
     "cpu-bench",
-    "tested",
     "tested-gen2"
    ],
    "featured": false,
@@ -524,7 +531,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 40
+   "downloads": 42
   },
   {
    "id": "creaturesx8",
@@ -624,7 +631,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 24,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -717,7 +724,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 71,
+     "downloads": 72,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -756,7 +763,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-17",
-   "downloads": 95
+   "downloads": 98
   },
   {
    "id": "cristobaldion-fusion",
@@ -855,7 +862,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 107,
+     "downloads": 108,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -882,7 +889,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 107
+   "downloads": 108
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -982,7 +989,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 108,
+     "downloads": 109,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1065,7 +1072,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 82,
+     "downloads": 83,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1092,7 +1099,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 190
+   "downloads": 192
   },
   {
    "id": "cristobaldion-gamma-specter-equalizer",
@@ -1189,7 +1196,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 109,
+     "downloads": 110,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1216,7 +1223,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 109
+   "downloads": 110
   },
   {
    "id": "cristobaldion-gold-tube",
@@ -1314,7 +1321,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 109,
+     "downloads": 110,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1341,7 +1348,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 109
+   "downloads": 110
   },
   {
    "id": "cristobaldion-lofi-to-hifi-beat-tape",
@@ -1441,7 +1448,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 110,
+     "downloads": 111,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1524,7 +1531,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 83,
+     "downloads": 84,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1551,7 +1558,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 193
+   "downloads": 195
   },
   {
    "id": "lw-chill",
@@ -1650,7 +1657,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 21,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1735,7 +1742,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 32,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1762,7 +1769,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 53
+   "downloads": 56
   },
   {
    "id": "lw-comb",
@@ -1857,7 +1864,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1938,7 +1945,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1965,7 +1972,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 54
+   "downloads": 57
   },
   {
    "id": "lw-duophase",
@@ -2059,7 +2066,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 18,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2140,7 +2147,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 40,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2167,7 +2174,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 58
+   "downloads": 60
   },
   {
    "id": "lw-master",
@@ -2266,7 +2273,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2350,7 +2357,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2377,7 +2384,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 72
+   "downloads": 74
   },
   {
    "id": "lw-master1",
@@ -2476,7 +2483,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 24,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2561,7 +2568,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 47,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2588,7 +2595,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 71
+   "downloads": 73
   },
   {
    "id": "lw-raum",
@@ -2683,7 +2690,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 26,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2764,7 +2771,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 38,
+     "downloads": 39,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2791,7 +2798,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 64
+   "downloads": 68
   },
   {
    "id": "lw-rig",
@@ -2887,7 +2894,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2968,7 +2975,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 15,
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2995,7 +3002,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 36
+   "downloads": 38
   },
   {
    "id": "lw-stripe500",
@@ -3090,7 +3097,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3171,7 +3178,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3198,7 +3205,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 60
+   "downloads": 62
   },
   {
    "id": "lw102",
@@ -3294,7 +3301,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 26,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3375,7 +3382,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.4.1: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3456,7 +3463,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3483,7 +3490,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 88
+   "downloads": 92
   },
   {
    "id": "lw1580",
@@ -3578,7 +3585,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update fixes the delay time display, which stayed empty on the front page. https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3659,7 +3666,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3740,7 +3747,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 35,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3767,7 +3774,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 62
+   "downloads": 65
   },
   {
    "id": "lw16",
@@ -3861,7 +3868,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 16,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3942,7 +3949,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.6: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 38,
+     "downloads": 39,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4023,7 +4030,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4050,7 +4057,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 74
+   "downloads": 77
   },
   {
    "id": "lw160",
@@ -4147,7 +4154,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 25,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4230,7 +4237,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4313,7 +4320,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4340,7 +4347,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 89
+   "downloads": 92
   },
   {
    "id": "lw201",
@@ -4434,7 +4441,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4514,7 +4521,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 34,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4541,7 +4548,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 58
+   "downloads": 61
   },
   {
    "id": "lw250",
@@ -4637,7 +4644,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4718,7 +4725,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.3: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4799,7 +4806,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 32,
+     "downloads": 33,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4826,7 +4833,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 93
+   "downloads": 97
   },
   {
    "id": "lw2a",
@@ -4921,7 +4928,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5002,7 +5009,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.4: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 49,
+     "downloads": 50,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5083,7 +5090,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5110,7 +5117,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 106
+   "downloads": 110
   },
   {
    "id": "lw3005",
@@ -5204,7 +5211,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5284,7 +5291,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 27,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5311,7 +5318,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 47
+   "downloads": 49
   },
   {
    "id": "lw336",
@@ -5407,7 +5414,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5488,7 +5495,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 27,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5515,7 +5522,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 44
+   "downloads": 47
   },
   {
    "id": "lw45",
@@ -5611,7 +5618,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 20,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5692,7 +5699,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5719,7 +5726,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 48
+   "downloads": 50
   },
   {
    "id": "lw4k",
@@ -5814,7 +5821,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5895,7 +5902,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.4: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5976,7 +5983,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6003,7 +6010,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 70
+   "downloads": 73
   },
   {
    "id": "lw670",
@@ -6104,7 +6111,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 20,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6190,7 +6197,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6276,7 +6283,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6303,7 +6310,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 68
+   "downloads": 72
   },
   {
    "id": "lw73",
@@ -6401,7 +6408,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 24,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6484,7 +6491,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 34,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6567,7 +6574,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6594,7 +6601,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 75
+   "downloads": 79
   },
   {
    "id": "lw808od",
@@ -6689,7 +6696,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 18,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6770,7 +6777,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.3.4: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 24,
+     "downloads": 25,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6851,7 +6858,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6878,7 +6885,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 59
+   "downloads": 62
   },
   {
    "id": "lw960",
@@ -6974,7 +6981,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 18,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7057,7 +7064,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 28,
+     "downloads": 29,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7140,7 +7147,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7167,7 +7174,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 63
+   "downloads": 66
   },
   {
    "id": "lw9k",
@@ -7263,7 +7270,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7344,7 +7351,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.7: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 33,
+     "downloads": 34,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7425,7 +7432,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7452,7 +7459,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 71
+   "downloads": 74
   },
   {
    "id": "lwbass",
@@ -7548,7 +7555,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 23,
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7631,7 +7638,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7714,7 +7721,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7741,7 +7748,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 69
+   "downloads": 72
   },
   {
    "id": "lwbe",
@@ -7836,7 +7843,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 16,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7917,7 +7924,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.4.4: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7998,7 +8005,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8025,7 +8032,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 38
+   "downloads": 41
   },
   {
    "id": "lwds",
@@ -8121,7 +8128,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 20,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8202,7 +8209,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8283,7 +8290,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8310,7 +8317,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 40
+   "downloads": 43
   },
   {
    "id": "lwfat",
@@ -8407,7 +8414,7 @@
      "warnings": [
       "Plugin Skins/knob_dial.png is 30856 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8490,7 +8497,7 @@
      "warnings": [
       "Plugin Skins/knob_dial.png is 30856 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 14,
+     "downloads": 15,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8517,7 +8524,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 34
+   "downloads": 36
   },
   {
    "id": "lwm5",
@@ -8614,7 +8621,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8697,7 +8704,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8780,7 +8787,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8807,7 +8814,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 38
+   "downloads": 41
   },
   {
    "id": "lwmb",
@@ -8902,7 +8909,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8983,7 +8990,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9010,7 +9017,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 32
+   "downloads": 34
   },
   {
    "id": "lwmtr",
@@ -9104,7 +9111,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 18,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9185,7 +9192,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.1: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9266,7 +9273,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9293,7 +9300,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 40
+   "downloads": 43
   },
   {
    "id": "lwp1a",
@@ -9389,7 +9396,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9470,7 +9477,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.3.4: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9551,7 +9558,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9578,7 +9585,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 42
+   "downloads": 46
   },
   {
    "id": "lwplx",
@@ -9673,7 +9680,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9754,7 +9761,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 1.2.6: fixes a freeze when toggling Track Mute quickly, adds more presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 11,
+     "downloads": 12,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9835,7 +9842,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9862,7 +9869,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 41
+   "downloads": 44
   },
   {
    "id": "lwq",
@@ -9956,7 +9963,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 25,
+     "downloads": 26,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10037,7 +10044,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. 0.9.9: fixes a freeze when toggling Track Mute quickly, adds 3 presets. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10118,7 +10125,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 31,
+     "downloads": 32,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10145,7 +10152,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 100
+   "downloads": 103
   },
   {
    "id": "lwrb",
@@ -10243,7 +10250,7 @@
       "Plugin Skins/fader.png is 29484 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/knob_freq.png is 20250 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10327,7 +10334,7 @@
       "Plugin Skins/fader.png is 29484 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/knob_freq.png is 20250 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10354,7 +10361,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 34
+   "downloads": 36
   },
   {
    "id": "lwrect",
@@ -10451,7 +10458,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 16,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10534,7 +10541,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 11,
+     "downloads": 12,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10617,7 +10624,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 9,
+     "downloads": 10,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10644,7 +10651,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 36
+   "downloads": 39
   },
   {
    "id": "mewdyfx",
@@ -10745,7 +10752,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10838,7 +10845,7 @@
      "warnings": [
       "max_glibc not recorded"
      ],
-     "downloads": 78,
+     "downloads": 79,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10932,7 +10939,7 @@
       "max_glibc not recorded",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 100,
+     "downloads": 101,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10971,7 +10978,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-14",
-   "downloads": 263
+   "downloads": 266
   },
   {
    "id": "cristobaldion-model-1081-eq",
@@ -11069,7 +11076,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 106,
+     "downloads": 107,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11096,7 +11103,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 106
+   "downloads": 107
   },
   {
    "id": "cristobaldion-mpc-2a",
@@ -11195,7 +11202,7 @@
      "notes": "MPC-2A 1.1.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nOptical tube compressor modelled on the circuit of a classic 1960s optical levelling amplifier: Input, Threshold, Output and Compress / Limit, programme-dependent attack and release from the optical cell's memory, gain-reduction meter and clip lamps. 1.1.0 (2026-12-15): the circuit runs at twice the sample rate with an anti-aliased detector (bright material stays clean), 31 samples of latency, stops processing on silence; compression unchanged. MPC X CPU: about 9.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-2a-1.1.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 75,
+     "downloads": 76,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11222,7 +11229,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 75
+   "downloads": 76
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -11319,7 +11326,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 105,
+     "downloads": 106,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11346,7 +11353,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 105
+   "downloads": 106
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -11443,7 +11450,7 @@
      "notes": "MPL-1 1.12.0 for standalone MPC, by Chris (Cristobal) Dion.\n\nInput Trim, Threshold, Gain and True Peak now share one page. Hold and release follow the music. Latency stays at 68 samples. True Peak starts off. On MPC Sample, use Threshold and Trim, with Gain and True Peak on Shift.\n\n**Before you update, save a copy of your project and keep your old ZIP.** The plugin ID stays the same. Threshold and Gain carry over. Timing is automatic, stereo link is fixed at 75%, peak shaping runs at 4\u00d7 and the sample ceiling is \u22120.5 dBFS. Old manual timing, link, ceiling, oversampling and Power settings no longer apply. Check insert bypass and bounce any audio you need to recall exactly.\n\nUse Open MPC\u2019s Plugin Manager or unzip `mpl-1-1.12.0-mpc-sdk.zip` and copy the plugin folder into `VST2 Plugins` on an MPC drive. Requires MPC OS 3.10.1 or later with Enable Enhancements and External Plugin Support enabled under Preferences \u2192 Enhancements (Beta). For Knob FX on MPC Sample, use firmware 1.4.0 or later and enable MIDI Config \u2192 Dev Enhancements (Beta) \u2192 Custom Plug-In Support.\n\n[Setup, full download and user guide](https://www.cristobaldion.com/mpl-1-a-clean-loud-precision-limiter-for-the-mpc-free/)\n\nFreeware, provided AS IS. MPC and Akai Professional are trademarks of inMusic Brands, Inc. This independent plugin has no affiliation with inMusic Brands, Inc.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 41,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11527,7 +11534,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 99,
+     "downloads": 100,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11611,7 +11618,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 82,
+     "downloads": 83,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11638,7 +11645,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-15",
-   "downloads": 222
+   "downloads": 225
   },
   {
    "id": "rheezo-drums",
@@ -11731,7 +11738,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 42,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11814,7 +11821,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 26,
+     "downloads": 27,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11898,7 +11905,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 105,
+     "downloads": 106,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11933,7 +11940,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 173
+   "downloads": 177
   },
   {
    "id": "rheezo-kit",
@@ -12026,7 +12033,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Kit', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Kit']"
      ],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12060,7 +12067,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-21",
-   "downloads": 29
+   "downloads": 30
   },
   {
    "id": "rheezo-master",
@@ -12153,7 +12160,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 44,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12238,7 +12245,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 107,
+     "downloads": 108,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12273,7 +12280,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-13",
-   "downloads": 151
+   "downloads": 154
   },
   {
    "id": "cristobaldion-sonteq",
@@ -12370,7 +12377,7 @@
      "notes": "SONTEQ 1.0.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nFive-band stereo mastering equalizer: low and high shelves (low at 50 or 100 Hz, high at 10 kHz) and three overlapping bells with Frequency, Shape and Gain, plus an Input trim. The bands interact as in the modelled circuit; no saturation or noise is added. 16 samples of latency, stops processing on silence. 1.0.0 (2026-12-15): first release. MPC X CPU: about 2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `sonteq-1.0.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 66,
+     "downloads": 67,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12397,7 +12404,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 66
+   "downloads": 67
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -12496,7 +12503,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 109,
+     "downloads": 111,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12523,7 +12530,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 109
+   "downloads": 111
   },
   {
    "id": "summit",
@@ -12618,7 +12625,7 @@
      "notes": "First release of Summit: a dreamy granular effect for any track. It turns the last few seconds of whatever plays into a drifting cloud of grains, with Mist, a huge, soft reverb, on its own level.\r\n\r\nDownload `summit-1.0.0-mpc-sdk.zip`, unzip it, and copy the `Precipice Audio - VST - Summit` folder into `VST2 Plugins` on your MPC's drive. Needs MPC OS 3.10.1 or later with External Plugin Support turned on. Built for 32-bit and 64-bit MPCs.\r\n\r\nFree to use. Copyright Precipice Audio, all rights reserved.",
      "yanked": false,
      "warnings": [],
-     "downloads": 99,
+     "downloads": 100,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12645,7 +12652,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-12-17",
-   "downloads": 99
+   "downloads": 100
   },
   {
    "id": "valley",
@@ -12744,7 +12751,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 96,
+     "downloads": 97,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12771,7 +12778,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 96
+   "downloads": 97
   },
   {
    "id": "vintage-vocoder-fx",
@@ -12869,7 +12876,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 70,
+     "downloads": 71,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12896,7 +12903,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 70
+   "downloads": 71
   },
   {
    "id": "vintage-vocoder-sender",
@@ -12990,7 +12997,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 70,
+     "downloads": 71,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13018,7 +13025,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 70
+   "downloads": 71
   },
   {
    "id": "uebel-gemein",
@@ -13113,7 +13120,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'FMooP - VST - \u00dcBEL&GEMEIN', it holds ['FMooP - VST - \u00dcBEL&GEMEIN', 'INSTALL.txt', 'LICENSE']"
      ],
-     "downloads": 35,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13157,7 +13164,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 35
+   "downloads": 36
   },
   {
    "id": "pi3pix",
@@ -13259,7 +13266,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 96,
+     "downloads": 97,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13286,7 +13293,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 96
+   "downloads": 97
   },
   {
    "id": "piment",
@@ -13389,7 +13396,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 103,
+     "downloads": 104,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13476,7 +13483,7 @@
       "Plugin Skins/line6t.png is 554724 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13503,7 +13510,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 188
+   "downloads": 190
   },
   {
    "id": "pitonic",
@@ -13603,7 +13610,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 126,
+     "downloads": 128,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13686,7 +13693,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 91,
+     "downloads": 92,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13713,7 +13720,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 217
+   "downloads": 220
   },
   {
    "id": "pittoresq",
@@ -13814,7 +13821,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 109,
+     "downloads": 110,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13898,7 +13905,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13982,7 +13989,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 85,
+     "downloads": 86,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14009,7 +14016,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 279
+   "downloads": 282
   }
  ]
 }
