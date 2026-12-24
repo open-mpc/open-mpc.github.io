@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>MPC Remap Control: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/mpc-remap-control-screen</id>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-24T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>MPC Remap Control 2.0.0</title><id>tag:mpc-vst-catalog,2026:mpc-remap-control-screen@2.0.0</id><updated>2026-12-24T00:00:00Z</updated><link href="https://github.com/benja0496-cmd/mpc-remap-control/releases/download/v2.0.0/MPC-Remap-Control-2.0.0-mpc-aarch64.zip"/><author><name>ABRACADABJA</name></author><summary>For the MPC Live III, MPC OS 3.11. - Tracks 1 to 64 (before: 1 to 32). - Six tabs replace the chain of questions: most functions take a single touch, and the current choice is outlined in red. - Your settings are kept. Update both parts together (MPC Remap Control and MPC Remap Control Core), then restart the MPC. Until the restart, the plugin says "Restart the MPC" and its windows close at once. Known limit: with "open an insert effect" on Shift + button, let go of Shift right after the press.</summary></entry>
 <entry><title>MPC Remap Control 1.6.0</title><id>tag:mpc-vst-catalog,2026:mpc-remap-control-screen@1.6.0</id><updated>2026-12-23T00:00:00Z</updated><link href="https://github.com/benja0496-cmd/mpc-remap-control/releases/download/v1.6.0/MPC-Remap-Control-1.6.0-mpc-aarch64.zip"/><author><name>ABRACADABJA</name></author><summary>Live III version 1.6 for the Open MPC catalogue (same code as v1.6). - MPC-Remap-Control-Core-1.6.0-mpc-aarch64.zip: the engine (addin + controller script) - MPC-Remap-Control-1.6.0-mpc-aarch64.zip: the plugin screen MPC Live III only (MPC OS 3.11). Not for Force, Gen1 or XL: use their own releases</summary></entry>
 </feed>
