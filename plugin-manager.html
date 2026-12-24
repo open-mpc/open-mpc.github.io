@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plugin Manager - Open MPC - Plugin Catalog</title>
-<meta name="description" content="How to use the Plugin Manager once it is installed - browsing, installing and updating, the web page, settings, thumbnails, drives, your own files, patches and fixing problems.">
+<meta name="description" content="How to use the Plugin Manager - the 3.0 app for MPC OS 3.11 and later, and the 2.x plugin for earlier versions.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Titillium+Web:wght@400;600;700&display=swap">
 <style>
 /* Layout: sticky bar, masthead with a line-drawn MPC (screen, Q-Link encoders, jog wheel, buttons, 16 pads), filters, card grid.
@@ -522,16 +522,26 @@ details.more > dl.meta { margin-top: 4px; }
 </div></div>
 <main class="wrap doc">
 <h1>Plugin Manager</h1>
-<p class="lede">How to use the Plugin Manager once it is installed - browsing, installing and updating, the web page, settings, thumbnails, drives, your own files, patches and fixing problems.</p>
-<p>This is the manual for the <strong>OpenMPC Plugin Manager</strong>: the plugin that installs, updates and removes catalog plugins on your MPC or Force. To put it on your MPC in the first place, use the <a href="install.html">Install page</a>. Quick answers are in the <a href="faq.html">FAQ</a>.</p>
-<h2 id="the-idea-in-one-minute">The idea in one minute</h2>
+<p class="lede">How to use the Plugin Manager - the 3.0 app for MPC OS 3.11 and later, and the 2.x plugin for earlier versions.</p>
+<p>This is the manual for the <strong>OpenMPC Plugin Manager</strong>, which installs, updates and removes what is in the catalog on your MPC or Force. To put it on your MPC in the first place, use the <a href="install.html">Install page</a>. Quick answers are in the <a href="faq.html">FAQ</a>.</p>
+<p><strong>Which one have you got?</strong> On <strong>MPC OS 3.11 or later</strong>, version <strong>3.0</strong> is an app in the mode menu, described first. It is in <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0-beta.1">beta</a>. On <strong>3.10.1 and earlier</strong>, version <strong>2.x</strong> is a plugin on a track: see the sections marked 2.x below.</p>
+<h2 id="the-3-0-app">The 3.0 app</h2>
+<p>Open the mode menu, go to the page after the last page of modes, and tap <strong>Plugin Manager</strong>. It needs a network connection for the catalog. <strong>EXIT</strong> goes back to MPC.</p>
+<div class="tablewrap"><table><thead><tr><th>Tab</th><th>What it is for</th></tr></thead><tbody><tr><td><strong>Discover</strong></td><td>What you do not have yet: kinds (Instruments, Effects, MIDI, Addins, Apps, Controllers), new and picked plugins, a grid or list, search, sort, source and A to Z.</td></tr><tr><td><strong>Manage</strong></td><td>What is installed and what has an update, with the same kinds. <strong>Update all</strong> takes everything.</td></tr><tr><td><strong>Locations</strong></td><td>The drives, and where new plugins go.</td></tr><tr><td><strong>Patches</strong></td><td>Changes to MPC itself, each confirmed on screen.</td></tr><tr><td><strong>Settings</strong></td><td>Light or dark, beta plugins, the web page server, MPC's image cache, About.</td></tr></tbody></table></div>
+<p><strong>Installing plugins and add-ins:</strong> choose what you want, then <strong>Apply</strong>. MPC restarts once. If anything fails, the plugin folder and MPC's settings are put back.</p>
+<p><strong>Launcher apps and controller scripts</strong> install and remove straight away. Controller scripts also need MPC's unverified controller scripts setting.</p>
+<p><strong>Data wheel and buttons</strong> (with the display add-in): the wheel moves a highlight from card to card and pressing it opens the card. A button that changes MPC's screen, such as MENU or MAIN, closes the Manager.</p>
+<p><strong>Web page:</strong> switch on <strong>Background server</strong> in Settings, then open the address shown there on a phone or computer on the same Wi-Fi. It has no password.</p>
+<p>Tell us how the beta goes in the <a href="https://discord.gg/sRRysZSgu3">Discord</a> or the <a href="https://www.facebook.com/groups/openmpc">Facebook group</a>, with your MPC model and MPC OS version.</p>
+
+<details class="fold sec" id="2-x-the-idea-in-one-minute"><summary><h2>2.x: The idea in one minute</h2></summary>
 <ol><li>You <strong>queue</strong> changes (Install, Update, Remove) on the MPC's screen, on the web page, or both. Nothing happens yet.</li><li>You press <strong>APPLY</strong> and read the summary.</li><li>MPC <strong>restarts once</strong> and the changes are made while it is stopped. The new plugins are under <strong>External VST Plugins</strong>, grouped by maker.</li></ol>
 <p>If anything fails, the plugin folder and <code>MPC.settings</code> are put back as they were and the status line says why. Your projects and your own files are never touched by a removal.</p>
 <blockquote><p>Save your project before you press APPLY. MPC restarts.</p></blockquote>
-<h2 id="opening-it">Opening it</h2>
+</details><details class="fold sec" id="2-x-opening-it"><summary><h2>2.x: Opening it</h2></summary>
 <ul><li><strong>As a plugin:</strong> add a Plugin track and choose <strong>External VST Plugins → OpenMPC → Plugin Manager</strong>. It needs a network connection for the catalog.</li><li><strong>From MENU (the Plugin Manager app):</strong> on MPC OS 3.10.1 and 3.11.0, Gen2 models, the optional <strong>Plugin Manager app</strong> adds a tile to MENU that opens the same screen full size, with no track needed. Install it from the Manager's own add-ins list; it also installs Addin Restore so it comes back after a reboot.</li><li><strong>From a phone or computer:</strong> the <a href="#the-web-page">web page</a>, below.</li></ul>
 <p>The strip at the top shows <strong>ONLINE</strong> or <strong>OFFLINE</strong> (the catalog) and a <strong>storage readout</strong> for the drive new plugins go to.</p>
-<h2 id="finding-plugins">Finding plugins</h2>
+</details><details class="fold sec" id="2-x-finding-plugins"><summary><h2>2.x: Finding plugins</h2></summary>
 <p>The Manager has three main tabs:</p>
 <div class="tablewrap"><table><thead><tr><th>Tab</th><th>What it lists</th></tr></thead><tbody><tr><td><strong>Discover</strong></td><td>Catalog plugins you have not installed.</td></tr><tr><td><strong>Installed</strong></td><td>Everything installed, including plugins you copied by hand.</td></tr><tr><td><strong>Updates</strong></td><td>Installed plugins that have a newer catalog version, with a count.</td></tr></tbody></table></div>
 <p>Each card shows a thumbnail, the version, a <strong>Stable</strong> or <strong>Beta</strong> badge, a <em>High CPU</em> warning when the catalog measured one, and <strong>Tested: your device</strong> when someone ran it on that hardware. Five cards fit a page; use the arrows at the bottom, or Q-Link 2.</p>
@@ -542,7 +552,7 @@ details.more > dl.meta { margin-top: 4px; }
 <figure class="shot"><img src="img/pm-search.png" alt="The on-screen keyboard with a search for &quot;reverb&quot;: the first matches above, &quot;19 matches&quot; below" loading="lazy"></figure>
 <ul><li><strong>Filter:</strong> All, Instruments, Effects, Addins.</li><li><strong>Source:</strong> All, Open or Closed. Closed-source plugins are listed beside open ones with a <strong>CLOSED SOURCE</strong> badge, and ask for confirmation every time you install one.</li><li><strong>Sort:</strong> Updated, Newest, Most downloaded, Name.</li><li><strong>A to Z:</strong> a letter keeps only plugins whose name starts with it; <code>#</code> is digits and symbols.</li></ul>
 <p><strong>Q-Links:</strong> on the plugin list, <strong>Q-Link 1</strong> moves a selection over the cards (two ticks per card) and <strong>Q-Link 2</strong> turns pages. The data wheel is not wired up yet.</p>
-<h2 id="installing-updating-and-removing">Installing, updating and removing</h2>
+</details><details class="fold sec" id="2-x-installing-updating-and-removing"><summary><h2>2.x: Installing, updating and removing</h2></summary>
 <ul><li><strong>INSTALL</strong> on a card (or on its details page) queues it. Queue as many as you like.</li><li><strong>UPDATE</strong> queues an update; <strong>UPDATE ALL</strong> queues every one on the Updates tab. An update is only offered when the catalog's version is newer than yours, so a newer build you installed by hand is left alone.</li><li><strong>REINSTALL</strong> and <strong>REMOVE</strong> are in the card's <strong>⋮</strong> menu.</li><li>A queued item shows on its card and in the APPLY summary.</li><li><strong>APPLY</strong> (bottom right) shows exactly what will be done and where, then restarts MPC. Updates stay where the plugin already is.</li></ul>
 <p>When APPLY finishes and MPC is back, the status line reports the result, for example <em>Last apply: 2 done</em>. While MPC is stopped, its screen shows the step in progress ("Installing …, step 2 of 5") instead of going dark; don't switch the MPC off then. If the power does go, the next start finishes or undoes that step.</p>
 <h3 id="where-plugins-go">Where plugins go</h3>
@@ -554,7 +564,7 @@ details.more > dl.meta { margin-top: 4px; }
 <p>A plugin marked <strong>Needs your own ROM</strong> has a <strong>Your files</strong> button on the <a href="#the-web-page">web page</a>. Upload the ROM there: the page checks each file against the plugin's rules and puts it in the folder the plugin looks in.</p>
 <h3 id="a-plugin-you-downloaded-yourself">A plugin you downloaded yourself</h3>
 <p>For a plugin that is not in the catalog, or a beta someone sent you: put its package zip (<code>…-mpc-armv7.zip</code> for Gen1 and Force, <code>…-mpc-aarch64.zip</code> for Gen2, not the "Source code" zip) in a folder called <strong><code>local-plugins</code></strong> next to your plugins' drive, for example <code>/nvme/local-plugins/</code>. Reopen the Manager or press REFRESH, and it appears as a card marked <strong>local zip</strong>, with its own checksum shown. Install it as usual. This works with no network. Nothing vouches for a local zip, so compare the checksum with the page you got it from.</p>
-<h2 id="the-web-page">The web page</h2>
+</details><details class="fold sec" id="2-x-the-web-page"><summary><h2>2.x: The web page</h2></summary>
 <p>While the Plugin Manager is on a track, it serves a web page on your network. Its address is at the bottom of the plugin list ("On your phone or computer: <code>http://…:8790</code>") and on the <strong>SETTINGS</strong> tab. Open it on any phone or computer on the same Wi-Fi.</p>
 <figure class="shot"><img src="img/310-manager-address-line.png" alt="The Plugin Manager&#x27;s status line on the MPC, with the web address under the plugin count" loading="lazy"></figure>
 <p>The page is a bigger view of the same Manager and <strong>shares its queue</strong>: what you queue on the page appears on the MPC and the other way round, and APPLY on either runs the same apply. It also adds:</p>
@@ -563,20 +573,21 @@ details.more > dl.meta { margin-top: 4px; }
 <blockquote><p>The web page has no password: anyone on your network can use it while it is on. Other web sites open in your browser cannot control it, and each change needs the page's own header. On a network you don't trust, turn it off in SETTINGS.</p></blockquote>
 <h3 id="always-on-the-background-server">Always on: the background server</h3>
 <p>Normally the page is served only while the Plugin Manager is on a track. Switch on <strong>Background Server</strong> in SETTINGS and it runs whenever the MPC is powered on, with no track and no plugin loaded, so you can install from your phone at any time. Turn it off and the daemon and its boot hook are removed. If the Plugin Manager app is installed, the app runs the server instead and SETTINGS says so.</p>
-<h2 id="settings">Settings</h2>
+</details><details class="fold sec" id="2-x-settings"><summary><h2>2.x: Settings</h2></summary>
 <p>Open the <strong>SETTINGS</strong> tab (along the bottom, next to PLUGINS, LOCATIONS, PATCHES and ABOUT). Each row has a button on the right.</p>
 <div class="tablewrap"><table><thead><tr><th>Row</th><th>What it does</th></tr></thead><tbody><tr><td><strong>THEME</strong></td><td>Light or dark. MPC keeps skins in memory, so a change shows after the next restart. The choice survives restarts and the Manager's own updates.</td></tr><tr><td><strong>BETA PLUGINS</strong></td><td><strong>Shown</strong> or <strong>Hidden</strong>. Hidden removes beta releases from Discover. Plugins you have installed always show.</td></tr><tr><td><strong>WEB PAGE</strong></td><td><strong>On</strong> or <strong>Off</strong>: serve the page while the plugin is loaded. The address is shown beside it. Takes effect at the next restart.</td></tr><tr><td><strong>BACKGROUND SERVER</strong></td><td>Keep the web page on all the time, started at boot. See above.</td></tr><tr><td><strong>IMAGE CACHE</strong></td><td>Shows how full MPC's skin cache is. When it fills up, parts of skins draw black. <strong>Clear</strong> empties it at the next APPLY (it can only be emptied while MPC is stopped).</td></tr><tr><td><strong>THUMBNAILS</strong></td><td>Pictures for plugins added to the catalog since this release. See below.</td></tr></tbody></table></div>
 <p>The other bottom tabs:</p>
 <ul><li><strong>LOCATIONS:</strong> one card per drive: what it is, free space, whether MPC lists it and whether plugins can go there, with <strong>MAKE DEFAULT</strong>, <strong>REGISTER</strong> and <strong>RESCAN</strong>.</li><li><strong>PATCHES:</strong> device patches from the catalog, such as the 16-pad drum layout. APPLY and UNDO ask first, and tell you when MPC will restart.</li><li><strong>ABOUT:</strong> the running version, this MPC's model, CPU type and MPC OS, and whether the catalog is online.</li></ul>
-<h2 id="thumbnails">Thumbnails</h2>
+</details><details class="fold sec" id="2-x-thumbnails"><summary><h2>2.x: Thumbnails</h2></summary>
 <p>Card pictures are baked into the Plugin Manager's skin when a release is built, because MPC reads a skin's pictures from files, not from the internet. A plugin added to the catalog <em>after</em> your version was released would show its <strong>initials</strong> instead of a picture.</p>
 <p>To fix that without waiting for a release, the catalog publishes a <strong>thumbnail pack</strong> every week. In <strong>SETTINGS → THUMBNAILS</strong>:</p>
 <ol><li>The row says how many are waiting (<strong>52 NEW</strong>), <strong>UPDATED</strong>, <strong>UP TO DATE</strong> or <strong>OFFLINE</strong>.</li><li>Press <strong>GET</strong> (or <strong>Get</strong> on the web page). The row changes to <em>on APPLY</em>.</li><li>Press <strong>APPLY</strong>. The pictures are put into the Plugin Manager's skins while MPC is stopped, and show after the restart, in the plugin and in the Plugin Manager app. Each skin is checked whole first and kept as it was if anything doesn't match.</li></ol>
 <p>The web page always shows the catalog's live pictures and needs no pack. Only <em>new</em> plugins get a picture this way: a changed screenshot for an existing one waits for the next release.</p>
-<h2 id="when-something-looks-wrong">When something looks wrong</h2>
+</details><details class="fold sec" id="2-x-when-something-looks-wrong"><summary><h2>2.x: When something looks wrong</h2></summary>
 <ul><li><strong>No plugins in the MPC's list at all (3.10.1+):</strong> External Plugin Support is off. Turn it on at Menu → Preferences → Enhancements, or use <strong>Turn on</strong> on the web page.</li><li><strong>A plugin shows no screen or a black screen:</strong> MPC's image cache may be full. Use <strong>IMAGE CACHE → Clear</strong> in SETTINGS and APPLY.</li><li><strong>A red banner says nothing can take plugins:</strong> the Manager lists every drive and the reason each was refused in <code>/tmp/openmpc-pm/device.txt</code>.</li><li><strong>The web page doesn't open:</strong> check the address on the status line and that your phone is on the same Wi-Fi. It is served only while the Plugin Manager is on a track, unless Background Server is on. After APPLY restarts MPC it returns when the project reopens.</li><li><strong>An apply failed:</strong> the status line says which plugin and why, and the plugin and settings were put back. The logs are <code>manager.log</code> and <code>apply.sh</code>'s <code>apply.log</code> in <code>/tmp/openmpc-pm/</code>.</li><li><strong>The catalog won't load:</strong> the Manager retries by itself; the installed list and local zips still work offline. Press <strong>Sync</strong> on the web page to try now.</li></ul>
 <p>When you ask for help, give your MPC model, MPC OS version and the Manager version from ABOUT, and attach <code>device.txt</code>. Ask in the community or open an issue on <a href="https://github.com/open-mpc/plugin-manager/issues">the Plugin Manager's GitHub</a>.</p>
-<p>See also: <a href="install.html">Install</a> · <a href="faq.html">FAQ</a> · <a href="index.html">Catalog</a></p>
+</details><details class="fold sec" id="more"><summary><h2>More</h2></summary>
+<p>See also: <a href="install.html">Install</a> · <a href="faq.html">FAQ</a> · <a href="index.html">Catalog</a></p></details>
 </main>
 <script>
 /* a link to a collapsible section (page.html#its-title) opens it */
@@ -738,6 +749,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
   var REL = "https://github.com/open-mpc/mpc-vst-plugins/releases";
   var PM = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/OpenMPC-Plugin-Manager-2.5.4-";
   var PMSDK = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/Plugin-Manager-G2-2.5.4-mpc-sdk.zip";   /* one zip for every MPC on MPC OS 3.10.1+; used when the site publishes it (dl/downloads.json "pm-sdk") */
+  var APP = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.1/Plugin-Manager-Launcher-3.0.0-beta.1-mpc-";   /* 3.0, the launcher app for MPC OS 3.11+: in beta */
   var HERE = "on your computer", MPC = "on the MPC";
   var GROUPS = [["Gen1", 1, ["MPC Live / Live II", "MPC One / One+", "MPC X / X SE", "MPC Key 61 / Key 37", "Akai Force"]],
                 ["Gen2", 2, ["MPC Live III", "MPC One G2", "MPC Key G2", "MPC XL"]]];
@@ -772,7 +784,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
   function nav(c) {
     var n = el("div", "gnav");
     if (hist.length) { var b = el("button", "gback", "Back"); b.type = "button"; b.onclick = function () { S = JSON.parse(hist.pop()); draw(); }; n.appendChild(b); }
-    if (S.model) n.appendChild(el("span", "gfor", S.model + (S.os ? " · MPC OS " + (S.os === "new" ? "3.10.1 or later" : S.os === "2x" ? "2.x" : "3.0 to 3.9.1") : "")));
+    if (S.model) n.appendChild(el("span", "gfor", S.model + (S.os ? " · MPC OS " + (S.os === "app" ? "3.11 or later" : S.os === "new" ? "3.10.1" : S.os === "2x" ? "2.x" : "3.0 to 3.9.1") : "")));
     c.appendChild(n);
   }
   function installer(c, why) {
@@ -843,7 +855,8 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
     } else if (!S.os) {
       c = card(2, 3, "Which MPC OS is on it?", "On the MPC: Menu > Preferences > Info shows the version.");
       var o = el("div", "gopts");
-      o.appendChild(opt("3.10.1 or later", "Preferences has an Enhancements page", function () { S.os = "new"; }));
+      o.appendChild(opt("3.11 or later", "", function () { S.os = "app"; }));
+      o.appendChild(opt("3.10.1", "Preferences has an Enhancements page", function () { S.os = "new"; }));
       o.appendChild(opt("3.0 to 3.9.1", "", function () { S.os = "old"; }));
       o.appendChild(opt("2.x", "", function () { S.os = "2x"; }));
       c.appendChild(o);
@@ -854,6 +867,15 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
       installer(c, "The desktop installer app installs over SSH.");
       var x2 = el("p", "gsub", "Or update the MPC to MPC OS 3.x first, or install by hand: ");
       x2.appendChild(link("MPC OS 2.x", "#mpc-os-2-x")); c.appendChild(x2);
+    } else if (S.os === "app") {
+      var zip = "Plugin-Manager-Launcher-3.0.0-beta.1-mpc-" + (S.gen === 2 ? "aarch64" : "armv7") + ".zip";
+      c = card(3, 3, "Put the Plugin Manager app on your MPC", "Version 3.0 is in beta: expect bugs, and save your project before you use it.");
+      c.appendChild(plan([[["Download ", link(zip, APP + (S.gen === 2 ? "aarch64" : "armv7") + ".zip"), " and unzip it"], HERE, "You get one folder, plugin-manager."],
+        [["On an SD card or USB drive, make a folder called ", el("code", null, "Launchers"), " in the root and copy plugin-manager into it"], HERE],
+        ["Put the card or drive in the MPC and leave it there", MPC, "The app runs from it."],
+        ["Menu > Preferences > Enhancements: tick Enable Enhancements and External Plugin Support, accept the warning. Leave Launchers ticked", MPC],
+        ["Open the mode menu, go to the page after the last page of modes and tap Plugin Manager", MPC, "The first run offers a small display add-in (MPC restarts once) so the Manager opens without stopping MPC. Akai does not support it; you can say Not now."]]));
+      var m2 = el("p", "gsub", "Internal drive, removing it, and the 2.x app: "); m2.appendChild(link("More detail", "#mpc-os-3-11-or-later")); c.appendChild(m2);
     } else if (S.os === "new") {
       var g = S.gen === 2 ? "Gen2" : "Gen1";
       c = card(3, 3, "Put the Plugin Manager on your MPC", "Once it is on a track, you install everything else from its screen, or from your phone or computer.");

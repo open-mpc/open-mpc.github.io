@@ -523,12 +523,26 @@ details.more > dl.meta { margin-top: 4px; }
 <main class="wrap doc">
 <h1>Install the Plugin Manager</h1>
 <p class="lede">Put the OpenMPC Plugin Manager on your MPC once, then browse the catalog and install plugins on the MPC or from your phone.</p>
-<p>The <strong>OpenMPC Plugin Manager</strong> is a plugin that runs on your MPC. Once it is on a track you can browse the catalog and install, update and remove plugins, on the MPC's screen or from a web page on your phone or computer.</p>
-<p><strong>To try plugins:</strong> put the Plugin Manager on your MPC once (about five minutes), then install, try and remove any plugin in the catalog from it. Removing a plugin keeps your projects and your own files.</p>
+<p>The <strong>OpenMPC Plugin Manager</strong> runs on your MPC. From it you browse the catalog and install, update and remove plugins, on the MPC's screen or from a web page on your phone or computer. On <strong>MPC OS 3.11 or later</strong> it is an app with its own tile in the mode menu (version 3.0, in beta); on earlier versions it is a plugin on a track.</p>
+<p><strong>To try plugins:</strong> put the Plugin Manager on your MPC once, then install, try and remove any plugin in the catalog from it. Removing a plugin keeps your projects and your own files.</p>
 <p>Answer two questions below for your steps, or open the full instructions under them. It needs MPC OS 3.x: on MPC OS 2.x, see <a href="#mpc-os-2-x">MPC OS 2.x</a>.</p>
 <div id="guide" class="guide" hidden></div>
 
-<details class="fold sec" id="mpc-os-3-10-1-or-later"><summary><h2>MPC OS 3.10.1 or later</h2></summary>
+<details class="fold sec" id="mpc-os-3-11-or-later"><summary><h2>MPC OS 3.11 or later</h2></summary>
+<p>Version 3.0 is a <strong>launcher app</strong>. It is in <strong>beta</strong>: expect bugs, and save your project before you use it.</p>
+<h3 id="download-the-app">Download the app</h3>
+<p>Get the zip for your MPC from <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0-beta.1">the 3.0 beta release</a>:</p>
+<div class="tablewrap"><table><thead><tr><th>Your MPC</th><th>Download</th></tr></thead><tbody><tr><td><strong>Second generation</strong>: MPC Live III, X, Key 61, Key 37</td><td><a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.1/Plugin-Manager-Launcher-3.0.0-beta.1-mpc-aarch64.zip"><code>Plugin-Manager-Launcher-3.0.0-beta.1-mpc-aarch64.zip</code></a></td></tr><tr><td><strong>First generation</strong>: MPC Live, Live II, One, X, Key 61, Key 37, and the Force</td><td><a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.1/Plugin-Manager-Launcher-3.0.0-beta.1-mpc-armv7.zip"><code>Plugin-Manager-Launcher-3.0.0-beta.1-mpc-armv7.zip</code></a></td></tr></tbody></table></div>
+<p>Unzip it. You get one folder, <strong><code>plugin-manager</code></strong>. The first-generation build has only been tested in emulation.</p>
+<h3 id="copy-it-into-a-launchers-folder">Copy it into a Launchers folder</h3>
+<p>Make a folder called <strong><code>Launchers</code></strong> in the root of an SD card or USB drive, copy <strong><code>plugin-manager</code></strong> into it, and put the drive in the MPC. Leave it in: the app runs from there. On the MPC Live III and MPC XL you can instead use the internal drive: connect in <strong>Controller Mode</strong> and use a <code>Launchers</code> folder in the root of <strong>MPC User</strong>.</p>
+<h3 id="turn-on-enhancements-and-open-it">Turn on Enhancements and open it</h3>
+<ol><li>On the MPC: <strong>Menu → Preferences → Enhancements</strong>.</li><li>Tick <strong>Enable Enhancements</strong> and <strong>External Plugin Support</strong>, and accept the warning. Leave <strong>Launchers</strong> ticked.</li><li>Open the mode menu, go to the page after the last page of modes, and tap <strong>Plugin Manager</strong>.</li></ol>
+<h3 id="the-first-run">The first run</h3>
+<p>The app offers to install a small <strong>display add-in</strong>. <strong>OK</strong> installs it and restarts MPC once; from then on the Manager opens over MPC without stopping it, and the data wheel and buttons work in it. It changes how MPC starts, and Akai does not support it. <strong>Not now</strong> skips it: MPC then stops while the Manager is open.</p>
+<p>If you have the 2.x <strong>Plugin Manager app</strong> add-in, remove it before you install 3.0. To remove 3.0 completely you need SSH: run <code>sh &lt;drive&gt;/Launchers/plugin-manager/uninstall.sh</code>, then delete the folder.</p>
+<p>Prefer not to run a beta? The plugin steps in the next section also work.</p>
+</details><details class="fold sec" id="mpc-os-3-10-1"><summary><h2>MPC OS 3.10.1</h2></summary>
 <h3 id="1-turn-on-external-plugin-support">1. Turn on External Plugin Support</h3>
 <ol><li>On the MPC: <strong>Menu → Preferences → Enhancements</strong>.</li><li>Tick <strong>Enable Enhancements</strong> and <strong>External Plugin Support</strong>, and accept the warning.</li><li>Wait a few seconds, then restart the MPC.</li></ol>
 <figure class="shot"><img src="img/310-enhancements.png" alt="Preferences, Enhancements on an MPC: Enable Enhancements and External Plugin Support ticked" loading="lazy"></figure>
@@ -767,6 +781,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
   var REL = "https://github.com/open-mpc/mpc-vst-plugins/releases";
   var PM = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/OpenMPC-Plugin-Manager-2.5.4-";
   var PMSDK = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/Plugin-Manager-G2-2.5.4-mpc-sdk.zip";   /* one zip for every MPC on MPC OS 3.10.1+; used when the site publishes it (dl/downloads.json "pm-sdk") */
+  var APP = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.1/Plugin-Manager-Launcher-3.0.0-beta.1-mpc-";   /* 3.0, the launcher app for MPC OS 3.11+: in beta */
   var HERE = "on your computer", MPC = "on the MPC";
   var GROUPS = [["Gen1", 1, ["MPC Live / Live II", "MPC One / One+", "MPC X / X SE", "MPC Key 61 / Key 37", "Akai Force"]],
                 ["Gen2", 2, ["MPC Live III", "MPC One G2", "MPC Key G2", "MPC XL"]]];
@@ -801,7 +816,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
   function nav(c) {
     var n = el("div", "gnav");
     if (hist.length) { var b = el("button", "gback", "Back"); b.type = "button"; b.onclick = function () { S = JSON.parse(hist.pop()); draw(); }; n.appendChild(b); }
-    if (S.model) n.appendChild(el("span", "gfor", S.model + (S.os ? " · MPC OS " + (S.os === "new" ? "3.10.1 or later" : S.os === "2x" ? "2.x" : "3.0 to 3.9.1") : "")));
+    if (S.model) n.appendChild(el("span", "gfor", S.model + (S.os ? " · MPC OS " + (S.os === "app" ? "3.11 or later" : S.os === "new" ? "3.10.1" : S.os === "2x" ? "2.x" : "3.0 to 3.9.1") : "")));
     c.appendChild(n);
   }
   function installer(c, why) {
@@ -872,7 +887,8 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
     } else if (!S.os) {
       c = card(2, 3, "Which MPC OS is on it?", "On the MPC: Menu > Preferences > Info shows the version.");
       var o = el("div", "gopts");
-      o.appendChild(opt("3.10.1 or later", "Preferences has an Enhancements page", function () { S.os = "new"; }));
+      o.appendChild(opt("3.11 or later", "", function () { S.os = "app"; }));
+      o.appendChild(opt("3.10.1", "Preferences has an Enhancements page", function () { S.os = "new"; }));
       o.appendChild(opt("3.0 to 3.9.1", "", function () { S.os = "old"; }));
       o.appendChild(opt("2.x", "", function () { S.os = "2x"; }));
       c.appendChild(o);
@@ -883,6 +899,15 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
       installer(c, "The desktop installer app installs over SSH.");
       var x2 = el("p", "gsub", "Or update the MPC to MPC OS 3.x first, or install by hand: ");
       x2.appendChild(link("MPC OS 2.x", "#mpc-os-2-x")); c.appendChild(x2);
+    } else if (S.os === "app") {
+      var zip = "Plugin-Manager-Launcher-3.0.0-beta.1-mpc-" + (S.gen === 2 ? "aarch64" : "armv7") + ".zip";
+      c = card(3, 3, "Put the Plugin Manager app on your MPC", "Version 3.0 is in beta: expect bugs, and save your project before you use it.");
+      c.appendChild(plan([[["Download ", link(zip, APP + (S.gen === 2 ? "aarch64" : "armv7") + ".zip"), " and unzip it"], HERE, "You get one folder, plugin-manager."],
+        [["On an SD card or USB drive, make a folder called ", el("code", null, "Launchers"), " in the root and copy plugin-manager into it"], HERE],
+        ["Put the card or drive in the MPC and leave it there", MPC, "The app runs from it."],
+        ["Menu > Preferences > Enhancements: tick Enable Enhancements and External Plugin Support, accept the warning. Leave Launchers ticked", MPC],
+        ["Open the mode menu, go to the page after the last page of modes and tap Plugin Manager", MPC, "The first run offers a small display add-in (MPC restarts once) so the Manager opens without stopping MPC. Akai does not support it; you can say Not now."]]));
+      var m2 = el("p", "gsub", "Internal drive, removing it, and the 2.x app: "); m2.appendChild(link("More detail", "#mpc-os-3-11-or-later")); c.appendChild(m2);
     } else if (S.os === "new") {
       var g = S.gen === 2 ? "Gen2" : "Gen1";
       c = card(3, 3, "Put the Plugin Manager on your MPC", "Once it is on a track, you install everything else from its screen, or from your phone or computer.");
