@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>TB 1200: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/tb1200</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>TB 1200 1.0.1</title><id>tag:mpc-vst-catalog,2026:tb1200@1.0.1</id><updated>2026-12-24T00:00:00Z</updated><link href="https://github.com/AlohaMiscreant/tb-1200/releases/download/v1.0.1/tb1200-1.0.1-mpc-armv7.zip"/><author><name>AlohaMiscreant</name></author><summary>Installer and licence only. The sound is the same as 1.0.0. - The installer is the current Open MPC one. On a Live III it finds `VST2 Plugins` instead of assuming `/sdcard/Synths`. - It refuses firmware older than MPC OS 3.10.1 before it changes anything. - The MIT licence and the third-party notice are inside the zip. The Live III test on file is for this build: MPC OS 3.11.0, 2026-12-23. Other models are not guaranteed yet.</summary></entry>
+<entry><title>TB 1200 1.0.0</title><id>tag:mpc-vst-catalog,2026:tb1200@1.0.0</id><updated>2026-12-24T00:00:00Z</updated><link href="https://github.com/AlohaMiscreant/tb-1200/releases/download/v1.0.0/tb1200-1.0.0-mpc-armv7.zip"/><author><name>AlohaMiscreant</name></author><summary>First release of TB 1200 TURBO. A 16-pad kit from your own drum folder, plus a separate folder of breaks. Playback and exported kits are 12-bit at 22.4 kHz. 33 plays through a 4-pole ladder. 45 and 78 skip the filter and fold the highs back in. - NEW KIT, PAD LOCK, PAD ROLL, CLEAR PADS, EXPORT KIT. - ALL BREAKS fills every unlocked pad from the breaks folder and puts them in one choke group. - RUN STOP silences the plugin while its light is on. - Hits up to 2 MB. Breaks from 1 MB to 4 MB. Tested</summary></entry>
+</feed>
