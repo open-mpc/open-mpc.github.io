@@ -310,7 +310,7 @@ function nav(cur) {
     SHELVES.map(s => link('shelf-' + s.id, s.label, s.soon ? '<span class="soon">3.11</span>' : `<span class="n">${n(s.id)}</span>`)).join('') +
     ((D.apps || []).length ? link('companion', 'Companion Apps', `<span class="n">${D.apps.length}</span>`) : '') +
     '<h2>Community</h2>' + link('developers', 'Developers', `<span class="n">${devs.length}</span>`) + link('news', 'News') + link('forum', 'Forum') +
-    (PMD ? '' : '<h2>Yours</h2>' + link('bookmarks', 'Bookmarks', `<span class="n">${bookmarks.size}</span>`) + link('saved', 'Saved Filters', `<span class="n">${store.get('saved', []).length}</span>`) + link('following', 'Following', `<span class="n">${follows.size + pfollows().length}</span>`) ) + +
+    (PMD ? '' : '<h2>Yours</h2>' + link('bookmarks', 'Bookmarks', `<span class="n">${bookmarks.size}</span>`) + link('saved', 'Saved Filters', `<span class="n">${store.get('saved', []).length}</span>`) + link('following', 'Following', `<span class="n">${follows.size + pfollows().length}</span>`) ) +
     '<h2>Guides</h2>' + (D.pages || []).map(g => link('guide-' + g.slug, esc(g.nav))).join('');
   supportPill();
 }
