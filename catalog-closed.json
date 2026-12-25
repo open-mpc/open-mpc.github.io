@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-24T23:40:10Z",
+ "generated": "2026-12-24T23:58:38Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -408,7 +408,7 @@
    "repo": "nuffink/chordspace-droner-mpc",
    "kind": "instrument",
    "license": "LicenseRef-ChordSpace-Droner",
-   "summary": "Drone synth that plays a long, evolving tone by itself. A linear-FM oscillator (FM, Sync or PWM) with wave morph, wavefolding and ring mod feeds a pole-mixing ladder filter that morphs across 42 responses, while four LFOs sweep twelve dials between start and end ranges. Two-page MPC screen, Q-Links. Needs MPC OS 3.10.1 or later.",
+   "summary": "A drone synth that plays a long, evolving yet pitched tone. A through-zero linear-FM oscillator (FM, Sync or PWM) with wave morph, wavefolding and ring mod feeds a pole-mixing ladder filter that morphs across 42 responses, while four LFOs sweep twelve dials between start and end ranges. Two-page MPC screen, Q-Links. Needs MPC OS 3.10.1 or later.",
    "source": "closed",
    "screenshot": "https://raw.githubusercontent.com/nuffink/chordspace-droner-mpc/v1.0.0/droner-mpc-screen.png",
    "homepage": "https://chordspace.com/droner.html",
@@ -764,6 +764,129 @@
    "updated": "2026-12-21",
    "added": "2026-12-17",
    "downloads": 126
+  },
+  {
+   "id": "elpako-fat",
+   "name": "FAT",
+   "author": "ELPAKO MUSIC",
+   "repo": "Elpakozaurus/elpako-mpc-plugins",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "One-knob saturator and density processor for drums, bass, samples and full mixes. FATNESS sets the amount, PUNCH shapes transients, COLOR goes from dark to bright. Four characters, four engines, loudness compensation and 56 presets.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Elpakozaurus/elpako-mpc-plugins/fat-1.0.1/images/fat.png",
+   "homepage": "https://boosty.to/elpako/bundle/1724d49b-f413-4db1-8839-2b05cf47c12b?utm_source=openmpc&utm_medium=catalog&utm_campaign=fat",
+   "style": "distortion",
+   "min_os": "3.10.1",
+   "tags": [
+    "saturation",
+    "tape",
+    "tube",
+    "multiband",
+    "loudness",
+    "punch",
+    "drums",
+    "bass"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1",
+     "size": 7472382,
+     "defer": true,
+     "sha256": "b98fd194317279db285ad76d863a897812f82cd6fd8e19c5144e28102f2462cc",
+     "param_compat": 1,
+     "max_glibc": "2.29",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "elpako-fat",
+      "name": "FAT",
+      "version": "1.0.1",
+      "kind": "effect",
+      "uid": "45704674",
+      "manufacturer": "ELPAKO MUSIC",
+      "layout": "portable",
+      "so": "VST/fat-arm32.so",
+      "skin": "ELPAKO MUSIC - VST - FAT",
+      "folder": "portable/ELPAKO MUSIC - VST - FAT",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.29",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "ELPAKO FAT (MAKE GOOD series): one-knob fattening with four modes and four engines.",
+      "requires": "",
+      "source_repo": "Elpakozaurus/elpako-mpc-plugins",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "b98fd194317279db285ad76d863a897812f82cd6fd8e19c5144e28102f2462cc",
+       "size": 7472382,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/elpako-fat-1.0.1-933805649-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "9e0042c5e0e8a0ef852ef34c7b96bea4cc63ae51e632b7c34c0d396e90e03104",
+       "size": 7480542,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/elpako-fat-1.0.1-933805649-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/elpako-fat-1.0.1-933805649-mpc-armv7.zip",
+     "date": "2026-12-24",
+     "channel": "stable",
+     "notes": "FAT is a free one-knob saturator and density processor for Akai MPC and Force in standalone mode.\n\n- Four characters, four engines, 56 presets, loudness compensation\n- 32-bit and 64-bit builds in one folder; needs MPC OS 3.10.1 or later with External Plugin Support on\n- User guides and install notes in English and Russian are in the zip\n\n**More ELPAKO plugins:** DRUMOLITH 2, VOCOBOX, MULTIBAND, CLIPPER and DRIP are in the [catalog on Boosty](https://boosty.to/elpako/bundle/1724d49b-f413-4db1-8839-2b05cf47c12b?utm_source=github&utm_medium=release&utm_campaign=fat).\n",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'ELPAKO MUSIC - VST - FAT', it holds ['ELPAKO MUSIC - VST - FAT', 'FAT-1.0.1-User-Guide-EN.pdf', 'FAT-1.0.1-User-Guide-RU.pdf']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "ELPAKO MUSIC - VST - FAT"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.1",
+   "latest_beta": null,
+   "updated": "2026-12-24",
+   "added": "2026-12-24",
+   "downloads": 0
   },
   {
    "id": "cristobaldion-fusion",
@@ -11447,7 +11570,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-1', it holds ['Chris (Cristobal) Dion - VST - MPL-1', 'INSTALL.txt', 'README.md']"
      ],
-     "downloads": 0,
+     "downloads": 1,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11724,7 +11847,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-15",
-   "downloads": 266
+   "downloads": 267
   },
   {
    "id": "rheezo-drums",
@@ -13047,7 +13170,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 109,
+     "downloads": 110,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13074,7 +13197,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 109
+   "downloads": 110
   },
   {
    "id": "vintage-vocoder-fx",
