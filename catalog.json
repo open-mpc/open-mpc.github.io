@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-25T01:31:35Z",
+ "generated": "2026-12-25T01:53:53Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -908,7 +908,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 331,
+     "downloads": 332,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -1480,7 +1480,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 10264
+   "downloads": 10265
   },
   {
    "id": "tr-8x8",
@@ -18659,7 +18659,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 489,
+     "downloads": 490,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -18685,7 +18685,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 368
+   "downloads": 369
   },
   {
    "id": "crate-dice",
@@ -19680,7 +19680,7 @@
       "portable/sd88me - VST - Crate Digger/Content/engine/bin/python3/lib/python3.11/lib-dynload/_dbm.cpython-311-arm-linux-gnueabihf.so calls network (accept, bind, connect, getaddrinfo, listen, send, socket): flagged for manual review (the author can explain why)",
       "portable/sd88me - VST - Crate Digger/cratedigger.so calls runs programs (posix_spawn, posix_spawnp): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 549,
+     "downloads": 550,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -22555,7 +22555,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-09-29",
-   "downloads": 31585
+   "downloads": 31586
   },
   {
    "id": "crate-press",
@@ -24375,6 +24375,144 @@
    "updated": "2026-12-10",
    "added": "2026-12-11",
    "downloads": 378
+  },
+  {
+   "id": "ctrl-giant",
+   "name": "CTRL Giant",
+   "author": "tonyalonsotech",
+   "repo": "tonyalonsotech/CTRL-Giant",
+   "kind": "instrument",
+   "license": "AGPL-3.0-only",
+   "summary": "A polyphonic wavetable synthesizer with three wavetable oscillators, sub and noise, two filters and two insert effects per note, up to six FX slots, LFOs with drawable shapes, wavesteppers, eight macros and 112 built-in presets. Gen 1 gets a lighter version.",
+   "screenshot": "https://raw.githubusercontent.com/tonyalonsotech/CTRL-Giant/v2.2.0/docs/preview.png",
+   "homepage": "https://tonyalonso.tech/wiki/plugins/CTRL-Giant.html",
+   "style": "wavetable",
+   "tags": [
+    "polyphonic",
+    "lfo",
+    "multi-fx",
+    "macro",
+    "multiband",
+    "maximizer",
+    "bass",
+    "pads"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "2.2.0",
+     "size": 157073459,
+     "defer": true,
+     "sha256": "21712a84bd31bb69c8c2de9b4c8d75878f4108513ad2f810906879e71814f642",
+     "param_compat": 2,
+     "max_glibc": "2.30",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "ctrl-giant",
+      "name": "CTRL Giant",
+      "version": "2.2.0",
+      "kind": "instrument",
+      "uid": "43744774",
+      "manufacturer": "CTRL",
+      "layout": "portable",
+      "so": "ctrl_giant.so",
+      "skin": "CTRL - VST - CTRL Giant",
+      "folder": "portable/CTRL - VST - CTRL Giant",
+      "extras": [
+       "LICENSE",
+       "NOTICE.md",
+       "wavetables",
+       "livebg",
+       "livemenus",
+       "previews"
+      ],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.30",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 2,
+      "about": "CTRL Giant: a polyphonic wavetable synthesizer with three wavetable oscillators (unison, eight STRENGTH modes, cross-modulation), a sub oscillator and noise, two filters and two insert effects per voice, four LFOs, four envelopes, two WAVESTEPPERs, velocity and mod wheel routing, a compressor/EQ stage, up to six FX slots, a multiband compressor, eight macros, a stereo width stage and a maximizer.",
+      "requires": "",
+      "source_repo": "tonyalonsotech/CTRL-Giant",
+      "license": "AGPL-3.0-only",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: image, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
+      "TUI:tabs[] version 3 (2.15.1 uses 1)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "21712a84bd31bb69c8c2de9b4c8d75878f4108513ad2f810906879e71814f642",
+       "size": 157073459,
+       "url": "https://github.com/tonyalonsotech/CTRL-Giant/releases/download/v2.2.0/CTRL-Giant-2.2.0-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "bf9edd413293219aa006c5e7f654d83e8901e9b869b1736aa7ceb990026aa687",
+       "size": 197999418,
+       "url": "https://github.com/tonyalonsotech/CTRL-Giant/releases/download/v2.2.0/CTRL-Giant-2.2.0-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/tonyalonsotech/CTRL-Giant/releases/download/v2.2.0/CTRL-Giant-2.2.0-mpc-armv7.zip",
+     "date": "2026-12-25",
+     "channel": "stable",
+     "notes": "The first full release of CTRL Giant, after the public beta.\r\n\r\n- **112 built-in presets**, listed in MPC's Factory presets and on the new Presets page.\r\n- **Presets page:** browse by type or artist, save, rename, delete, play previews, and download presets from tonyalonso.tech.\r\n- **Macros:** 8 macro knobs, each with 3 depths and 6 targets.\r\n- **LFO shape editor:** draw each LFO's shape with your finger.\r\n- **New effects:** Room, Hall, Space, De-Res, Phat, and a Dirt group with 12 distortion modes.\r\n- **Live screens:** wavetables, filters, envelopes, Wavesteppers and the EQ are drawn live.\r\n- **New Brick skin.**\r\n- Fast knob moves on filters, EQ and effects no longer click.\r\n\r\n**Updating from a beta:** presets and projects still load. In projects saved before 1.9.9, set recorded automation and hand-assigned Q-Links again: the 8 Macros are now first in the parameter list.\r\n\r\n**Which file?** `-Gen2.zip` or `-Gen1.zip` to copy onto your MPC by hand. Plugin Manager uses the two `-mpc-` files.\r\n\r\n**Source code:** https://tonyalonso.tech/wiki/plugins/download/CTRL-Giant-2.2.0-source.zip (AGPL-3.0, build steps in `docs/BUILDING.md` inside)\r\n\r\nTested on MPC One (Gen2) and Force (Gen1), MPC OS 3.11.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 4,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC One (Gen2)",
+       "firmware": "3.11",
+       "date": "2026-12-24"
+      },
+      {
+       "device": "Force (Gen1)",
+       "firmware": "3.11",
+       "date": "2026-12-24"
+      }
+     ],
+     "vst2": {
+      "folder": "CTRL - VST - CTRL Giant"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "verified",
+   "verified_on": [
+    "gen1",
+    "gen2"
+   ],
+   "bar_missing": [
+    "cpu-bench"
+   ],
+   "featured": false,
+   "latest": "2.2.0",
+   "latest_beta": null,
+   "updated": "2026-12-25",
+   "added": "2026-12-25",
+   "downloads": 4
   },
   {
    "id": "ctrl-manager",
@@ -30169,7 +30307,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 362,
+     "downloads": 363,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -30202,7 +30340,7 @@
    "latest_beta": null,
    "updated": "2026-12-12",
    "added": "2026-12-12",
-   "downloads": 270
+   "downloads": 271
   },
   {
    "id": "djfx-looper",
@@ -31549,7 +31687,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Jamie Fenton - VST - Downrush', it holds ['INSTALL.txt', 'Jamie Fenton - VST - Downrush', 'README.md']"
      ],
-     "downloads": 879,
+     "downloads": 880,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -31754,7 +31892,7 @@
    "latest_beta": null,
    "updated": "2026-11-30",
    "added": "2026-11-20",
-   "downloads": 2164
+   "downloads": 2165
   },
   {
    "id": "dr34mless",
@@ -41458,7 +41596,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 925,
+     "downloads": 926,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -41555,7 +41693,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 355,
+     "downloads": 356,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -41646,7 +41784,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 410,
+     "downloads": 411,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -41679,7 +41817,7 @@
    "latest_beta": null,
    "updated": "2026-12-07",
    "added": "2026-12-05",
-   "downloads": 1397
+   "downloads": 1400
   },
   {
    "id": "focus-dynamics",
@@ -42793,7 +42931,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 530,
+     "downloads": 531,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -43546,7 +43684,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-10-16",
-   "downloads": 11592
+   "downloads": 11593
   },
   {
    "id": "friends",
@@ -53665,7 +53803,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 259,
+     "downloads": 260,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -53757,7 +53895,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 424,
+     "downloads": 425,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -53790,7 +53928,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 452
+   "downloads": 454
   },
   {
    "id": "homicide-d",
@@ -53887,7 +54025,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 204,
+     "downloads": 205,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -53969,7 +54107,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 399,
+     "downloads": 400,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -53995,7 +54133,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 418
+   "downloads": 420
   },
   {
    "id": "homicide-s",
@@ -54092,7 +54230,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 194,
+     "downloads": 195,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54174,7 +54312,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 379,
+     "downloads": 380,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54200,7 +54338,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 396
+   "downloads": 398
   },
   {
    "id": "howlz",
@@ -58117,7 +58255,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 274,
+     "downloads": 275,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -58945,7 +59083,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-11-16",
-   "downloads": 8470
+   "downloads": 8471
   },
   {
    "id": "jc303-mpc",
@@ -60236,7 +60374,7 @@
      "notes": "**100 new performances** that use both parts at once.\n\nThe new programs P01\u2013P100 come after the 64 patches (11\u201388). Each one sets:\n- **Both patches:** the Upper patch with the effects, and the Lower patch.\n- **The key mode:** Dual, with both patches on every key, or Split, with the Lower patch below C3, G3 or C4.\n- **The performance settings:** part levels, arpeggio, portamento and mod-wheel routing. Settings a performance doesn't use go back to their defaults, so an arpeggio or glide never carries over from the previous one.\n\n| Programs | What they are |\n|---|---|\n| P01\u2013P30 | Dual layers: brass over strings, bells over pads, PWM stacks, inverted filter sweeps, sample-and-hold, trills |\n| P31\u2013P55 | Splits: bass under piano, brass, strings, bells, choir or organ; acid bass; cello and flute; gliding leads |\n| P56\u2013P70 | Arpeggios: in Split the arpeggio plays the Lower zone under a pad or lead; in Dual it plays both patches |\n| P71\u2013P80 | Stacked leads: dual unison, sync and cross mod into overdrive, wah, vibrato duets |\n| P81\u2013P100 | Movement and textures: rising tides, random filters, helicopter, sirens, thunder, chopped pads, drones, FM towers |\n\nThe performances use the panel's modulation throughout:\n- **filter:** filter LFO sweeps at different rates per part, random sample-and-hold filters, square-wave chopping, normal and inverted filter envelopes, key follow;\n- **pitch and tone:** pulse width moved by the LFO and by ENV-1, envelope-swept sync, cross mod, delayed vibrato;\n- **level and wheel:** VCA tremolo, and the mod wheel to the filter.\n\nEach part's level was measured, so every performance sounds about as loud as the patches (within 4 dB). MIDI program change 64\u2013127 selects P01\u2013P64. Choosing a patch 11\u201388 still changes only the Upper patch, as before.\n\nSee the [README](https://github.com/eldontyrellcorp/mpc-plugin-ju08#performances) for the full list.\n\n### Downloads\n\n| File | For |\n|---|---|\n| `Ju-08-1.1.0-mpc.zip` | Most users. Unzip it and copy the `Stephane Schmitz - VST - Ju-08` folder into `VST2 Plugins` on an MPC drive. |\n| `Ju-08-1.1.0-mpc-aarch64.zip`, `Ju-08-1.1.0-mpc-armv7.zip` | The open-mpc catalog format (Plugin Manager and installers, MPC OS 3.9.1 too). |\n\nRequires MPC OS 3.10.1 or later, with Preferences \u2192 Enhancements (Beta) \u2192 Enable Enhancements and External Plugin Support turned on. Projects made with 1.0.0 open unchanged: no parameter was added or moved.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 1861,
+     "downloads": 1862,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -60340,7 +60478,7 @@
    "latest_beta": null,
    "updated": "2026-11-26",
    "added": "2026-11-14",
-   "downloads": 3753
+   "downloads": 3754
   },
   {
    "id": "juicez",
@@ -66690,7 +66828,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 350,
+     "downloads": 352,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -67134,7 +67272,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-04",
-   "downloads": 7791
+   "downloads": 7793
   },
   {
    "id": "lufest",
@@ -72802,7 +72940,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 737,
+     "downloads": 738,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -72881,7 +73019,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 275,
+     "downloads": 276,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -72974,7 +73112,7 @@
    "latest_beta": null,
    "updated": "2026-12-04",
    "added": "2026-12-04",
-   "downloads": 1038
+   "downloads": 1040
   },
   {
    "id": "mantra",
@@ -86943,7 +87081,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 251,
+     "downloads": 252,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -87322,7 +87460,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-08",
-   "downloads": 6362
+   "downloads": 6363
   },
   {
    "id": "morphz",
@@ -108773,7 +108911,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 576,
+     "downloads": 577,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -108805,7 +108943,7 @@
    "latest_beta": null,
    "updated": "2026-12-05",
    "added": "2026-12-05",
-   "downloads": 459
+   "downloads": 460
   },
   {
    "id": "nova-audio",
@@ -112680,7 +112818,7 @@
      "notes": "## 1.1.0\n\n- **MPC Plugin Builder SDK 1.2 migration:** Built with Akai MPC Plugin Builder SDK 1.2 (`sdk-version: \"1.2\"`), shipping standalone ARMv7 (`file32`), standalone AArch64 (`file64`), and unsigned macOS desktop (`macOS-arm64`, `macOS-intel64`) libraries in one shared plugin folder.\n- **Desktop GUI layouts (`tools/desktop.py`):** Added `GUI-Popout.json` (5 tabbed views covering all 81 playable parameters, max 17 visible at once) and `GUI-ProgramEdit.json` (14 front-panel controls at 880 \u00d7 359 px on screen).\n- **MPC Factory `.xpl` presets:** Replaced built-in `addProgram` registration and runtime JSON bank scanning with 32 portable `.xpl` Factory presets (`001-Factory-...` to `032-Factory-...`) generated from `plugins/op_arcade/presets/presets.json`. Startup sound remains *Outrun-ish Brass*.\n- **Offline JSON-to-XPL converter (`tools/convert_banks.py`, `tools/read_legacy_banks.cpp`):** Reproduces legacy loader defaults, `base`, `operators`, `params`, `pick` rules, and reversed envelope aliases, preserving pack names whether pointed at a banks root, single pack folder, pack JSON file, or single-preset file.\n- **`tools/bank_to_xpl`:** Writes one JSON bank as `NNN-Pack-Preset.xpl` files for the plugin `Presets/` folder, numbered after Factory. `MPC Documents/OP3000 Banks` is not read. A catalogue upgrade replaces Factory `.xpl` files and keeps other presets in that folder.\n- **Track Edit icon & touch screen cleanup:** Added 64 \u00d7 64 round `browser_images/trackedit.png` alongside 270 \u00d7 110 `soundsmode.png`, enlarged status labels to 22 px, and widened vertical faders to 48 px. Preserved `TUI.json`, `Q-Links.json`, and all column-grouped Q-Link maps.\n- **Compatibility:** UID (`OPAR`), all 102 parameter IDs/order/ranges/defaults, reversed envelope views (`86..101`), and the DSP core are bit-exact with `1.0.4`. Full-chunk saved projects recall identically; projects saving only an old VST program index cannot recall the removed built-in program list.",
      "yanked": false,
      "warnings": [],
-     "downloads": 356,
+     "downloads": 357,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -113106,7 +113244,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-11-20",
-   "downloads": 3378
+   "downloads": 3379
   },
   {
    "id": "plugin-manager-g2",
@@ -113276,7 +113414,7 @@
       "portable/OpenMPC - VST - Plugin Manager/bgserver-gen1/openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "portable/OpenMPC - VST - Plugin Manager/openmpc_pm_g2.so calls network (bind, listen, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 609,
+     "downloads": 612,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -114724,7 +114862,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-10-28",
-   "downloads": 24023
+   "downloads": 24026
   },
   {
    "id": "open303",
@@ -140584,7 +140722,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 448,
+     "downloads": 449,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -141344,7 +141482,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-08",
-   "downloads": 12277
+   "downloads": 12278
   },
   {
    "id": "profit-5",
@@ -152754,7 +152892,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 164,
+     "downloads": 165,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -152863,7 +153001,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-18",
-   "downloads": 240
+   "downloads": 241
   },
   {
    "id": "samplepanzer",
@@ -166038,7 +166176,7 @@
      "warnings": [
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 867,
+     "downloads": 868,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -166071,7 +166209,7 @@
    "latest_beta": null,
    "updated": "2026-11-29",
    "added": "2026-11-29",
-   "downloads": 761
+   "downloads": 762
   },
   {
    "id": "strumz",
@@ -166599,7 +166737,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 196,
+     "downloads": 197,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -166983,7 +167121,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-09",
-   "downloads": 5003
+   "downloads": 5004
   },
   {
    "id": "stutterz",
@@ -168737,7 +168875,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 209,
+     "downloads": 210,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -168770,7 +168908,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-14",
-   "downloads": 209
+   "downloads": 210
   },
   {
    "id": "swoopz",
@@ -171583,7 +171721,7 @@
      "notes": "Installer and licence only. The sound is the same as 1.0.0.\n\n- The installer is the current Open MPC one. On a Live III it finds `VST2 Plugins` instead of assuming `/sdcard/Synths`.\n- It refuses firmware older than MPC OS 3.10.1 before it changes anything.\n- The MIT licence and the third-party notice are inside the zip.\n\nThe Live III test on file is for this build: MPC OS 3.11.0, 2026-12-23. Other models are not guaranteed yet.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -171714,7 +171852,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 16
+   "downloads": 17
   },
   {
    "id": "terrarium",
@@ -171929,7 +172067,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `The-Lost-Hertz-1.1.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `The-Lost-Hertz-1.1.3-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nThe BENT page now carries the Greasy.wtf mark in place of the old crate logo. Sound, parameters and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/TheLostHertz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 109,
+     "downloads": 110,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -172223,7 +172361,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-05",
-   "downloads": 840
+   "downloads": 841
   },
   {
    "id": "thorium-shaper",
@@ -189451,7 +189589,7 @@
       "portable/L'Cronx - VST - WEBSHRUB/webshrub.so calls network (connect, recv, send, socket); runs programs (execv, execve, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 558,
+     "downloads": 559,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -189477,7 +189615,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 393
+   "downloads": 394
   },
   {
    "id": "weepz",
@@ -194775,7 +194913,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 142,
+     "downloads": 143,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -194864,7 +195002,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 524,
+     "downloads": 525,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -194966,7 +195104,7 @@
    "latest_beta": "0.2.1",
    "updated": "2026-12-17",
    "added": "2026-12-04",
-   "downloads": 670
+   "downloads": 672
   },
   {
    "id": "piamb",
