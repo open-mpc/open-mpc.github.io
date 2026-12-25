@@ -524,7 +524,7 @@ details.more > dl.meta { margin-top: 4px; }
 <h1>Plugin Manager</h1>
 <p class="lede">How to use the Plugin Manager - the 3.0 app for MPC OS 3.11 and later, and the 2.x plugin for earlier versions.</p>
 <p>This is the manual for the <strong>OpenMPC Plugin Manager</strong>, which installs, updates and removes what is in the catalog on your MPC or Force. To put it on your MPC in the first place, use the <a href="install.html">Install page</a>. Quick answers are in the <a href="faq.html">FAQ</a>.</p>
-<p><strong>Which one have you got?</strong> On <strong>MPC OS 3.11 or later</strong>, version <strong>3.0</strong> is an app in the mode menu, described first. It is in <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0-beta.1">beta</a>. On <strong>3.10.1 and earlier</strong>, version <strong>2.x</strong> is a plugin on a track: see the sections marked 2.x below.</p>
+<p><strong>Which one have you got?</strong> On <strong>MPC OS 3.11 or later</strong>, version <strong>3.0</strong> is an app in the mode menu, described first. It is in <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0-beta.2">beta</a>. On <strong>3.10.1 and earlier</strong>, version <strong>2.x</strong> is a plugin on a track: see the sections marked 2.x below.</p>
 <h2 id="the-3-0-app">The 3.0 app</h2>
 <p>Open the mode menu, go to the page after the last page of modes, and tap <strong>Plugin Manager</strong>. It needs a network connection for the catalog. <strong>EXIT</strong> goes back to MPC.</p>
 <div class="tablewrap"><table><thead><tr><th>Tab</th><th>What it is for</th></tr></thead><tbody><tr><td><strong>Discover</strong></td><td>What you do not have yet: kinds (Instruments, Effects, MIDI, Addins, Apps, Controllers), new and picked plugins, a grid or list, search, sort, source and A to Z.</td></tr><tr><td><strong>Manage</strong></td><td>What is installed and what has an update, with the same kinds. <strong>Update all</strong> takes everything.</td></tr><tr><td><strong>Locations</strong></td><td>The drives, and where new plugins go.</td></tr><tr><td><strong>Patches</strong></td><td>Changes to MPC itself, each confirmed on screen.</td></tr><tr><td><strong>Settings</strong></td><td>Light or dark, beta plugins, the web page server, MPC's image cache, About.</td></tr></tbody></table></div>
@@ -749,7 +749,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
   var REL = "https://github.com/open-mpc/mpc-vst-plugins/releases";
   var PM = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/OpenMPC-Plugin-Manager-2.5.4-";
   var PMSDK = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-g2-v2.5.4/Plugin-Manager-G2-2.5.4-mpc-sdk.zip";   /* one zip for every MPC on MPC OS 3.10.1+; used when the site publishes it (dl/downloads.json "pm-sdk") */
-  var APP = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.1/Plugin-Manager-Launcher-3.0.0-beta.1-mpc-";   /* 3.0, the launcher app for MPC OS 3.11+: in beta */
+  var APP = "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.2/Plugin-Manager-Launcher-3.0.0-beta.2-mpc-";   /* 3.0, the launcher app for MPC OS 3.11+: in beta */
   var HERE = "on your computer", MPC = "on the MPC";
   var GROUPS = [["Gen1", 1, ["MPC Live / Live II", "MPC One / One+", "MPC X / X SE", "MPC Key 61 / Key 37", "Akai Force"]],
                 ["Gen2", 2, ["MPC Live III", "MPC One G2", "MPC Key G2", "MPC XL"]]];
@@ -868,7 +868,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
       var x2 = el("p", "gsub", "Or update the MPC to MPC OS 3.x first, or install by hand: ");
       x2.appendChild(link("MPC OS 2.x", "#mpc-os-2-x")); c.appendChild(x2);
     } else if (S.os === "app") {
-      var zip = "Plugin-Manager-Launcher-3.0.0-beta.1-mpc-" + (S.gen === 2 ? "aarch64" : "armv7") + ".zip";
+      var zip = "Plugin-Manager-Launcher-3.0.0-beta.2-mpc-" + (S.gen === 2 ? "aarch64" : "armv7") + ".zip";
       c = card(3, 3, "Put the Plugin Manager app on your MPC", "Version 3.0 is in beta: expect bugs, and save your project before you use it.");
       c.appendChild(plan([[["Download ", link(zip, APP + (S.gen === 2 ? "aarch64" : "armv7") + ".zip"), " and unzip it"], HERE, "You get one folder, plugin-manager."],
         [["On an SD card or USB drive, make a folder called ", el("code", null, "Launchers"), " in the root and copy plugin-manager into it"], HERE],
