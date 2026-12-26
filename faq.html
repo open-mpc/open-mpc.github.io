@@ -850,6 +850,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
     } else if (S.os === "app") {
       var zip = "Plugin-Manager-Launcher-3.0.0-mpc.zip";   /* one zip for every MPC and the Force */
       c = card(3, 3, "Put Plugin Manager 3.0 on your MPC", "An app with its own tile in the mode menu. Save your project before you start.");
+      c.appendChild(el("p", "gstatus bad", "Known problem with 3.0.0 on a USB stick or SD card: tapping the Plugin Manager tile may drop you back to the main screen. You have not done anything wrong. A fix is coming in 3.0.1."));
       var had = el("p", "gsub", "Already have the old Manager on a track? Just open Addins in it and install Plugin Manager 3. ");
       had.appendChild(link("Moving from an older Manager", "#already-have-an-older-manager")); c.appendChild(had);
       writer(c, DL && DL["pm-app"]);

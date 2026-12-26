@@ -529,6 +529,7 @@ details.more > dl.meta { margin-top: 4px; }
 <div id="guide" class="guide" hidden></div>
 
 <details class="fold sec" id="mpc-os-3-11-or-later"><summary><h2>MPC OS 3.11 or later</h2></summary>
+<blockquote><p><strong>Known problem with 3.0.0: USB stick or SD card install.</strong> Tapping the Plugin Manager tile may drop you back to the main screen. You have not done anything wrong. A fix is coming in 3.0.1.</p></blockquote>
 <p>Save your project before you start.</p>
 <h3 id="1-download-the-app">1. Download the app</h3>
 <p>Get <a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0/Plugin-Manager-Launcher-3.0.0-mpc.zip"><code>Plugin-Manager-Launcher-3.0.0-mpc.zip</code></a> from <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0">the 3.0 release</a>. One zip serves every MPC and the Force.</p>
@@ -897,6 +898,7 @@ if (typeof module !== "undefined") module.exports = DriveWrite;
     } else if (S.os === "app") {
       var zip = "Plugin-Manager-Launcher-3.0.0-mpc.zip";   /* one zip for every MPC and the Force */
       c = card(3, 3, "Put Plugin Manager 3.0 on your MPC", "An app with its own tile in the mode menu. Save your project before you start.");
+      c.appendChild(el("p", "gstatus bad", "Known problem with 3.0.0 on a USB stick or SD card: tapping the Plugin Manager tile may drop you back to the main screen. You have not done anything wrong. A fix is coming in 3.0.1."));
       var had = el("p", "gsub", "Already have the old Manager on a track? Just open Addins in it and install Plugin Manager 3. ");
       had.appendChild(link("Moving from an older Manager", "#already-have-an-older-manager")); c.appendChild(had);
       writer(c, DL && DL["pm-app"]);
