@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T11:36:33Z",
+ "generated": "2026-12-26T12:58:55Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 106,
+     "downloads": 107,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 106
+   "downloads": 107
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 0,
+     "downloads": 2,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 0
+   "downloads": 2
   },
   {
    "id": "chordspace-droner",
@@ -618,7 +618,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ChordSpace - VST - Droner', it holds ['ChordSpace - VST - Droner', 'INSTALL.txt']"
      ],
-     "downloads": 68,
+     "downloads": 69,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -652,7 +652,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 68
+   "downloads": 69
   },
   {
    "id": "creaturesx8",
@@ -4398,7 +4398,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 57,
+     "downloads": 58,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4591,7 +4591,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 153
+   "downloads": 154
   },
   {
    "id": "lw201",
@@ -5862,7 +5862,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 44,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5970,7 +5970,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 89
+   "downloads": 90
   },
   {
    "id": "lw4k",
@@ -6355,7 +6355,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 49,
+     "downloads": 50,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6554,7 +6554,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 129
+   "downloads": 130
   },
   {
    "id": "lw73",
@@ -14150,7 +14150,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 150,
+     "downloads": 151,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14260,7 +14260,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 257
+   "downloads": 258
   },
   {
    "id": "pittoresq",
@@ -14283,6 +14283,94 @@
    "source_available": false,
    "distribution": "release",
    "versions": [
+    {
+     "version": "1.2.0",
+     "size": 5150592,
+     "defer": true,
+     "sha256": "60a43ead995619d7db5ad8ebe8fdb5a24f08d14720329f4bd92790f86a6d60fa",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "pittoresq",
+      "name": "\u03c0TToresQ",
+      "version": "1.2.0",
+      "kind": "instrument",
+      "uid": "50694159",
+      "manufacturer": "Timo",
+      "layout": "portable",
+      "so": "pittoresq.so",
+      "skin": "Timo - VST - \u03c0TToresQ",
+      "folder": "portable/Timo - VST - \u03c0TToresQ",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
+      "requires": "",
+      "source_repo": "timomacquis/piTToresQ-MPC",
+      "source": "closed",
+      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:actions[] version 2 (2.15.1 uses 1)",
+      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "60a43ead995619d7db5ad8ebe8fdb5a24f08d14720329f4bd92790f86a6d60fa",
+       "size": 5150592,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "3c8af2a88227427b94e125c714885983637d2f3cd8daf5c39ad39c902a923fc5",
+       "size": 5174778,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.2.0/piTToresQ-1.2.0-mpc-sdk.zip",
+       "size": 5688225,
+       "sha256": "629fbd8bcbc4a0fcc75b1beedad7ff92abb86b5f5d937fa756f68818e1872f58"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-armv7.zip",
+     "date": "2026-12-26",
+     "channel": "stable",
+     "notes": "<p align=\"center\"><img src=\"https://raw.githubusercontent.com/timomacquis/piTToresQ-MPC/v1.2.0/docs/images/1.2.0/manual-cover.png\" alt=\"\u03c0TToresQ 1.2.0, eight-voice drum synthesizer with pattern sequencer\" width=\"620\"></p>\n\n# \u03c0TToresQ 1.2.0\n\nEight-voice drum synthesizer with pattern sequencer, inspired by Microtonic, for Akai Force and MPC. Opens `.mtpreset` kits, adds wavetables and includes 250 presets.\n\n**[Download](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.2.0/piTToresQ-1.2.0-mpc-sdk.zip)** \u00b7 **[User manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/docs/manuals/1.2.0/piTToresQ-1.2.0-User-manual-EN.pdf)** \u00b7 [Installation](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/docs/INSTALLATION.md)\n\n## Specifications\n\n### Instrument\n\n| | |\n|---|---|\n| **Voices** | 8, each with its own colour, output level, pan, mute, solo and choke group (3 groups) |\n| **Factory kits** | 250 [Patternarium](https://soniccharge.com/patternarium) kits, each with 8 sounds and 12 patterns |\n| **Kit import** | `.mtpreset` files, sounds and patterns |\n| **Pages** | PATTERN, SYNTH, MIXER |\n| **MIDI input** | Notes 36 to 43, with velocity |\n| **Sync** | Follows the tempo and transport of the device |\n| **Q-Links** | Assigned to the page and to the group of controls in use |\n\n### Sound, per voice\n\n| | |\n|---|---|\n| **Oscillator** | 20 Hz to 20 kHz, continuous morph from sine to triangle, sawtooth and square |\n| **Wavetables** | 8 tables of 16 waveforms: PWM, Harmonics, Formant, Sync, Fold, Crush, FM, Noise |\n| **Wavetable scan** | One-shot, loop or ping-pong, 1 ms to 10 s |\n| **Amplitude envelope** | Attack 0 to 10 s, decay 1 ms to 10 s |\n| **Pitch modulation** | Decay, sine or random, \u00b196 semitones |\n| **Noise** | Mono or stereo, low-pass, band-pass or high-pass filter, 20 Hz to 20 kHz, Q 0.1 to 10,000 |\n| **Noise envelope** | Exponential, linear or repeated bursts for claps |\n| **Drive** | Asymmetrical distortion, 0 to 100 % |\n| **EQ** | One band, 20 Hz to 20 kHz, \u00b140 dB |\n| **Velocity** | Separate sensitivity for oscillator, noise and pitch modulation, 0 to 200 % |\n| **Variations** | Two complete sounds per voice (A/B), small variation (Alt), new sound (Rnd) |\n\n### Sequencer\n\n| | |\n|---|---|\n| **Patterns** | 12 per kit, 8 tracks, 1 to 16 steps, with chaining |\n| **Step rate** | 1/8, 1/8T, 1/16, 1/16T, 1/32 |\n| **Swing and rolls** | Swing 0 to 100 %, rolls of 2 to 8 hits |\n| **Per track** | Length, division, rotation, automatic rotation, shift, velocity, probability, humanize |\n| **Divisions** | 1/32 to 1/4, triplets, or 2 to 16 steps spread over one bar |\n| **Directions** | Forward, reverse, two pendulum modes, random without repeats |\n| **Per step** | Accent, roll, velocity, probability, timing \u00b150 %, condition |\n| **Conditions** | 1:2 to 4:4, first pass only, every pass except the first |\n\n### Mixer and effects\n\n| | |\n|---|---|\n| **Channels** | 8 strips with level, pan, two sends and meter, plus a stereo master |\n| **Reverb** | Room, Hall, Spring, Plate, Modulated, Reverse, Halo, Halo+, Abyss, Cascade |\n| **Delay** | Stereo with tape colour, synced from 1/16 to 1 bar or free from 10 ms to 2 s |\n| **Delay feedback** | 0 to 120 %, with a low-pass / high-pass filter in the loop |\n\n### Compatibility\n\n| | |\n|---|---|\n| **Format** | MPC plugin SDK folder, installed in `VST2 Plugins` |\n| **Gen1 (ARM32)** | Tested on Akai Force with MPC OS 3.10.1 |\n| **Gen2 (ARM64)** | Included, not tested on hardware |\n| **Earlier versions** | Opens presets and projects from \u03c0TToresQ 1.1 |\n| **Licence** | [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/LICENSE) |\n\n\u03c0TToresQ is an independent instrument. It is not affiliated with, endorsed by or supported by Sonic Charge or Akai Professional. Microtonic is a trademark of Sonic Charge. Credits and third-party licences are in [THIRD-PARTY.md](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/THIRD-PARTY.md).\n",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/trait1.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait2.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait3.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait4.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/trait5.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Timo - VST - \u03c0TToresQ"
+     }
+    },
     {
      "version": "1.1.1",
      "size": 10945894,
@@ -14361,7 +14449,7 @@
       "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 129,
+     "downloads": 130,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14445,7 +14533,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 101,
+     "downloads": 102,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14529,7 +14617,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 101,
+     "downloads": 102,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14552,11 +14640,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "1.1.1",
+   "latest": "1.2.0",
    "latest_beta": null,
-   "updated": "2026-12-08",
+   "updated": "2026-12-26",
    "added": "2026-12-14",
-   "downloads": 331
+   "downloads": 334
   }
  ]
 }
