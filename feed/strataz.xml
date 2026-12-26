@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Strataz: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/strataz</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Strataz 0.1.1</title><id>tag:mpc-vst-catalog,2026:strataz@0.1.1</id><updated>2026-12-24T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Strataz/releases/download/v0.1.1/Strataz-0.1.1-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Strataz-0.1.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet. The reverb tail is balanced left and right (old projects' reverb changes slightly); the Windows desktop build finds your files in Documents. Got an MPC Sample? Check out [Melodee OS]</summary></entry>
+<entry><title>Strataz 0.1.0</title><id>tag:mpc-vst-catalog,2026:strataz@0.1.0</id><updated>2026-12-21T00:00:00Z</updated><link href="https://github.com/GreasyCratez/Strataz/releases/download/v0.1.0/Strataz-0.1.0-mpc-armv7.zip"/><author><name>GreasyCratez</name></author><summary>**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Strataz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet. **On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Strataz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its</summary></entry>
+</feed>
