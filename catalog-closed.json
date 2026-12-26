@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T21:39:29Z",
+ "generated": "2026-12-26T22:19:07Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -7799,7 +7799,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7992,7 +7992,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 132
+   "downloads": 133
   },
   {
    "id": "lwbe",
@@ -13537,7 +13537,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 93,
+     "downloads": 94,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13565,7 +13565,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 93
+   "downloads": 94
   },
   {
    "id": "uebel-gemein",
@@ -14051,71 +14051,6 @@
    "updated": "2026-12-08",
    "added": "2026-12-14",
    "downloads": 224
-  },
-  {
-   "id": "pitonic",
-   "name": "\u03c0ToniC",
-   "author": "Timo",
-   "repo": "timomacquis/piToniC-MPC",
-   "kind": "instrument",
-   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-   "summary": "8-voice drum machine inspired by microTonic, with synthesis, wavetables, WAV sample playback, live mixer meters, reverb and delay. Including 150 Patternarium drum kits. PolyForm Noncommercial licence.",
-   "source": "closed",
-   "screenshot": "https://raw.githubusercontent.com/timomacquis/piToniC-MPC/f5fdec2edc04f746c9c7a8ce4a8f20cdf2cbd36f/docs/images/1.4.0/tone-synth.png",
-   "homepage": "https://github.com/timomacquis/piToniC-MPC",
-   "style": "drum-machine",
-   "min_os": "3.10.1",
-   "tags": [
-    "percussion",
-    "drums"
-   ],
-   "source_available": false,
-   "distribution": "release",
-   "versions": [],
-   "tier": "experimental",
-   "verified_on": [],
-   "bar_missing": [
-    "stable-release"
-   ],
-   "featured": false,
-   "latest": null,
-   "latest_beta": null,
-   "updated": "",
-   "added": "2026-12-14",
-   "downloads": 0
-  },
-  {
-   "id": "pittoresq",
-   "name": "\u03c0TToresQ",
-   "author": "Timo",
-   "repo": "timomacquis/piTToresQ-MPC",
-   "kind": "instrument",
-   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-   "summary": "Eight-voice drum machine and step sequencer for Akai Force and MPC. Each voice supports synthesis, wavetables or WAV samples. Includes a live mixer, Tidal Verb, Dub Station and 250 Patternarium kits. Free for noncommercial use under PolyForm Noncommercial 1.0.0.",
-   "source": "closed",
-   "screenshot": "https://raw.githubusercontent.com/timomacquis/piTToresQ-MPC/e10bb53275a7e7a0ecf1f996c4c52317129819cf/docs/images/1.1.1/pattern.png",
-   "homepage": "https://github.com/timomacquis/piTToresQ-MPC",
-   "style": "drum-machine",
-   "min_os": "3.10.1",
-   "tags": [
-    "percussion",
-    "drums",
-    "sequencer"
-   ],
-   "source_available": false,
-   "distribution": "release",
-   "versions": [],
-   "tier": "experimental",
-   "verified_on": [],
-   "bar_missing": [
-    "stable-release"
-   ],
-   "featured": false,
-   "latest": null,
-   "latest_beta": null,
-   "updated": "",
-   "added": "2026-12-14",
-   "downloads": 0
   }
  ]
 }
