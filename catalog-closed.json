@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T10:23:12Z",
+ "generated": "2026-12-26T11:12:28Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -400,6 +400,127 @@
    "updated": "2026-12-14",
    "added": "2026-12-15",
    "downloads": 140
+  },
+  {
+   "id": "chordman",
+   "name": "Chordman",
+   "author": "Gintetico",
+   "repo": "Gintetico/Chordman-Releases",
+   "kind": "instrument",
+   "license": "LicenseRef-Freeware",
+   "summary": "Silent real-time MIDI chord recognition with harmonic memory and visual bass, guitar and piano performance guides.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Gintetico/Chordman-Releases/35e7c78b1672579a6efcce8dee1bf334f63717cf/docs/TUI-BASS.png",
+   "style": "utility",
+   "min_os": "3.10.1",
+   "tags": [
+    "chord-detection",
+    "chords",
+    "analyzer"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "0.2.0",
+     "size": 222337,
+     "defer": true,
+     "sha256": "e7225dae34cd1c86b22de305e4e5f7210cb91a19e6098736b102794a96075eca",
+     "param_compat": 0,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "chordman",
+      "name": "Chordman",
+      "version": "0.2.0",
+      "kind": "instrument",
+      "uid": "47755547",
+      "manufacturer": "Gintetico",
+      "layout": "portable",
+      "so": "VST/chordman-arm32.so",
+      "skin": "Gintetico - VST - Chordman",
+      "folder": "portable/Gintetico - VST - Chordman",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "Silent MIDI chord monitor with harmonic memory and bass, guitar and piano performance guides.",
+      "requires": "",
+      "source_repo": "Gintetico/Chordman-Releases",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "e7225dae34cd1c86b22de305e4e5f7210cb91a19e6098736b102794a96075eca",
+       "size": 222337,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/chordman-0.2.0-945392047-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "f1fdd802db7d9ffd5ae89da8b32ab7f180b51cf8164858fa17b04068c260016e",
+       "size": 240558,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/chordman-0.2.0-945392047-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Gintetico/Chordman-Releases/releases/download/v0.2.0/Chordman-0.2.0-mpc-sdk.zip",
+       "size": 321630,
+       "sha256": "240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/chordman-0.2.0-945392047-mpc-armv7.zip",
+     "date": "2026-12-26",
+     "channel": "stable",
+     "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Gintetico - VST - Chordman"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "0.2.0",
+   "latest_beta": null,
+   "updated": "2026-12-26",
+   "added": "2026-12-26",
+   "downloads": 0
   },
   {
    "id": "chordspace-droner",
@@ -2396,7 +2517,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 65,
+     "downloads": 66,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2507,7 +2628,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 124
+   "downloads": 125
   },
   {
    "id": "lw-master1",
@@ -9519,7 +9640,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 46,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9708,7 +9829,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 100
+   "downloads": 101
   },
   {
    "id": "lwplx",
@@ -10086,7 +10207,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 59,
+     "downloads": 60,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10275,7 +10396,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 166
+   "downloads": 167
   },
   {
    "id": "lwrb",
