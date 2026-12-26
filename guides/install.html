@@ -1,24 +1,23 @@
 <h1>Install the Plugin Manager</h1>
 <p class="lede">Put the OpenMPC Plugin Manager on your MPC once, then browse the catalog and install plugins on the MPC or from your phone.</p>
-<p>The <strong>OpenMPC Plugin Manager</strong> runs on your MPC. From it you browse the catalog and install, update and remove plugins, on the MPC's screen or from a web page on your phone or computer. On <strong>MPC OS 3.11 or later</strong> it is an app with its own tile in the mode menu (version 3.0, in beta); on earlier versions it is a plugin on a track.</p>
+<p>The <strong>OpenMPC Plugin Manager</strong> runs on your MPC. From it you browse the catalog and install, update and remove plugins, on the MPC's screen or from a web page on your phone or computer. On <strong>MPC OS 3.11 or later</strong> it is an app with its own tile in the mode menu (version 3.0); on earlier versions it is a plugin on a track.</p>
 <p><strong>To try plugins:</strong> put the Plugin Manager on your MPC once, then install, try and remove any plugin in the catalog from it. Removing a plugin keeps your projects and your own files.</p>
 <p>Answer two questions below for your steps, or open the full instructions under them. It needs MPC OS 3.x: on MPC OS 2.x, see <a href="#guide-install:mpc-os-2-x">MPC OS 2.x</a>.</p>
 <div id="guide" class="guide" hidden></div>
 
 <details class="fold sec" id="mpc-os-3-11-or-later"><summary><h2>MPC OS 3.11 or later</h2></summary>
-<p>Version 3.0 is a <strong>launcher app</strong>. It is in <strong>beta</strong>: expect bugs, and save your project before you use it.</p>
+<p>Version 3.0 is a <strong>launcher app</strong>. Save your project before you install it.</p>
+<p><strong>Already using the 2.x Plugin Manager?</strong> In it, open <strong>Addins</strong> and install <strong>Plugin Manager 3</strong>: MPC restarts once, then <strong>Plugin Manager</strong> is in the mode menu. Or follow the steps below.</p>
 <h3 id="download-the-app">Download the app</h3>
-<p>Get the zip for your MPC from <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0-beta.2">the 3.0 beta release</a>:</p>
-<div class="tablewrap"><table><thead><tr><th>Your MPC</th><th>Download</th></tr></thead><tbody><tr><td><strong>Second generation</strong>: MPC Live III, XL, One G2, Key 37 G2</td><td><a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.2/Plugin-Manager-Launcher-3.0.0-beta.2-mpc-aarch64.zip"><code>Plugin-Manager-Launcher-3.0.0-beta.2-mpc-aarch64.zip</code></a></td></tr><tr><td><strong>First generation</strong>: MPC Live, Live II, One, X, Key 61, Key 37, and the Force</td><td><a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0-beta.2/Plugin-Manager-Launcher-3.0.0-beta.2-mpc-armv7.zip"><code>Plugin-Manager-Launcher-3.0.0-beta.2-mpc-armv7.zip</code></a></td></tr></tbody></table></div>
-<p>Unzip it. You get one folder, <strong><code>plugin-manager</code></strong>. The first-generation build has only been tested in emulation.</p>
+<p>Get <a href="https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0/Plugin-Manager-Launcher-3.0.0-mpc.zip"><code>Plugin-Manager-Launcher-3.0.0-mpc.zip</code></a> from <a href="https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v3.0.0">the 3.0 release</a>. One zip serves every MPC and the Force.</p>
+<p>Unzip it. You get one folder, <strong><code>plugin-manager</code></strong>.</p>
 <h3 id="copy-it-into-a-launchers-folder">Copy it into a Launchers folder</h3>
 <p>Make a folder called <strong><code>Launchers</code></strong> in the root of an SD card or USB drive, copy <strong><code>plugin-manager</code></strong> into it, and put the drive in the MPC. Leave it in: the app runs from there. On the MPC Live III and MPC XL you can instead use the internal drive: connect in <strong>Controller Mode</strong> and use a <code>Launchers</code> folder in the root of <strong>MPC User</strong>.</p>
 <h3 id="turn-on-enhancements-and-open-it">Turn on Enhancements and open it</h3>
 <ol><li>On the MPC: <strong>Menu → Preferences → Enhancements</strong>.</li><li>Tick <strong>Enable Enhancements</strong> and <strong>External Plugin Support</strong>, and accept the warning. Leave <strong>Launchers</strong> ticked.</li><li>Open the mode menu, go to the page after the last page of modes, and tap <strong>Plugin Manager</strong>.</li></ol>
 <h3 id="the-first-run">The first run</h3>
 <p>The app offers to install a small <strong>display add-in</strong>. <strong>OK</strong> installs it and restarts MPC once; from then on the Manager opens over MPC without stopping it, and the data wheel and buttons work in it. It changes how MPC starts, and Akai does not support it. <strong>Not now</strong> skips it: MPC then stops while the Manager is open.</p>
-<p>If you have the 2.x <strong>Plugin Manager app</strong> add-in, remove it before you install 3.0. To remove 3.0 completely you need SSH: run <code>sh &lt;drive&gt;/Launchers/plugin-manager/uninstall.sh</code>, then delete the folder.</p>
-<p>Prefer not to run a beta? The plugin steps in the next section also work.</p>
+<p>If you have the 2.x <strong>Plugin Manager app</strong> add-in, the first run replaces it. To remove 3.0 completely you need SSH: run <code>sh &lt;drive&gt;/Launchers/plugin-manager/uninstall.sh</code>, then delete the folder.</p>
 </details><details class="fold sec" id="mpc-os-3-10-1"><summary><h2>MPC OS 3.10.1</h2></summary>
 <h3 id="1-turn-on-external-plugin-support">1. Turn on External Plugin Support</h3>
 <ol><li>On the MPC: <strong>Menu → Preferences → Enhancements</strong>.</li><li>Tick <strong>Enable Enhancements</strong> and <strong>External Plugin Support</strong>, and accept the warning.</li><li>Wait a few seconds, then restart the MPC.</li></ol>
