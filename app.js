@@ -1109,10 +1109,11 @@ async function loadNews() {
     try { const c = JSON.parse(sessionStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 36e5) rel = c.r; } catch (e) {}
     if (!rel) { rel = await (await fetch('https://api.github.com/repos/open-mpc/plugin-manager/releases?per_page=12')).json(); try { sessionStorage.setItem(k, JSON.stringify({t: Date.now(), r: rel})); } catch (e) {} }
     for (const r of rel) {
-      if (r.draft || r.prerelease || !/^plugin-manager-g2-v/.test(r.tag_name)) continue;
-      const body = String(r.body || '').split(/\n+/).map(x => x.replace(/^[#>*\-\s]+/, '').trim()).filter(Boolean)[0] || '';
+      const tag = /^plugin-manager-(?:g2-v|app-v(?=(?:[3-9]|\d\d)\.))(.+)$/.exec(r.tag_name);   /* 2.x: the VST's tags; 3.0 on: the app's */
+      if (r.draft || r.prerelease || !tag || items.some(i => i.url === r.html_url)) continue;   /* a release news.json already tells of */
+      const body = String(r.body || '').split(/\n+/).map(x => x.replace(/^[#>*\-\s]+/, '').replace(/\*\*/g, '').trim()).filter(Boolean)[0] || '';
       const blurb = /^(what.?s new|changes|release notes?)\b.{0,24}$/i.test(body) ? '' : body;   /* a heading alone says nothing */
-      items.push({date: r.published_at, title: 'Plugin Manager ' + r.tag_name.replace('plugin-manager-g2-v', ''), text: blurb.slice(0, 220), url: r.html_url});
+      items.push({date: r.published_at, title: 'Plugin Manager ' + tag[1], text: blurb.slice(0, 220), url: r.html_url});
     }
   } catch (e) {}
   newsItems = items.filter(i => i.date && i.title).sort((a, b) => String(b.date).localeCompare(String(a.date)));
