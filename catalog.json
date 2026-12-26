@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T00:53:12Z",
+ "generated": "2026-12-26T01:07:28Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -116,7 +116,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 261,
+     "downloads": 262,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -688,7 +688,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 9367
+   "downloads": 9368
   },
   {
    "id": "8bit-schmitter",
@@ -908,7 +908,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 367,
+     "downloads": 368,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -1480,7 +1480,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 10335
+   "downloads": 10336
   },
   {
    "id": "tr-8x8",
@@ -1772,7 +1772,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 306,
+     "downloads": 307,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -2358,7 +2358,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 9817
+   "downloads": 9818
   },
   {
    "id": "tr-9x9",
@@ -18659,7 +18659,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 509,
+     "downloads": 510,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -18685,7 +18685,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 378
+   "downloads": 379
   },
   {
    "id": "crate-dice",
@@ -24474,7 +24474,7 @@
      "notes": "The first full release of CTRL Giant, after the public beta.\r\n\r\n- **112 built-in presets**, listed in MPC's Factory presets and on the new Presets page.\r\n- **Presets page:** browse by type or artist, save, rename, delete, play previews, and download presets from tonyalonso.tech.\r\n- **Macros:** 8 macro knobs, each with 3 depths and 6 targets.\r\n- **LFO shape editor:** draw each LFO's shape with your finger.\r\n- **New effects:** Room, Hall, Space, De-Res, Phat, and a Dirt group with 12 distortion modes.\r\n- **Live screens:** wavetables, filters, envelopes, Wavesteppers and the EQ are drawn live.\r\n- **New Brick skin.**\r\n- Fast knob moves on filters, EQ and effects no longer click.\r\n\r\n**Updating from a beta:** presets and projects still load. In projects saved before 1.9.9, set recorded automation and hand-assigned Q-Links again: the 8 Macros are now first in the parameter list.\r\n\r\n**Which file?** `-Gen2.zip` or `-Gen1.zip` to copy onto your MPC by hand. Plugin Manager uses the two `-mpc-` files.\r\n\r\n**Source code:** https://tonyalonso.tech/wiki/plugins/download/CTRL-Giant-2.2.0-source.zip (AGPL-3.0, build steps in `docs/BUILDING.md` inside)\r\n\r\nTested on MPC One (Gen2) and Force (Gen1), MPC OS 3.11.",
      "yanked": false,
      "warnings": [],
-     "downloads": 49,
+     "downloads": 50,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -24512,7 +24512,7 @@
    "latest_beta": null,
    "updated": "2026-12-25",
    "added": "2026-12-25",
-   "downloads": 49
+   "downloads": 50
   },
   {
    "id": "ctrl-manager",
@@ -25596,7 +25596,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Curvez-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\nNew look: plain black knobs on a calm satin slate panel. Sound, parameters, Q-Links and saved projects are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Curvez/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 26,
+     "downloads": 27,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -25802,7 +25802,7 @@
    "latest_beta": null,
    "updated": "2026-12-25",
    "added": "2026-12-24",
-   "downloads": 70
+   "downloads": 71
   },
   {
    "id": "tr-cw78",
@@ -30393,7 +30393,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 379,
+     "downloads": 380,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -30426,7 +30426,7 @@
    "latest_beta": null,
    "updated": "2026-12-12",
    "added": "2026-12-12",
-   "downloads": 280
+   "downloads": 281
   },
   {
    "id": "djfx-looper",
@@ -30898,7 +30898,7 @@
      "notes": "Dog Hole: a pitched dog-sample instrument for standalone MPCs. 14 breeds and 10 dog sounds (34 CC0 recordings), played across the keyboard with One-Shot, Loop and Ping-Pong modes, an ADSR envelope, a Size control, 32 presets and a talking-dog touchscreen skin.\r\n\r\n## Requirements\r\n\r\n- A standalone MPC on MPC OS 3.10.1 or later.\r\n- On the MPC: Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support.\r\n- Dog Hole is an instrument, so it does not run on the MPC Sample.\r\n\r\n## Install\r\n\r\n1. Download **Dog-Hole-1.0.9-mpc-sdk.zip** and unzip it.\r\n2. Copy the `Acid-Island - VST - Dog Hole` folder into the `VST2 Plugins` folder on one of your MPC's drives (create the folder if it isn't there).\r\n3. Restart the MPC, then add Dog Hole to a track from External Plugins.\r\n\r\nThe `-mpc-armv7` and `-mpc-aarch64` zips are the per-CPU packages used by the community catalog's Plugin Manager.\r\n\r\n## What's new in 1.0.9\r\n\r\n- Puppy gains Bark, Woof and Yip, plus a new preset, Puppy Bark Bop.\r\n- New background: a chain-link fence in front of blurry grass and a blue sky.\r\n\r\nBuilt by GitHub Actions from 16282b1 with the MPC Plugin SDK 1.2.",
      "yanked": false,
      "warnings": [],
-     "downloads": 40,
+     "downloads": 41,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -30931,7 +30931,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 40
+   "downloads": 41
   },
   {
    "id": "donut-theory",
@@ -31773,7 +31773,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Jamie Fenton - VST - Downrush', it holds ['INSTALL.txt', 'Jamie Fenton - VST - Downrush', 'README.md']"
      ],
-     "downloads": 886,
+     "downloads": 888,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -31978,7 +31978,7 @@
    "latest_beta": null,
    "updated": "2026-11-30",
    "added": "2026-11-20",
-   "downloads": 2177
+   "downloads": 2179
   },
   {
    "id": "dr34mless",
@@ -33968,7 +33968,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2299,
+     "downloads": 2300,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -34084,7 +34084,7 @@
    "latest_beta": null,
    "updated": "2026-11-14",
    "added": "2026-10-13",
-   "downloads": 4128
+   "downloads": 4129
   },
   {
    "id": "drloguexxl",
@@ -37756,7 +37756,7 @@
      "notes": "# EPS16 Plus 1.5.1\r\n\r\n- **MIDI works from the first boot.** Once the operating system is up, the plugin sets `MIDI IN MODE` to `POLY` by itself, so pads on channel 1 play the selected instrument. It takes about three seconds; let it finish. If MIDI Ch on the SETUP tab is 2 to 16, the machine stays in MULTI.\r\n- **Single Ensoniq files load.** Put `.efe`, `.efa`, `.efs` or `.efq` files in `Content/Disks` and load them like any disk. They sit on a temporary floppy, so do not save to it.\r\n- The licence in `plugin.json` is corrected to GPL-3.0-only, and the licence text is now in the zips.\r\n\r\nTested on MPC One Gen 1 and Gen 2.\r\n\r\n**If your project plays tracks on MIDI channels 9 to 16** with MIDI Ch on \"As Sent\", switch the machine back to MULTI after it boots: EDIT, SYSTEM-MIDI, RIGHT ARROW to `MIDI IN MODE=`, UP.\r\n\r\n**Updating:** copy your files out of `Content/ROMs` and `Content/Disks` first, then put them back.\r\n\r\nYou supply the ROMs and OS disk; none are included.\r\n\r\n`eps16-plus-1.5.1-mpc.zip` is the one to copy by hand. The other two are installer packages, one per processor.\r\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 108,
+     "downloads": 109,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -37958,7 +37958,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-04",
-   "downloads": 889
+   "downloads": 890
   },
   {
    "id": "eq-artist",
@@ -40248,7 +40248,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Lumina Aerospace LLC - VST - F4 Phantom', it holds ['INSTALL.txt', 'Lumina Aerospace LLC - VST - F4 Phantom', 'README.md']"
      ],
-     "downloads": 1420,
+     "downloads": 1421,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -40274,7 +40274,7 @@
    "latest_beta": null,
    "updated": "2026-11-18",
    "added": "2026-11-17",
-   "downloads": 1420
+   "downloads": 1421
   },
   {
    "id": "fastg-bitcrusher",
@@ -41834,7 +41834,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 950,
+     "downloads": 951,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -41931,7 +41931,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 368,
+     "downloads": 369,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -42022,7 +42022,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 423,
+     "downloads": 424,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -42055,7 +42055,7 @@
    "latest_beta": null,
    "updated": "2026-12-07",
    "added": "2026-12-05",
-   "downloads": 1430
+   "downloads": 1433
   },
   {
    "id": "focus-dynamics",
@@ -44316,7 +44316,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 3,
+     "downloads": 5,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -45026,7 +45026,7 @@
    "latest_beta": null,
    "updated": "2026-12-25",
    "added": "2026-11-16",
-   "downloads": 5310
+   "downloads": 5312
   },
   {
    "id": "gaiaxxl",
@@ -54039,7 +54039,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 285,
+     "downloads": 286,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -54131,7 +54131,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 437,
+     "downloads": 438,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -54164,7 +54164,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 472
+   "downloads": 474
   },
   {
    "id": "homicide-d",
@@ -54261,7 +54261,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 221,
+     "downloads": 222,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54343,7 +54343,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 412,
+     "downloads": 413,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54369,7 +54369,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 438
+   "downloads": 440
   },
   {
    "id": "homicide-s",
@@ -54466,7 +54466,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 211,
+     "downloads": 212,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54548,7 +54548,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 392,
+     "downloads": 393,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -54574,7 +54574,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 416
+   "downloads": 418
   },
   {
    "id": "howlz",
@@ -70862,7 +70862,7 @@
      "notes": "M0RPH3 v1.1.0 by CLVRKE, built with MPC Plugin SDK 1.2. Tested on an MPC Live III (Gen2, 64-bit) running MPC OS 3.11.0.12.\n\n### Highlights\n- **10 tempo-synced & audio-triggered shaper modules**: Time (HalfTime, Reverse, Stutter, Tape Stop), Drive (Soft, Hard, Tube, Wavefold), Noise (Vinyl, Tape, White, Pink + Env), Dual-SVF Filter (LP24, LP12, BP, HP + Env), Liquid (Stereo Flanger & 4/8/12-stage Phaser), Crush (Bitcrush & Downsample), Volume (Pump & Trance Gate), Auto-Pan, Mid/Side Stereo Width, Bus Glue Compressor & Global Audio Trigger.\n- **3-Band Linkwitz-Riley Multiband Crossover**: Process `Full`, `Low`, `Mid`, or `High` bands independently with a live-reactive spectrum scope.\n- **12 Iconic Shaper Curves + 1-Tap Curve Tiles**: Clickable 4x3 mini-waveform tile strip on every shaper screen, live curve viewports, active-module glowing cards in the top ribbon, and color-coded console strips on MAIN & RACK.\n- **28 Folder-Organized Native `.xpl` Presets** across `Init`, `Rhythm`, `Time`, `Liquid`, `Filter`, `Multiband`, and `Character`.\n- **MPC Sample Knob FX Support**: Dedicated 3+3 hardware knob mapping (`HalfTime`, `Filter`, `Pump` + Shift: `Liquid`, `Drive`, `Crush`).\n\n### Install\n- **OpenMPC Plugin Manager**: Install directly from the catalog once listed.\n- **Manual install (MPC OS 3.10.1+)**: Download `m0rph3-1.1.0-mpc.zip` (or the per-CPU zip for your MPC: `armv7` for Gen1 32-bit, `aarch64` for Gen2 64-bit / MPC Live III / XL), unzip, and copy `CLVRKE - VST - M0RPH3` into `VST2 Plugins` on a drive. Enable **Preferences -> Enhancements (Beta) -> External Plugin Support**.\n- **MPC Sample (firmware v1.4.0+)**: Copy `CLVRKE - VST - M0RPH3` into `VST2 Plugins` on the microSD card in SD Card Access mode with **Dev Enhancements (Beta) -> Custom Plug-In Support** enabled.\n\n### Building from source\nRequires [MPC Plugin SDK 1.2](https://github.com/inmusic-software/mpc-plugin-builder-sdk): place this folder under `plugins/M0RPH3/`, build native once (`python tools/build.py plugins/M0RPH3 --target native`), generate the skin (`python plugins/M0RPH3/make_skin.py`), then run `python tools/build.py plugins/M0RPH3`.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 61,
+     "downloads": 62,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -70888,7 +70888,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 61
+   "downloads": 62
   },
   {
    "id": "machinemodule",
@@ -73176,7 +73176,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 754,
+     "downloads": 755,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -73255,7 +73255,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 288,
+     "downloads": 289,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -73348,7 +73348,7 @@
    "latest_beta": null,
    "updated": "2026-12-04",
    "added": "2026-12-04",
-   "downloads": 1061
+   "downloads": 1063
   },
   {
    "id": "mantra",
@@ -97166,6 +97166,17 @@
      ]
     },
     {
+     "id": "pm-app",
+     "name": "Plugin Manager App",
+     "symbols": [
+      "snd_rawmidi_close",
+      "snd_rawmidi_read"
+     ],
+     "unchained": [
+      "remote"
+     ]
+    },
+    {
      "id": "piremote",
      "name": "\u03c0Remote",
      "symbols": [
@@ -109349,7 +109360,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 598,
+     "downloads": 599,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -109381,7 +109392,7 @@
    "latest_beta": null,
    "updated": "2026-12-05",
    "added": "2026-12-05",
-   "downloads": 470
+   "downloads": 471
   },
   {
    "id": "nova-audio",
@@ -113852,7 +113863,7 @@
       "portable/OpenMPC - VST - Plugin Manager/bgserver-gen1/openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "portable/OpenMPC - VST - Plugin Manager/openmpc_pm_g2.so calls network (bind, listen, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 726,
+     "downloads": 729,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -115300,7 +115311,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-10-28",
-   "downloads": 24258
+   "downloads": 24261
   },
   {
    "id": "open303",
@@ -124247,6 +124258,102 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "3.0.0",
+     "size": 1505071,
+     "defer": true,
+     "sha256": "c37750df831bd53b24d8468b43acb82cf955baf085ba756b972196efe4d78221",
+     "param_compat": 3,
+     "max_glibc": "2.34",
+     "cpu": null,
+     "requires": "MPC OS 3.11 or later, Enhancements on with Launchers ticked.",
+     "manifest": {
+      "schema": 1,
+      "id": "pm-app",
+      "name": "Plugin Manager 3",
+      "version": "3.0.0",
+      "kind": "addin",
+      "layout": "addin",
+      "so": "openmpc-pm-shim.so",
+      "conf": null,
+      "files": [
+       "pm-shim-start.sh",
+       "pm-app-remove.sh",
+       "icon.png",
+       "pm-app-folder.tar.gz"
+      ],
+      "user_data": [],
+      "arch": "armv7",
+      "max_glibc": "2.34",
+      "param_compat": 3,
+      "about": "Plugin Manager 3: the new Manager as an app in the mode menu, for MPC OS 3.11 and later. Replaces the 2.x Plugin Manager App.",
+      "requires": "MPC OS 3.11 or later, Enhancements on with Launchers ticked.",
+      "conflicts": [
+       "modeslot"
+      ],
+      "source_repo": "open-mpc/plugin-manager",
+      "license": "MIT",
+      "cpu": null
+     },
+     "flags": {
+      "openmpc-pm-shim.so": {
+       "network": [
+        "sendto",
+        "socket"
+       ],
+       "runs programs": [
+        "execl",
+        "fork"
+       ]
+      },
+      "aarch64: openmpc-pm-shim.so": {
+       "network": [
+        "sendto",
+        "socket"
+       ],
+       "runs programs": [
+        "execl",
+        "fork"
+       ]
+      }
+     },
+     "hooks": [
+      "__ioctl_time64",
+      "ioctl",
+      "snd_rawmidi_close",
+      "snd_rawmidi_read"
+     ],
+     "chains": true,
+     "assets": {
+      "armv7": {
+       "sha256": "c37750df831bd53b24d8468b43acb82cf955baf085ba756b972196efe4d78221",
+       "size": 1505071,
+       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0/Plugin-Manager-App-3.0.0-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "1d7ff7a0dc4a3c4d610937c22b9025d5d76267a9f30b3a2324710dfb12a2fc8b",
+       "size": 1504513,
+       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0/Plugin-Manager-App-3.0.0-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.0/Plugin-Manager-App-3.0.0-mpc-armv7.zip",
+     "date": "2026-12-26",
+     "channel": "stable",
+     "notes": "**Plugin Manager 3.0** is an MPC launcher app for **MPC OS 3.11 or later**. It has its own tile in the mode menu and no longer runs as a\nplugin on a track. On MPC OS 3.10.1, stay on 2.6.1.\n\n## What's new since 2.6.1\n- **An app of its own.** With its small display add-in it opens over MPC while MPC keeps running.\n- **A new front page:** the six kinds (Instruments, Effects, MIDI, Addins, Apps, Controllers), with picks, trending and new plugins, each with\n  downloads, likes and \"works for me\".\n- **One place for everything:** plugins, add-ins, launcher apps and controller scripts.\n- **Discover and Manage.** Discover lists what you don't have yet; Manage shows what is installed and what has an update.\n- **One filter sheet:** sort, type, style, tag, developer, open or closed source, first letter.\n- **Grid or list**, drag to scroll, scroll buttons, and the data wheel moves from card to card.\n- **Larger text** and faster drawing. Light and dark themes change at once.\n- **A much smaller download**, with thumbnails fetched as you browse.\n- **A web page** on your network to manage plugins from a phone or computer.\n\n## Already using the 2.x Manager?\nOn MPC OS 3.11 or later, open **Addins** in it and install **Plugin Manager 3** (if you have the 2.x **Plugin Manager App** add-in, it shows as an\n**Update**). MPC restarts once, then **Plugin Manager** is in the mode menu, on the page after the last page of modes. Enhancements must be on, with\n**Launchers** ticked. Nothing else to copy. On MPC OS 3.10.1 it refuses and changes nothing.\n\n## Install by hand\n**One zip** for every MPC on MPC OS 3.11 and the Force: `Plugin-Manager-Launcher-3.0.0-mpc.zip`. (The `Plugin-Manager-App-*` zips are for the 2.x\nManager's add-in list.)\n\n1. Unzip it. You get one folder, `plugin-manager`.\n2. On an SD card or USB drive, make a folder called `Launchers` in the drive's root and copy `plugin-manager` into it. Leave the drive in.\n3. On the MPC, go to **Preferences > Enhancements**, turn on **Enable Enhancements** and accept the warning. Leave **Launchers** ticked, and tick\n   **External Plugin Support**.\n4. Open the mode menu, go to the page after the last page of modes, and tap **Plugin Manager**.\n5. The first run asks to install a small display add-in. **OK** installs it and restarts MPC once. It changes how MPC starts, and Akai does not\n   support it. **Not now** skips it: MPC then stops while the Manager is open, so save your project first.\n\nYour installed plugins and settings stay as they are.\n\n## Updating from a 3.0 beta\nCopy the new `plugin-manager` folder over the old one, then restart the MPC twice: the first start replaces the beta's display add-in, the second\nloads the new one.\n\n## Removing\nRun `sh <drive>/Launchers/plugin-manager/uninstall.sh` over SSH, then delete the folder. Deleting the folder alone leaves the display add-in\ninstalled.\n\n## Tested on\nMPC Live III (MPC OS 3.11.0.12), and the emulator for both MPC generations. Not yet run on real Gen1 hardware or a Force on 3.11.\n",
+     "yanked": false,
+     "warnings": [
+      "needs GLIBC 2.34: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
+      "openmpc-pm-shim.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)"
+     ],
+     "downloads": 0,
+     "depends": [],
+     "conflicts": [
+      "modeslot"
+     ],
+     "tested": []
+    },
+    {
      "version": "2.6.1",
      "size": 42549762,
      "defer": true,
@@ -125393,141 +125500,6 @@
       "modeslot"
      ],
      "tested": []
-    },
-    {
-     "version": "2.1.0",
-     "size": 12115288,
-     "defer": true,
-     "sha256": "3bcec66f1f136a34fc42982b905d262c0b722af6e592fe718a9bb5a4f35a443b",
-     "param_compat": 2,
-     "max_glibc": "2.34",
-     "cpu": null,
-     "requires": "Addin Restore (PATCHES in the Plugin Manager, or the addin-restore patch) so the app comes back after a reboot.",
-     "manifest": {
-      "schema": 1,
-      "id": "pm-app",
-      "name": "Plugin Manager App",
-      "version": "2.1.0",
-      "kind": "addin",
-      "layout": "addin",
-      "so": "modeslot.so",
-      "conf": null,
-      "files": [
-       "openmpc-pm-daemon",
-       "openmpc-pm-splash",
-       "pm-app-start.sh",
-       "pm-skin.tar",
-       "TitilliumWeb-SemiBold.ttf",
-       "TitilliumWeb-Bold.ttf",
-       "OFL-TitilliumWeb.txt",
-       "page.png",
-       "icon.png"
-      ],
-      "user_data": [],
-      "arch": "armv7",
-      "max_glibc": "2.34",
-      "param_compat": 2,
-      "about": "The Open MPC Plugin Manager as an app: a Plugin Manager tile in MENU, full screen, and the web page on port 8790, without the plugin (Gen2, Gen1 MPC and Force: MPC OS 3.10.1).",
-      "requires": "Addin Restore (PATCHES in the Plugin Manager, or the addin-restore patch) so the app comes back after a reboot.",
-      "conflicts": [
-       "modeslot"
-      ],
-      "source_repo": "open-mpc/plugin-manager",
-      "license": "MIT",
-      "cpu": null
-     },
-     "flags": {
-      "modeslot.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "execl",
-        "fork"
-       ]
-      },
-      "openmpc-pm-daemon": {
-       "network": [
-        "bind",
-        "listen",
-        "recv",
-        "socket"
-       ],
-       "runs programs": [
-        "popen",
-        "posix_spawnp"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      },
-      "aarch64: modeslot.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "execl",
-        "fork"
-       ]
-      },
-      "aarch64: openmpc-pm-daemon": {
-       "network": [
-        "bind",
-        "listen",
-        "recv",
-        "socket"
-       ],
-       "runs programs": [
-        "popen",
-        "posix_spawnp"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      }
-     },
-     "hooks": [],
-     "chains": false,
-     "assets": {
-      "armv7": {
-       "sha256": "3bcec66f1f136a34fc42982b905d262c0b722af6e592fe718a9bb5a4f35a443b",
-       "size": 12115288,
-       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.1.0/Plugin-Manager-App-2.1.0-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "abe34734675f941f2fcbacbf292491d0477b569fb969af231d285dbfc645ff3c",
-       "size": 12206210,
-       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.1.0/Plugin-Manager-App-2.1.0-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.1.0/Plugin-Manager-App-2.1.0-mpc-armv7.zip",
-     "date": "2026-11-24",
-     "channel": "stable",
-     "notes": "The Open MPC Plugin Manager as an app: a Plugin Manager tile in MENU, full screen, and the web page on port 8790, without the plugin. MPC OS 3.10.1, Gen2 (MPC Live III, One G2, Key G2, XL).\n\nPatches MPC while it loads (a library preloaded into MPC; it checks the exact MPC build first and changes nothing on any other). Install it from the Plugin Manager's add-ins list, which also installs Addin Restore so it comes back after a reboot.\n\nUninstalling and the file list are in `INSTALL.md` inside the zip.\n\n---\nBuilt by GitHub Actions from open-mpc/plugin-manager@4ec38fe with mpc-vst-plugins@97480b2.\n\n\n---\n**Gen1 (armv7) build added 2026-11-27** (`Plugin-Manager-App-2.1.0-mpc-armv7.zip`), for MPC OS 3.10.1 on Force and Gen1 MPC (Live, One, X, Key 61/37).\n- Akai Force: tested on hardware (install, removal, cold boot, tile and web page).\n- Gen1 MPC: tested under emulation only (3.10.1.12), not on hardware.\n- The update-screen install path has not been tested. This build is not in the Plugin Manager's add-ins list yet: install it from the zip with `install.sh` (see `INSTALL.md`).\n- It is the 2026-11-23 build with the addin installer library updated to the version in mpc-vst-plugins#1224 (checksum updated to match); it was not rebuilt by GitHub Actions.\n",
-     "yanked": false,
-     "warnings": [
-      "needs GLIBC 2.34: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)",
-      "install.sh differs from this repo's current template (older release tool, or modified): review it",
-      "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
-      "addin-lib.sh differs from this repo's current template (older release tool, or modified): review it",
-      "modeslot.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)",
-      "openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
-     ],
-     "downloads": 505,
-     "depends": [],
-     "conflicts": [
-      "modeslot"
-     ],
-     "tested": [
-      {
-       "device": "Force (Gen1)",
-       "firmware": "3.10.1.12",
-       "date": "2026-11-26"
-      }
-     ]
     }
    ],
    "maintenance": {
@@ -125542,12 +125514,24 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "2.6.1",
+   "latest": "3.0.0",
    "latest_beta": null,
-   "updated": "2026-12-21",
+   "updated": "2026-12-26",
    "added": "2026-11-24",
    "downloads": 3020,
-   "shares_hooks": []
+   "shares_hooks": [
+    {
+     "id": "remote",
+     "name": "MPC Remote",
+     "symbols": [
+      "snd_rawmidi_close",
+      "snd_rawmidi_read"
+     ],
+     "unchained": [
+      "remote"
+     ]
+    }
+   ]
   },
   {
    "id": "poli-chorus",
@@ -141160,7 +141144,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 492,
+     "downloads": 493,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -141920,7 +141904,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-08",
-   "downloads": 12361
+   "downloads": 12362
   },
   {
    "id": "profit-5",
@@ -146449,7 +146433,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Randomizer-0.4.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Randomizer-0.4.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nRemoves the Poly Keys switch added in 0.4.0, which did not work as intended; the keys follow each track's Chord and Mono settings again. Projects saved with 0.4.0 load as before.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Randomizer/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 233,
+     "downloads": 234,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -146739,7 +146723,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 366
+   "downloads": 367
   },
   {
    "id": "recorder",
@@ -148657,7 +148641,7 @@
       "plugin_list.awk differs from this repo's current copy: review it",
       "portable/L'Cronx - VST - reMixXXL/remixxxl.so calls network (accept, bind, listen, recv, send, socket); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 2156,
+     "downloads": 2157,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -148851,7 +148835,7 @@
    "latest_beta": "0.2.0",
    "updated": "2026-11-17",
    "added": "2026-11-08",
-   "downloads": 3821
+   "downloads": 3822
   },
   {
    "id": "remixxxl-cue",
@@ -160098,7 +160082,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Slicez-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Slicez-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nNew 3D pedal skin: rendered enclosure, real knobs with engraved pointers, raised pad with the Greasy.wtf mark. No parameter, Q-Link or sound change. Tested on an MPC Key 61 (MPC OS 3.11.0.12).\n\n---\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Slicez-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Slicez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 190,
+     "downloads": 192,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -160469,7 +160453,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-09",
-   "downloads": 900
+   "downloads": 902
   },
   {
    "id": "slow-ops-looper",
@@ -160614,7 +160598,7 @@
    "repo": "sd88me/mpc-vst-soniqvx",
    "kind": "instrument",
    "license": "GPL-3.0-or-later",
-   "summary": "An unofficial port of The Usual Suspects' SoniqVX (gearmulator), a VFX synthesizer emulation, with a touchscreen skin, voice and envelope editing and named favourites. You need your own VFX ROMs. Gen2 (aarch64) only; loads and draws on an MPC Live III; there is no Gen1 or Force build.",
+   "summary": "An unofficial port of The Usual Suspects' SoniqVX (gearmulator), a VFX synthesizer emulation, with a touchscreen skin, voice and envelope editing and named favourites. You need your own VFX ROMs. Gen2, Gen1 and Force; on Gen1 and Force it is heavy (about two thirds of one CPU core). Loads and draws on an MPC Live III and a Force.",
    "screenshot": "https://raw.githubusercontent.com/sd88me/mpc-vst-soniqvx/29c8f8c38fe7be481a7158fc45d3fe457f136db3/docs/screenshots/play.png",
    "style": "sampler-rompler",
    "tip": "https://ko-fi.com/sd88me",
@@ -160629,9 +160613,9 @@
    "versions": [
     {
      "version": "1.0.1",
-     "size": 3410156,
+     "size": 3143048,
      "defer": true,
-     "sha256": "440c30c144a83894c9d5670a7fdf7d3a39bae1bb7a899eb1722e5ca2bf2fabd3",
+     "sha256": "ece066eb51432fb1905411cbae1725352da545d0c1dcedeaa10f998106c0557b",
      "param_compat": 1,
      "max_glibc": "2.36",
      "cpu": null,
@@ -160645,7 +160629,7 @@
       "uid": "56667842",
       "manufacturer": "sd88me",
       "layout": "portable",
-      "so": "VST/vfxbeta-arm64.so",
+      "so": "VST/vfxbeta-arm32.so",
       "skin": "sd88me - VST - SoniqVX",
       "folder": "portable/sd88me - VST - SoniqVX",
       "extras": [],
@@ -160681,7 +160665,7 @@
         ]
        }
       ],
-      "arch": "aarch64",
+      "arch": "armv7",
       "max_glibc": "2.36",
       "os_compat": [
        "3.x"
@@ -160705,6 +160689,11 @@
       "TUI:data:Knob version 4 (2.15.1 uses 1, 2)"
      ],
      "assets": {
+      "armv7": {
+       "sha256": "ece066eb51432fb1905411cbae1725352da545d0c1dcedeaa10f998106c0557b",
+       "size": 3143048,
+       "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.1/SoniqVX-1.0.1-mpc-armv7.zip"
+      },
       "aarch64": {
        "sha256": "440c30c144a83894c9d5670a7fdf7d3a39bae1bb7a899eb1722e5ca2bf2fabd3",
        "size": 3410156,
@@ -160717,118 +160706,14 @@
       }
      },
      "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.1/SoniqVX-1.0.1-mpc-aarch64.zip",
+     "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.1/SoniqVX-1.0.1-mpc-armv7.zip",
      "date": "2026-12-26",
      "channel": "stable",
      "notes": "**SoniqVX 1.0.1** adds the 32-bit build for **Gen1 MPCs and the Force**. Nothing else changed; Gen2 users get the same plugin as 1.0.0. **You need your own VFX ROM dumps; none are included.**\n\n**Gen1 and Force: it is heavy.** One copy takes about two thirds of one CPU core (measured on a Force: 62% idle, 71% with 12 notes). Expect one instance, and clicks if other heavy plugins run beside it. Tried on a Force only, not on a Gen1 MPC or MPC OS 3.9.1.\n\nInstall with the Open MPC Plugin Manager, or unzip `SoniqVX-1.0.1-mpc-sdk.zip` and copy the folder into `VST2 Plugins`, then put your ROMs in its `vfx-roms` folder.\n",
      "yanked": false,
-     "warnings": [],
-     "downloads": 0,
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "sd88me - VST - SoniqVX"
-     }
-    },
-    {
-     "version": "1.0.0",
-     "size": 3410110,
-     "defer": true,
-     "sha256": "be13d5f6e0cb1b76fc94e336d3c25498f7e93922bdbd066db9aebdb6287d7c11",
-     "param_compat": 1,
-     "max_glibc": "2.36",
-     "cpu": null,
-     "requires": "Your own VFX ROMs (OS 2.30 and wave ROMs u14, u15, u16). Gen2 (aarch64) MPCs only.",
-     "manifest": {
-      "schema": 1,
-      "id": "soniqvx",
-      "name": "SoniqVX",
-      "version": "1.0.0",
-      "kind": "instrument",
-      "uid": "56667842",
-      "manufacturer": "sd88me",
-      "layout": "portable",
-      "so": "VST/vfxbeta-arm64.so",
-      "skin": "sd88me - VST - SoniqVX",
-      "folder": "portable/sd88me - VST - SoniqVX",
-      "extras": [],
-      "user_data": [
-       "vfx-roms"
-      ],
-      "retire": [],
-      "user_files": [
-       {
-        "path": "vfx-roms",
-        "label": "VFX ROMs",
-        "description": "Your own VFX dumps: OS 2.30 low and high, and wave ROMs u14, u15 and u16. They are not included with the plugin.",
-        "hint": "Two 64 KB OS files and three 512 KB wave ROMs, under any names.",
-        "rules": [
-         {
-          "label": "VFX OS 2.30 (low or high)",
-          "ext": [
-           ".bin"
-          ],
-          "size": 65536,
-          "unverified": true,
-          "note": "The right size. The plugin checks the exact ROM itself."
-         },
-         {
-          "label": "Wave ROM u14, u15 or u16",
-          "ext": [
-           ".bin"
-          ],
-          "size": 524288,
-          "unverified": true,
-          "note": "The right size. The plugin checks the exact ROM itself."
-         }
-        ]
-       }
-      ],
-      "arch": "aarch64",
-      "max_glibc": "2.36",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "An unofficial port of The Usual Suspects' SoniqVX emulation, a VFX family synthesizer. Needs your own ROM dumps in vfx-roms/ inside the plugin folder.",
-      "requires": "Your own VFX ROMs (OS 2.30 and wave ROMs u14, u15, u16). Gen2 (aarch64) MPCs only.",
-      "source_repo": "sd88me/mpc-vst-soniqvx",
-      "license": "GPL-3.0-or-later",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
+     "warnings": [
+      "needs GLIBC 2.36: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)"
      ],
-     "os_compat_why": [
-      "needs glibc 2.36, MPC OS 2.x has about 2.32",
-      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, backgroundColour, curveType, envelopeName, envelopeStyle, envelopeType, fillColour, forceCurveShape, forceHideShapeHandles, handleArrowFillColourOnPressed, handleArrowLineColourOnPressed, handleFillColour, handleFillColourOnPressed, handleHeight, handleLineColour, handleLineColourOnPressed, handleLineWidth, handleLineWidthOnPressed, handleShape, handleTextColour, handleTextColourOnPressed, handleWidth, highlightColour, lineColour, lineWidth, overlayType, pitchEnvelopeAttackHandle, pitchEnvelopeDecayHandle, pitchEnvelopeDelayHandle, pitchEnvelopeLevel1Handle, pitchEnvelopeLevel2Handle, pitchEnvelopeLevel3Handle, pitchEnvelopeLevel5Handle, pitchEnvelopeReleaseHandle, pitchEnvelopeSustainHandle, polarityType, scaleColour, scaleType, showMinusSign",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
-      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "aarch64": {
-       "sha256": "be13d5f6e0cb1b76fc94e336d3c25498f7e93922bdbd066db9aebdb6287d7c11",
-       "size": 3410110,
-       "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.0/SoniqVX-1.0.0-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.0/SoniqVX-1.0.0-mpc-sdk.zip",
-       "size": 3358234,
-       "sha256": "ced710cda63412d97a6fb140095dbd7fa94bae4e2a0507666dc10a1fc5b7dff3"
-      }
-     },
-     "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/sd88me/mpc-vst-soniqvx/releases/download/v1.0.0/SoniqVX-1.0.0-mpc-aarch64.zip",
-     "date": "2026-12-26",
-     "channel": "stable",
-     "notes": "First full release of **SoniqVX** for Gen2 Akai MPC standalone (64-bit, MPC OS 3.10.1 or later). Unofficial port by sd88me of The Usual Suspects' SoniqVX engine. **You need your own VFX ROM dumps; none are included.**\n\n- Every voice, sound and effect setting on touch pages, with all three envelopes on one page.\n- Named favourites, also in the MPC's PRESET menu.\n- Headings are no longer hidden behind the Q-Link badge.\n\nChecked on an MPC Live III: it loads, the pages draw and envelope values drag. No Gen1 / Force build yet.\n\nInstall with the Open MPC Plugin Manager, or unzip `SoniqVX-1.0.0-mpc-sdk.zip` and copy the folder into `VST2 Plugins`, then put your ROMs in its `vfx-roms` folder. If you have the old \"VFX Beta\" folder, move its `vfx-roms` across and delete it.\n",
-     "yanked": false,
-     "warnings": [],
      "downloads": 4,
      "depends": [],
      "conflicts": [],
@@ -161788,7 +161673,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Spacez-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Spacez-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nSpacez 0.2.1: first public release. See the README for what it does and how to install it.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Spacez-0.2.1-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Spacez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 110,
+     "downloads": 111,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -161821,7 +161706,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-21",
-   "downloads": 110
+   "downloads": 111
   },
   {
    "id": "sporez",
@@ -166864,7 +166749,7 @@
      "warnings": [
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 889,
+     "downloads": 890,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -166897,7 +166782,7 @@
    "latest_beta": null,
    "updated": "2026-11-29",
    "added": "2026-11-29",
-   "downloads": 772
+   "downloads": 773
   },
   {
    "id": "strumz",
@@ -177081,7 +176966,7 @@
      "notes": "- MPE: the slide (CC 74) no longer shuts the filter on controllers that start it at 0 (like the Osmose). New MPE SLIDE menu: UP ONLY (new default), AROUND KNOB (the old way, kept by older projects) or OFF, plus its depth. <!-- no-announce -->\n\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 35,
+     "downloads": 36,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -177818,7 +177703,7 @@
    "latest_beta": null,
    "updated": "2026-12-25",
    "added": "2026-11-25",
-   "downloads": 14634
+   "downloads": 14635
   },
   {
    "id": "triadz",
@@ -185086,7 +184971,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1425,
+     "downloads": 1426,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -185585,7 +185470,7 @@
    "latest_beta": null,
    "updated": "2026-11-22",
    "added": "2026-11-13",
-   "downloads": 6449
+   "downloads": 6450
   },
   {
    "id": "vibe-fx",
@@ -190363,7 +190248,7 @@
       "portable/L'Cronx - VST - WEBSHRUB/webshrub.so calls network (connect, recv, send, socket); runs programs (execv, execve, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 580,
+     "downloads": 581,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -190389,7 +190274,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 403
+   "downloads": 404
   },
   {
    "id": "weepz",
@@ -195687,7 +195572,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 155,
+     "downloads": 156,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -195776,7 +195661,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 541,
+     "downloads": 542,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -195878,7 +195763,7 @@
    "latest_beta": "0.2.1",
    "updated": "2026-12-17",
    "added": "2026-12-04",
-   "downloads": 694
+   "downloads": 696
   },
   {
    "id": "piamb",
