@@ -497,12 +497,15 @@ function appsShelf(s) {
   const all = D.systems || [], list = sysList(), hidden = all.length - list.length;
   const card = x => {
     const warn = [...(x.flags && x.flags.root ? ['Runs as root'] : []), ...(x.flags && x.flags.kernel_modules ? ['Loads kernel modules'] : []), ...(x.flags && x.flags.usb_gadget ? ['Changes the USB gadget'] : []),
-      ...((x.flags && x.flags.network) || []).map(n => `Network service on port ${n.port} (${n.auth ? 'with auth' : 'no auth'}): ${n.purpose}`)];
+      ...((x.flags && x.flags.network) || []).map(n => `Network service on port ${n.port} (${n.auth ? 'with auth' : 'no auth'}): ${n.purpose}`),
+      ...(x.mpc_settings ? ['Changes MPC settings'] : [])];
     const t = x.tested;
     const rows = [x.models ? ['Runs on', x.models.join(', ')] : null, x.stock_firmware ? ['Stock firmware', x.stock_firmware.map(f => f.version).join(', ')] : x.install ? ['Needs', `MPC OS ${x.install.min_os} or later`] : null,
       t ? ['Tested', `${t.version} by ${t.by} on ${t.device ? t.device + ', ' : ''}${x.kind === 'tool' ? 'MPC OS' : 'stock'} ${t.firmware}, ${t.date}`] : null, x.boot_skip ? ['Skip at boot', x.boot_skip] : null, x.uninstall ? ['Uninstall', x.uninstall] : null,
       ['Writes outside its folder', x.writes_outside.join(', ') || 'nothing'], x.bundled_plugins ? ['Bundled plugins', x.bundled_plugins.map(b => `${b.id} ${b.version}`).join(', ')] : null,
-      warn.length && x.flags_reviewed ? ['Flags reviewed', `${x.flags_reviewed.by}, ${x.flags_reviewed.date}`] : null].filter(Boolean);
+      x.mpc_settings ? ['Changes MPC settings', x.mpc_settings.map(m => `${m.name}: ${m.purpose}`).join('; ')] : null,
+      x.mpc_settings && x.mpc_settings_reviewed ? ['Settings reviewed', `${x.mpc_settings_reviewed.by}, ${x.mpc_settings_reviewed.date}`] : null,
+      x.flags_reviewed && (x.flags && (x.flags.root || x.flags.kernel_modules || x.flags.usb_gadget || (x.flags.network || []).length)) ? ['Flags reviewed', `${x.flags_reviewed.by}, ${x.flags_reviewed.date}`] : null].filter(Boolean);
     return appCard({title: x.title, author: x.author, shot: x.screenshot, kind: x.device === 'mpc-sample' ? 'MPC Sample OS' : x.kind === 'tool' ? 'Launcher app' : 'Alternative OS', version: x.version, summary: x.summary, lic: x.license,
       tested: t ? t.device || t.version : '', dot: '#8a6bd6', warn, rows, sha: x.download.sha256,
       buttons: [['Download', x.download.url], ...(x.docs ? [['Install guide', x.docs]] : []), ['Release page', x.release]]});
