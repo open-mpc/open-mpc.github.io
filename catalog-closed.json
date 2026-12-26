@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T12:58:55Z",
+ "generated": "2026-12-26T21:06:34Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 107,
+     "downloads": 108,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 107
+   "downloads": 108
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 2,
+     "downloads": 8,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 2
+   "downloads": 8
   },
   {
    "id": "chordspace-droner",
@@ -618,7 +618,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ChordSpace - VST - Droner', it holds ['ChordSpace - VST - Droner', 'INSTALL.txt']"
      ],
-     "downloads": 69,
+     "downloads": 70,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -652,7 +652,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 69
+   "downloads": 70
   },
   {
    "id": "creaturesx8",
@@ -980,7 +980,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ELPAKO MUSIC - VST - FAT', it holds ['ELPAKO MUSIC - VST - FAT', 'FAT-1.0.1-User-Guide-EN.pdf', 'FAT-1.0.1-User-Guide-RU.pdf']"
      ],
-     "downloads": 14,
+     "downloads": 17,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1007,7 +1007,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 14
+   "downloads": 17
   },
   {
    "id": "cristobaldion-fusion",
@@ -1901,7 +1901,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 47,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2013,7 +2013,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 95
+   "downloads": 97
   },
   {
    "id": "lw-comb",
@@ -2108,7 +2108,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 45,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2216,7 +2216,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 94
+   "downloads": 96
   },
   {
    "id": "lw-duophase",
@@ -2310,7 +2310,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 43,
+     "downloads": 45,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2418,7 +2418,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 99
+   "downloads": 101
   },
   {
    "id": "lw-master",
@@ -2517,7 +2517,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 67,
+     "downloads": 69,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2628,7 +2628,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 126
+   "downloads": 128
   },
   {
    "id": "lw-master1",
@@ -2727,7 +2727,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 53,
+     "downloads": 54,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2839,7 +2839,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 116
+   "downloads": 117
   },
   {
    "id": "lw-raum",
@@ -2934,7 +2934,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 57,
+     "downloads": 58,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3042,7 +3042,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 111
+   "downloads": 112
   },
   {
    "id": "lw-rig",
@@ -3138,7 +3138,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 50,
+     "downloads": 54,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3246,7 +3246,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 81
+   "downloads": 85
   },
   {
    "id": "lw-stripe500",
@@ -3341,7 +3341,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 53,
+     "downloads": 54,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3449,7 +3449,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 106
+   "downloads": 107
   },
   {
    "id": "lw102",
@@ -3545,7 +3545,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3734,7 +3734,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 148
+   "downloads": 149
   },
   {
    "id": "lw1580",
@@ -3829,7 +3829,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update fixes the delay time display, which stayed empty on the front page. https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 39,
+     "downloads": 40,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4018,7 +4018,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 124
+   "downloads": 125
   },
   {
    "id": "lw16",
@@ -4112,7 +4112,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4301,7 +4301,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 138
+   "downloads": 139
   },
   {
    "id": "lw160",
@@ -4398,7 +4398,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 58,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4591,7 +4591,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 154
+   "downloads": 155
   },
   {
    "id": "lw201",
@@ -4685,7 +4685,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 52,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4792,7 +4792,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 102
+   "downloads": 105
   },
   {
    "id": "lw250",
@@ -4888,7 +4888,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5077,7 +5077,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 156
+   "downloads": 157
   },
   {
    "id": "lw2a",
@@ -5172,7 +5172,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 57,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5361,7 +5361,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 171
+   "downloads": 173
   },
   {
    "id": "lw3005",
@@ -5455,7 +5455,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 45,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5562,7 +5562,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 88
+   "downloads": 90
   },
   {
    "id": "lw336",
@@ -5658,7 +5658,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 46,
+     "downloads": 47,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5766,7 +5766,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 89
+   "downloads": 90
   },
   {
    "id": "lw45",
@@ -5862,7 +5862,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 45,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5970,7 +5970,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 90
+   "downloads": 91
   },
   {
    "id": "lw4k",
@@ -6652,7 +6652,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6845,7 +6845,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 134
+   "downloads": 135
   },
   {
    "id": "lw808od",
@@ -6940,7 +6940,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7129,7 +7129,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 115
+   "downloads": 116
   },
   {
    "id": "lw960",
@@ -7225,7 +7225,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 42,
+     "downloads": 43,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7418,7 +7418,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 119
+   "downloads": 120
   },
   {
    "id": "lw9k",
@@ -7514,7 +7514,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7703,7 +7703,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 129
+   "downloads": 130
   },
   {
    "id": "lwbass",
@@ -7799,7 +7799,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 53,
+     "downloads": 54,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7992,7 +7992,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 131
+   "downloads": 132
   },
   {
    "id": "lwbe",
@@ -8087,7 +8087,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 40,
+     "downloads": 41,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8276,7 +8276,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 94
+   "downloads": 95
   },
   {
    "id": "lwds",
@@ -8865,7 +8865,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17690 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 43,
+     "downloads": 44,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9058,7 +9058,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 96
+   "downloads": 97
   },
   {
    "id": "lwmb",
@@ -9153,7 +9153,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9261,7 +9261,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 75
+   "downloads": 77
   },
   {
    "id": "lwmtr",
@@ -9355,7 +9355,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9544,7 +9544,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 101
+   "downloads": 103
   },
   {
    "id": "lwp1a",
@@ -9640,7 +9640,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9829,7 +9829,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 101
+   "downloads": 103
   },
   {
    "id": "lwplx",
@@ -9924,7 +9924,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 44,
+     "downloads": 46,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10113,7 +10113,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 96
+   "downloads": 98
   },
   {
    "id": "lwq",
@@ -10207,7 +10207,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 60,
+     "downloads": 62,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10396,7 +10396,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 167
+   "downloads": 169
   },
   {
    "id": "lwrb",
@@ -11320,7 +11320,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 126,
+     "downloads": 127,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11347,7 +11347,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 126
+   "downloads": 127
   },
   {
    "id": "cristobaldion-mpc-2a",
@@ -11446,7 +11446,7 @@
      "notes": "MPC-2A 1.1.0 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nOptical tube compressor modelled on the circuit of a classic 1960s optical levelling amplifier: Input, Threshold, Output and Compress / Limit, programme-dependent attack and release from the optical cell's memory, gain-reduction meter and clip lamps. 1.1.0 (2026-12-15): the circuit runs at twice the sample rate with an anti-aliased detector (bright material stays clean), 31 samples of latency, stops processing on silence; compression unchanged. MPC X CPU: about 9.5 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `mpc-2a-1.1.0-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/mpc-2a-an-optical-tube-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 97,
+     "downloads": 98,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11473,7 +11473,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 97
+   "downloads": 98
   },
   {
    "id": "cristobaldion-mpc-ds",
@@ -11691,7 +11691,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-1', it holds ['Chris (Cristobal) Dion - VST - MPL-1', 'INSTALL.txt', 'README.md']"
      ],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11968,7 +11968,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-15",
-   "downloads": 287
+   "downloads": 288
   },
   {
    "id": "rheezo-drums",
@@ -12103,7 +12103,7 @@
       "Plugin Skins/fader-solo-sub-sub.png is 38994 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Drums', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Drums']"
      ],
-     "downloads": 28,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12382,7 +12382,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-13",
-   "downloads": 251
+   "downloads": 253
   },
   {
    "id": "rheezo-kit",
@@ -12475,7 +12475,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Kit', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Kit']"
      ],
-     "downloads": 55,
+     "downloads": 57,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12509,7 +12509,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-21",
-   "downloads": 55
+   "downloads": 57
   },
   {
    "id": "rheezo-master",
@@ -12616,7 +12616,7 @@
       "Plugin Skins/fader-crete-stab-lin.png is 51054 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 25,
+     "downloads": 28,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12820,7 +12820,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-13",
-   "downloads": 210
+   "downloads": 213
   },
   {
    "id": "cristobaldion-sonteq",
@@ -12917,7 +12917,7 @@
      "notes": "SONTEQ 1.0.1 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nFive-band stereo mastering equalizer: low and high shelves (low at 50 or 100 Hz, high at 10 kHz) and three overlapping bells with Frequency, Shape and Gain, plus an Input trim. The bands interact as in the modelled circuit; no saturation or noise is added. 16 samples of latency, stops processing on silence. 1.0.0 (2026-12-15): first release. MPC X CPU: about 2 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `sonteq-1.0.1-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/sonteq-a-five-band-stereo-mastering-eq-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 91,
+     "downloads": 93,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12944,7 +12944,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 91
+   "downloads": 93
   },
   {
    "id": "cristobaldion-space-time-continuum",
@@ -13416,7 +13416,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 90,
+     "downloads": 94,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13443,7 +13443,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 90
+   "downloads": 94
   },
   {
    "id": "vintage-vocoder-sender",
@@ -13537,7 +13537,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 89,
+     "downloads": 93,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13565,7 +13565,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 89
+   "downloads": 93
   },
   {
    "id": "uebel-gemein",
@@ -13660,7 +13660,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'FMooP - VST - \u00dcBEL&GEMEIN', it holds ['FMooP - VST - \u00dcBEL&GEMEIN', 'INSTALL.txt', 'LICENSE']"
      ],
-     "downloads": 62,
+     "downloads": 65,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13704,7 +13704,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 62
+   "downloads": 65
   },
   {
    "id": "pi3pix",
@@ -13806,7 +13806,7 @@
       "Plugin Skins/trait_o.png is 467064 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 115,
+     "downloads": 116,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13833,7 +13833,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 115
+   "downloads": 116
   },
   {
    "id": "piment",
@@ -13936,7 +13936,7 @@
       "Plugin Skins/osc2.png is 372249 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 122,
+     "downloads": 123,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -14050,7 +14050,7 @@
    "latest_beta": null,
    "updated": "2026-12-08",
    "added": "2026-12-14",
-   "downloads": 223
+   "downloads": 224
   },
   {
    "id": "pitonic",
@@ -14071,196 +14071,18 @@
    ],
    "source_available": false,
    "distribution": "release",
-   "versions": [
-    {
-     "version": "1.4.0",
-     "size": 9222798,
-     "defer": true,
-     "sha256": "e72262e4055a7882830ffc4712bb226591ef44eb3848fe1af9d22eb20c8f8023",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pitonic",
-      "name": "\u03c0ToniC",
-      "version": "1.4.0",
-      "kind": "instrument",
-      "uid": "50695443",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pitonic.so",
-      "skin": "Timo - VST - \u03c0ToniC",
-      "folder": "portable/Timo - VST - \u03c0ToniC",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "A Microtonic-inspired drum machine. \u03c0ToniC features 8 independent drum voices, each combining filtered noise with a morphing oscillator, a scanned wavetable or WAV sample playback. Its sound engine includes pitch modulation, amplitude envelopes, drive, EQ and individual voice controls. Shared stereo reverb and tempo-synced delay complete the engine.",
-      "requires": "",
-      "source_repo": "timomacquis/piToniC-MPC",
-      "source": "closed",
-      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "e72262e4055a7882830ffc4712bb226591ef44eb3848fe1af9d22eb20c8f8023",
-       "size": 9222798,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "7328d3c631792e3feb950986632fa907bba3de3f065b0c0011889c0dfbf9cd9c",
-       "size": 9246012,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piToniC-MPC/releases/download/v1.4.0/piToniC-1.4.0-mpc-sdk.zip",
-       "size": 9520550,
-       "sha256": "48ec38d755b9f6877abd9fd3f4d47c83cc1b397e7c1abd483b2cd35a16f9f622"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.4.0-852374683-mpc-armv7.zip",
-     "date": "2026-12-08",
-     "channel": "stable",
-     "notes": "# \u03c0ToniC 1.4.0\n\nA new interface, with the same sound. Tested on Akai Force Gen1 (MPC 3.10.1).\n\n## What's new\n\n- Redesigned pages with large knobs and large graphs.\n- The filter, EQ, envelope and effect graphs now follow their settings smoothly. The filter graph shows the resonance.\n- PITCH MODE, FILTER MODE, NOISE ENVELOPE and CHOKE GROUP are now direct buttons, with no menu to open.\n- MIXER faders are more than twice as long, with the meters beside them.\n- New displays: oscillator / noise balance, velocity response, and a meter for the selected voice in CHARACTER.\n- CHARACTER Q-Links follow the order on screen: Osc and Noise velocity now come before Level.\n- Fixed: after switching to WAVETABLE, two PITCH knobs could show the wrong position.\n\nSounds, presets and 1.3 projects are unchanged.\n\n## Installation\n\nSave your project, back up the existing plugin folder outside `VST2 Plugins`, replace the complete folder and restart the device. See [installation instructions](https://github.com/timomacquis/piToniC-MPC/blob/v1.4.0/docs/INSTALLATION.md).\n\nThe package includes ARM32 (Gen1 / Force) and ARM64 (Gen2) builds. Gen2 has not been tested on hardware.\n\n[Downloads and checksums](https://github.com/timomacquis/piToniC-MPC/releases/tag/v1.4.0)\n",
-     "yanked": false,
-     "warnings": [
-      "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 151,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0ToniC"
-     }
-    },
-    {
-     "version": "1.3.1",
-     "size": 2058373,
-     "defer": true,
-     "sha256": "b0c82b77c603394346e400960851a219e8d3ef934d6010f698edb6aaf4c5d2ed",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pitonic",
-      "name": "\u03c0ToniC",
-      "version": "1.3.1",
-      "kind": "instrument",
-      "uid": "50695443",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pitonic.so",
-      "skin": "Timo - VST - \u03c0ToniC",
-      "folder": "portable/Timo - VST - \u03c0ToniC",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "A Microtonic-inspired drum machine. \u03c0ToniC features 8 independent drum voices, each combining filtered noise with a morphing oscillator, a scanned wavetable or WAV sample playback. Its sound engine includes pitch modulation, amplitude envelopes, drive, EQ and individual voice controls. Shared stereo reverb and tempo-synced delay complete the engine.",
-      "requires": "",
-      "source_repo": "timomacquis/piToniC-MPC",
-      "license": "MIT AND LicenseRef-Patternarium",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "b0c82b77c603394346e400960851a219e8d3ef934d6010f698edb6aaf4c5d2ed",
-       "size": 2058373,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "db44ba746a55715ea273b63892a8d3b562734d98e85adf12be513e594103ddfa",
-       "size": 2073506,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piToniC-MPC/releases/download/v1.3.1/piToniC-1.3.1-mpc-sdk.zip",
-       "size": 2301081,
-       "sha256": "fe3b1a07d25dff68bdf8a191cf35356f0664fb951eb72a9509e2caa90939f0da"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pitonic-1.3.1-849596035-mpc-armv7.zip",
-     "date": "2026-12-08",
-     "channel": "stable",
-     "notes": "Compiled SDK package for Akai Force and MPC (ARM32 and ARM64). Distributed under PolyForm Noncommercial 1.0.0. Third-party notices are included. See the repository for installation instructions and manuals.\n\n**Which file should I download?** Install `piToniC-1.3.1-mpc-sdk.zip`. GitHub automatically generates the two **Source code** links from this public documentation repository. Those archives contain the manuals, screenshots and licences only. The audio engine source is private.",
-     "yanked": false,
-     "warnings": [
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 107,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0ToniC"
-     }
-    }
-   ],
-   "maintenance": {
-    "archived": false,
-    "open_issues": 0,
-    "unanswered": 0
-   },
-   "tier": "listed",
+   "versions": [],
+   "tier": "experimental",
    "verified_on": [],
    "bar_missing": [
-    "cpu-bench",
-    "tested",
-    "tested-gen2"
+    "stable-release"
    ],
    "featured": false,
-   "latest": "1.4.0",
+   "latest": null,
    "latest_beta": null,
-   "updated": "2026-12-08",
+   "updated": "",
    "added": "2026-12-14",
-   "downloads": 258
+   "downloads": 0
   },
   {
    "id": "pittoresq",
@@ -14282,369 +14104,18 @@
    ],
    "source_available": false,
    "distribution": "release",
-   "versions": [
-    {
-     "version": "1.2.0",
-     "size": 5150592,
-     "defer": true,
-     "sha256": "60a43ead995619d7db5ad8ebe8fdb5a24f08d14720329f4bd92790f86a6d60fa",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pittoresq",
-      "name": "\u03c0TToresQ",
-      "version": "1.2.0",
-      "kind": "instrument",
-      "uid": "50694159",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pittoresq.so",
-      "skin": "Timo - VST - \u03c0TToresQ",
-      "folder": "portable/Timo - VST - \u03c0TToresQ",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
-      "requires": "",
-      "source_repo": "timomacquis/piTToresQ-MPC",
-      "source": "closed",
-      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "60a43ead995619d7db5ad8ebe8fdb5a24f08d14720329f4bd92790f86a6d60fa",
-       "size": 5150592,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "3c8af2a88227427b94e125c714885983637d2f3cd8daf5c39ad39c902a923fc5",
-       "size": 5174778,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.2.0/piTToresQ-1.2.0-mpc-sdk.zip",
-       "size": 5688225,
-       "sha256": "629fbd8bcbc4a0fcc75b1beedad7ff92abb86b5f5d937fa756f68818e1872f58"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.2.0-946367471-mpc-armv7.zip",
-     "date": "2026-12-26",
-     "channel": "stable",
-     "notes": "<p align=\"center\"><img src=\"https://raw.githubusercontent.com/timomacquis/piTToresQ-MPC/v1.2.0/docs/images/1.2.0/manual-cover.png\" alt=\"\u03c0TToresQ 1.2.0, eight-voice drum synthesizer with pattern sequencer\" width=\"620\"></p>\n\n# \u03c0TToresQ 1.2.0\n\nEight-voice drum synthesizer with pattern sequencer, inspired by Microtonic, for Akai Force and MPC. Opens `.mtpreset` kits, adds wavetables and includes 250 presets.\n\n**[Download](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.2.0/piTToresQ-1.2.0-mpc-sdk.zip)** \u00b7 **[User manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/docs/manuals/1.2.0/piTToresQ-1.2.0-User-manual-EN.pdf)** \u00b7 [Installation](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/docs/INSTALLATION.md)\n\n## Specifications\n\n### Instrument\n\n| | |\n|---|---|\n| **Voices** | 8, each with its own colour, output level, pan, mute, solo and choke group (3 groups) |\n| **Factory kits** | 250 [Patternarium](https://soniccharge.com/patternarium) kits, each with 8 sounds and 12 patterns |\n| **Kit import** | `.mtpreset` files, sounds and patterns |\n| **Pages** | PATTERN, SYNTH, MIXER |\n| **MIDI input** | Notes 36 to 43, with velocity |\n| **Sync** | Follows the tempo and transport of the device |\n| **Q-Links** | Assigned to the page and to the group of controls in use |\n\n### Sound, per voice\n\n| | |\n|---|---|\n| **Oscillator** | 20 Hz to 20 kHz, continuous morph from sine to triangle, sawtooth and square |\n| **Wavetables** | 8 tables of 16 waveforms: PWM, Harmonics, Formant, Sync, Fold, Crush, FM, Noise |\n| **Wavetable scan** | One-shot, loop or ping-pong, 1 ms to 10 s |\n| **Amplitude envelope** | Attack 0 to 10 s, decay 1 ms to 10 s |\n| **Pitch modulation** | Decay, sine or random, \u00b196 semitones |\n| **Noise** | Mono or stereo, low-pass, band-pass or high-pass filter, 20 Hz to 20 kHz, Q 0.1 to 10,000 |\n| **Noise envelope** | Exponential, linear or repeated bursts for claps |\n| **Drive** | Asymmetrical distortion, 0 to 100 % |\n| **EQ** | One band, 20 Hz to 20 kHz, \u00b140 dB |\n| **Velocity** | Separate sensitivity for oscillator, noise and pitch modulation, 0 to 200 % |\n| **Variations** | Two complete sounds per voice (A/B), small variation (Alt), new sound (Rnd) |\n\n### Sequencer\n\n| | |\n|---|---|\n| **Patterns** | 12 per kit, 8 tracks, 1 to 16 steps, with chaining |\n| **Step rate** | 1/8, 1/8T, 1/16, 1/16T, 1/32 |\n| **Swing and rolls** | Swing 0 to 100 %, rolls of 2 to 8 hits |\n| **Per track** | Length, division, rotation, automatic rotation, shift, velocity, probability, humanize |\n| **Divisions** | 1/32 to 1/4, triplets, or 2 to 16 steps spread over one bar |\n| **Directions** | Forward, reverse, two pendulum modes, random without repeats |\n| **Per step** | Accent, roll, velocity, probability, timing \u00b150 %, condition |\n| **Conditions** | 1:2 to 4:4, first pass only, every pass except the first |\n\n### Mixer and effects\n\n| | |\n|---|---|\n| **Channels** | 8 strips with level, pan, two sends and meter, plus a stereo master |\n| **Reverb** | Room, Hall, Spring, Plate, Modulated, Reverse, Halo, Halo+, Abyss, Cascade |\n| **Delay** | Stereo with tape colour, synced from 1/16 to 1 bar or free from 10 ms to 2 s |\n| **Delay feedback** | 0 to 120 %, with a low-pass / high-pass filter in the loop |\n\n### Compatibility\n\n| | |\n|---|---|\n| **Format** | MPC plugin SDK folder, installed in `VST2 Plugins` |\n| **Gen1 (ARM32)** | Tested on Akai Force with MPC OS 3.10.1 |\n| **Gen2 (ARM64)** | Included, not tested on hardware |\n| **Earlier versions** | Opens presets and projects from \u03c0TToresQ 1.1 |\n| **Licence** | [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/LICENSE) |\n\n\u03c0TToresQ is an independent instrument. It is not affiliated with, endorsed by or supported by Sonic Charge or Akai Professional. Microtonic is a trademark of Sonic Charge. Credits and third-party licences are in [THIRD-PARTY.md](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.2.0/THIRD-PARTY.md).\n",
-     "yanked": false,
-     "warnings": [
-      "Plugin Skins/trait1.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait2.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait3.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait4.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait5.png is 201366 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
-     ],
-     "downloads": 0,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0TToresQ"
-     }
-    },
-    {
-     "version": "1.1.1",
-     "size": 10945894,
-     "defer": true,
-     "sha256": "6ebbe8f524236af4bd2aff56f63ab74481806ab3e3ae9af55f0d785720fc9b62",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pittoresq",
-      "name": "\u03c0TToresQ",
-      "version": "1.1.1",
-      "kind": "instrument",
-      "uid": "50694159",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pittoresq.so",
-      "skin": "Timo - VST - \u03c0TToresQ",
-      "folder": "portable/Timo - VST - \u03c0TToresQ",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
-      "requires": "",
-      "source_repo": "timomacquis/piTToresQ-MPC",
-      "source": "closed",
-      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "6ebbe8f524236af4bd2aff56f63ab74481806ab3e3ae9af55f0d785720fc9b62",
-       "size": 10945894,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "a544ac2e4b3a07a47d41ea7bb5c8fdc474ed55a8aa607e857fbb8687156c885c",
-       "size": 10971017,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.1.1/piTToresQ-1.1.1-mpc-sdk.zip",
-       "size": 11481968,
-       "sha256": "3bf6e612dd52f4abdc282469639717eea9fbfdd0c81f366f69a0cd180f897e71"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.1.1-852565489-mpc-armv7.zip",
-     "date": "2026-12-08",
-     "channel": "stable",
-     "notes": "# \u03c0TToresQ 1.1.1\n\n## Fran\u00e7ais\n\nNouvelle interface, m\u00eame son. Essay\u00e9e sur Akai Force Gen1 (MPC 3.10.1).\n\n- Sept pages redessin\u00e9es : grands potentiom\u00e8tres et grands graphes qui suivent les r\u00e9glages en continu. Le graphe du filtre montre la r\u00e9sonance.\n- PATTERN : 16 grands pas align\u00e9s sous la grille, par groupes de quatre.\n- BANK : liaisons entre motifs dessin\u00e9es, voyant orange sur le motif qui joue, cadre orange clignotant sur le suivant.\n- Une cha\u00eene de motifs va jusqu'au bout, m\u00eame si la s\u00e9quence de la Force boucle avant.\n- Choisir un motif de la cha\u00eene en cours pour l'\u00e9diter ne le met plus en attente.\n- Hauteur, filtre, enveloppe du bruit et choke : boutons directs, sans menu.\n- MIXER : faders plus longs, vum\u00e8tres \u00e0 c\u00f4t\u00e9.\n- Q-Links de CHARACTER dans l'ordre de l'\u00e9cran : Osc et Noise Velocity passent avant Level.\n- Corrig\u00e9 : la grille suit un pas modifi\u00e9 quand la piste utilise ROTATE. \u00c0 l'arr\u00eat, BANK indique le bon motif.\n\nLes sons, les presets et les projets 1.0 sont conserv\u00e9s.\n\n## English\n\nA new interface, with the same sound. Tested on Akai Force Gen1 (MPC 3.10.1).\n\n- Seven redesigned pages, with large knobs and large graphs that follow their settings smoothly. The filter graph shows the resonance.\n- PATTERN: 16 large steps lined up under the grid, in groups of four.\n- BANK: links drawn between patterns, an orange light on the playing pattern and a flashing orange frame on the next one.\n- A pattern chain plays to its end, even if the Force sequence loops sooner.\n- Choosing a pattern of the current chain to edit it no longer queues it.\n- Pitch, filter, noise envelope and choke modes are direct buttons, with no menu to open.\n- MIXER: longer faders, with the meters beside them.\n- CHARACTER Q-Links follow the order on screen: Osc and Noise Velocity come before Level.\n- Fixed: the grid follows an edited step when the track uses ROTATE. When stopped, BANK shows the right pattern.\n\nSounds, presets and 1.0 projects are kept.\n\nThe ZIP contains the Gen1 and Gen2 builds. Gen2 has not been tested on hardware.\n\n[Installation](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/INSTALLATION.md) \u00b7 [Mode d\u2019emploi FR](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/MODE-EMPLOI.md) \u00b7 [User manual EN](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.1.1/docs/MANUAL.md)\n",
-     "yanked": false,
-     "warnings": [
-      "Plugin Skins/echo.png is 31000 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait1.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "Plugin Skins/trait2.png is 374880 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 130,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0TToresQ"
-     }
-    },
-    {
-     "version": "1.0.1",
-     "size": 2505767,
-     "defer": true,
-     "sha256": "69b70de0a10e2ff75f517a91aaef02339dc101e4345ece08b56a4ac4a8f88fc0",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pittoresq",
-      "name": "\u03c0TToresQ",
-      "version": "1.0.1",
-      "kind": "instrument",
-      "uid": "50694159",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pittoresq.so",
-      "skin": "Timo - VST - \u03c0TToresQ",
-      "folder": "portable/Timo - VST - \u03c0TToresQ",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
-      "requires": "",
-      "source_repo": "timomacquis/piTToresQ-MPC",
-      "source": "closed",
-      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "69b70de0a10e2ff75f517a91aaef02339dc101e4345ece08b56a4ac4a8f88fc0",
-       "size": 2505767,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "e471937f2516e4dd6ad5461879b216a212e82278542eb592c2735483519e7230",
-       "size": 2521799,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.1/piTToresQ-1.0.1-mpc-sdk.zip",
-       "size": 2978680,
-       "sha256": "2c3d4e02ed893303c250be5afcbd28f1a1bb7e552d5cc1dae64726d5d2674702"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.1-846572552-mpc-armv7.zip",
-     "date": "2026-12-07",
-     "channel": "stable",
-     "notes": "Consistent knob size and alignment across the native interface.",
-     "yanked": false,
-     "warnings": [
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 102,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0TToresQ"
-     }
-    },
-    {
-     "version": "1.0.0",
-     "size": 2535808,
-     "defer": true,
-     "sha256": "9563357abcae2c26d5be489016d5232ac26fcb27474a492a8b02059c3a30a658",
-     "param_compat": 1,
-     "max_glibc": "2.27",
-     "cpu": null,
-     "requires": "",
-     "manifest": {
-      "schema": 1,
-      "id": "pittoresq",
-      "name": "\u03c0TToresQ",
-      "version": "1.0.0",
-      "kind": "instrument",
-      "uid": "50694159",
-      "manufacturer": "Timo",
-      "layout": "portable",
-      "so": "pittoresq.so",
-      "skin": "Timo - VST - \u03c0TToresQ",
-      "folder": "portable/Timo - VST - \u03c0TToresQ",
-      "extras": [],
-      "user_data": [],
-      "retire": [],
-      "user_files": [],
-      "arch": "armv7",
-      "max_glibc": "2.27",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 1,
-      "about": "Eight-voice percussion synthesizer and pattern sequencer for Akai Force / MPC.",
-      "requires": "",
-      "source_repo": "timomacquis/piTToresQ-MPC",
-      "source": "closed",
-      "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "cpu": null,
-      "vst2": true
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:componentDefinitions version 1 (2.15.1 uses 2)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Image version 2 has field(s) 2.15.1 does not use: animated",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)"
-     ],
-     "assets": {
-      "armv7": {
-       "sha256": "9563357abcae2c26d5be489016d5232ac26fcb27474a492a8b02059c3a30a658",
-       "size": 2535808,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "fd1b1b5f7fd6d04f65d9bb9ebe58ba1abf88d6a07ffde2861445e3168fa78db9",
-       "size": 2551838,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-aarch64.zip"
-      },
-      "sdk": {
-       "url": "https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-mpc-sdk.zip",
-       "size": 3008633,
-       "sha256": "a4852742375475fbc8b665ea101c12f00638f011fcb8f84153bd330099088e83"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/pittoresq-1.0.0-841262754-mpc-armv7.zip",
-     "date": "2026-12-06",
-     "channel": "stable",
-     "notes": "![\u03c0TToresQ \u2014 8-voice drum machine with pattern sequencer](docs/images/cover.png)\r\n\r\n**An 8-voice drum machine with its own pattern sequencer, for Akai Force and MPC.** Each voice combines a morphing\r\noscillator or a wavetable with filtered noise, a pitch envelope, drive, EQ and its own sends to a shared reverb and delay.\r\n\r\n\u03c0TToresQ is built around **[Patternarium](https://soniccharge.com/patternarium)**, the generative kit library: **250 Patternarium kits** are included in the\r\nPRESET menu, with their twelve patterns each, and **IMPORT KIT** opens any other Patternarium kit (`.mtpreset`) with\r\nits sounds **and** its patterns.\r\n\r\n## Specifications\r\n\r\n- **BANK**: patterns A\u2013L, chains, STEP RATE, SWING, FILL RATE, MASTER, **IMPORT KIT** (`.mtpreset`).\r\n- **PATTERN**: the 8 tracks at a glance, in their order of play, and the 16 steps of the selected track\r\n  (TRIG / ACCENT / FILL). Independent tracks: LENGTH, DIVISION (incl. \u00ab 1 BAR / n \u00bb), ROTATE, AUTO ROT, SHIFT,\r\n  VELOCITY, PROBABILITY, HUMANIZE, PLAYHEAD (FWD / REV / PEND1 / PEND2 / URN). **SELECT** a step to set its own\r\n  VELOCITY, PROBABILITY, NUDGE and CONDITION (1:2 \u2026 4:4, 1ST, NOT 1ST).\r\n- **250 Patternarium presets** (generation G29) in the PRESET menu (sounds and patterns).\r\n- **MIXER**: one strip per voice with its meter, fader, REV / DEL sends, PAN and mute / solo; DELAY and REVERB\r\n  returns and MASTER with stereo meters.\r\n- **TONE, NOISE, CHARACTER**: the sound of each voice (SYNTH or WAVETABLE source, two complete sounds A / B, ALTER,\r\n  RAND VOICE). **EFFECTS**: Tidal Verb reverb and Dub Station delay.\r\n- One colour per track, on every page.\r\n- VST2 SDK package for Akai Force and MPC. Gen1 (ARM32) installed on Force. Gen2 (ARM64) included and awaiting hardware validation.\r\n- [PolyForm Noncommercial 1.0.0](https://github.com/timomacquis/piTToresQ-MPC/blob/v1.0.0/LICENSE).\r\n\r\n[English user manual (PDF)](https://github.com/timomacquis/piTToresQ-MPC/releases/download/v1.0.0/piTToresQ-1.0.0-user-manual-en.pdf)\r\n",
-     "yanked": false,
-     "warnings": [
-      "install.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 102,
-     "flags": [],
-     "depends": [],
-     "conflicts": [],
-     "tested": [],
-     "vst2": {
-      "folder": "Timo - VST - \u03c0TToresQ"
-     }
-    }
-   ],
-   "maintenance": {
-    "archived": false,
-    "open_issues": 0,
-    "unanswered": 0
-   },
-   "tier": "listed",
+   "versions": [],
+   "tier": "experimental",
    "verified_on": [],
    "bar_missing": [
-    "cpu-bench",
-    "tested",
-    "tested-gen2"
+    "stable-release"
    ],
    "featured": false,
-   "latest": "1.2.0",
+   "latest": null,
    "latest_beta": null,
-   "updated": "2026-12-26",
+   "updated": "",
    "added": "2026-12-14",
-   "downloads": 334
+   "downloads": 0
   }
  ]
 }
