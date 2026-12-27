@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T20:34:48Z",
+ "generated": "2026-12-27T20:50:27Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 29,
+     "downloads": 30,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 29
+   "downloads": 30
   },
   {
    "id": "chordspace-droner",
@@ -885,6 +885,133 @@
    "updated": "2026-12-21",
    "added": "2026-12-17",
    "downloads": 140
+  },
+  {
+   "id": "dust-brass",
+   "name": "DUST & BRASS",
+   "author": "Underdog",
+   "repo": "onlydee90s/dust-brass",
+   "kind": "instrument",
+   "license": "LicenseRef-Freeware",
+   "summary": "Free closed-source layered boom-bap instrument: strings, brass and ghost layers, 36 presets, Minor Stab and Choke voice modes, grit, tape, cellar reverb and limiter for MPC OS 3.10.1+.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/onlydee90s/dust-brass/v1.1.5/docs/screenshot.png",
+   "style": "macro-hybrid",
+   "min_os": "3.10.1",
+   "tags": [
+    "brass",
+    "strings",
+    "choir",
+    "layers",
+    "lo-fi",
+    "90s",
+    "vinyl",
+    "chords"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.1.5",
+     "size": 3482448,
+     "defer": true,
+     "sha256": "01d9fd26065c17288c0ac9c71f3fcd21107d4f8c5f038b27a182a4fceeb56827",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "dust-brass",
+      "name": "DUST & BRASS",
+      "version": "1.1.5",
+      "kind": "instrument",
+      "uid": "55444272",
+      "manufacturer": "Underdog",
+      "layout": "portable",
+      "so": "VST/dust-brass-arm32.so",
+      "skin": "Underdog - VST - DUST & BRASS",
+      "folder": "portable/Underdog - VST - DUST & BRASS",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "DUST & BRASS: layered boom-bap stab instrument, no samples in 1.1.5 (synth fallback) - STRINGS (Staccato Hit, Tremolo Suspense, Dark Pizzicato, High Squeak), BRASS (NY Stabs, Bari Growl, Mafia Swell) and GHOST (Mellotron Choir, Dusty Rhodes, Organ Grit), each with preset, gain, octave and mute, 12 polyphonic voices, voice modes Poly / Minor Stab (brass root, ghost +3, strings +7) / Choke, Chop, Tape wow/flutter, Grit bitcrush with gated vinyl noise, Cellar dark reverb/slapback, Master tanh limiter, momentary Random dice, VU and vinyl telemetry for the skin. Presets: Default, NY Mafia Stabs, Cellar Choke, 95 Queensbridge, Shaolin Chamber, Murky Alley, Griselda Alley, Slicers Delight, SP-1200 Crush, Guillotine Stabs, Vinyl Flip 93, Godfathers Choir, The Alchemist Brew, Brooklyn Symphony, Statue of Liberty, Midnight Jazz Joint, Smokey Basement, Detuned Dusk, Tired Needle, Bronx Bunker, Slasher Violin, Pizzicato Heist, Rusted Horn Dub, Pad Chop Massacre, Noir Brass Hit, Catacomb Choir, AKAI Ghost 94, Subway Tremolo, Brass Knuckles, Dusty Rhodes Minor, Bari Growl Drop, Foggy Harbor, Crunchy Organ Stab, Dead Cassette, Final Curtain, Queens Encore.",
+      "requires": "",
+      "source_repo": "onlydee90s/dust-brass",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "01d9fd26065c17288c0ac9c71f3fcd21107d4f8c5f038b27a182a4fceeb56827",
+       "size": 3482448,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/dust-brass-1.1.5-953292173-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "4fb75d384b6e847f5ecfb4f1de9cdd8668680ecadc3de06f7fc6fadd2f632926",
+       "size": 3487428,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/dust-brass-1.1.5-953292173-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/onlydee90s/dust-brass/releases/download/v1.1.5/dust-brass-1.1.5-mpc-sdk.zip",
+       "size": 3559088,
+       "sha256": "3edac25ebb863d74246e7651d8fd97d7b8e53addff026185e6e6a256a0082351"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/dust-brass-1.1.5-953292173-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "# DUST & BRASS 1.1.5\r\n\r\nFree closed-source layered boom-bap instrument for Akai MPC standalone.\r\n\r\nDUST & BRASS combines three layers - STRINGS, BRASS and GHOST - for dark New York-style stabs, cinematic chords, tense tremolo beds and dusty keys/choir fragments. Each layer has its own sound, gain, octave and mute. Voice modes: Poly, Minor Stab (one note builds a minor voicing across the layers) and Choke (new notes cut previous notes, like sample chops).\r\n\r\nIncludes 36 presets, GRIT 12-bit/SP-style crush with gated vinyl noise, TAPE wow/flutter, CELLAR dark reverb/slapback, CHOP envelope tightening, RANDOM, VU meter and a master tanh limiter. No bundled samples, ROMs or firmware in this version.\r\n\r\n## Requirements\r\n\r\n- MPC OS 3.10.1 or later\r\n- External Plugin Support enabled\r\n- Gen1 (arm32) and Gen2 (arm64) builds included\r\n- Not for MPC Sample\r\n\r\n## Installation\r\n\r\nDownload `dust-brass-1.1.5-mpc-sdk.zip`, unzip it, and copy the `Underdog - VST - DUST & BRASS` folder to `VST2 Plugins/` at the root of the MPC internal drive, SD card or USB drive. Then rescan plugins or restart the MPC and load DUST & BRASS on a plugin track.\r\n\r\nSHA-256: `3edac25ebb863d74246e7651d8fd97d7b8e53addff026185e6e6a256a0082351`\r\n\r\nFull description, workflow, controls, preset list, examples and installation steps are in the README.",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/knob_fx.png is 19050 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Underdog - VST - DUST & BRASS"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.1.5",
+   "latest_beta": null,
+   "updated": "2026-12-27",
+   "added": "2026-12-27",
+   "downloads": 0
   },
   {
    "id": "elpako-fat",
@@ -10543,7 +10670,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 12,
+     "downloads": 13,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10813,7 +10940,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 191
+   "downloads": 192
   },
   {
    "id": "lwrb",
