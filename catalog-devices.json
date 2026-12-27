@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T12:47:31Z",
+ "generated": "2026-12-27T14:27:39Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -20,5 +20,124 @@
   "issues-unanswered": "answer the issues that have waited more than 60 days with no reply",
   "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
  },
- "plugins": []
+ "plugins": [
+  {
+   "id": "steplock",
+   "name": "Step Lock (Live III + Force)",
+   "author": "sd88me",
+   "repo": "sd88me/mpc-paramater-locks",
+   "kind": "addin",
+   "license": "MIT",
+   "summary": "Elektron-style parameter locks: hold a step, turn a Q-Link, and the value is locked to that step. Live III and Force only, still experimental: plugin tracks, first page of steps, not in the Force's Lanes mode. Loads a native library into MPC to read a plugin's parameters. Needs UNVERIFIED CONTROLLER SCRIPTS on. Tested on MPC OS 3.11.",
+   "layout": "devices",
+   "folder": "StepLock",
+   "scripts": [
+    "stepLock"
+   ],
+   "screenshot": "https://raw.githubusercontent.com/sd88me/mpc-paramater-locks/8f600bb55f318f34e03889278fbd8835a1c02f94/docs/img/steplock.png",
+   "style": "control",
+   "min_os": "3.11",
+   "tags": [
+    "sequencer",
+    "p-locks",
+    "performance"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "0.3.2",
+     "size": 33511,
+     "defer": true,
+     "sha256": "4783041e98fea9cebac62dd2b6029db67cdedcb853005a60f9bf1281d909fef5",
+     "param_compat": 0,
+     "max_glibc": "2.4",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "steplock",
+      "name": "Step Lock",
+      "version": "0.3.2",
+      "param_compat": 0,
+      "kind": "addin",
+      "layout": "devices",
+      "folder": "StepLock",
+      "scripts": [
+       "stepLock"
+      ],
+      "native": [
+       "steplock_native_2_armhf.so"
+      ],
+      "files": [
+       "LICENSE",
+       "README.md",
+       "stepLock.ini",
+       "stepLock.lua",
+       "steplock_native_2_armhf.so"
+      ],
+      "arch": "armv7",
+      "max_glibc": "2.4",
+      "min_os": "3.11",
+      "about": "Elektron-style parameter locks: hold a step and turn a Q-Link.",
+      "requires": "",
+      "source_repo": "sd88me/mpc-paramater-locks",
+      "license": "MIT"
+     },
+     "assets": {
+      "armv7": {
+       "sha256": "4783041e98fea9cebac62dd2b6029db67cdedcb853005a60f9bf1281d909fef5",
+       "size": 33511,
+       "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.2/StepLock-0.3.2-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "ff435734a92581d858f50678af9c11cce9c52c8c2e7d22545fa6a2ea9da0728a",
+       "size": 34073,
+       "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.2/StepLock-0.3.2-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.2/StepLock-0.3.2-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "Elektron-style parameter locks for the MPC Live III and Akai Force (MPC OS 3.11): hold a step, turn a Q-Link, and that value is locked to the step.\n\n**New in 0.3.2**\n- One download per device, each with an installer and uninstaller for people with SSH access. The script is the same as in 0.3.1.\n\n**Download**\n- **Akai Force:** `StepLock-0.3.2-mpc-armv7.zip`\n- **MPC Live III:** `StepLock-0.3.2-mpc-aarch64.zip`\n\n**Install or update**\n1. Unzip, and copy only the inner `StepLock` folder into `MPC Documents/Devices/` on the MPC's drive, or `Force Documents/Devices/` on a Force. If you're updating, delete the old `StepLock` folder first.\n2. Switch on Preferences > Unverified Controller Scripts, then restart.\n3. Select a plugin track with a clip, hold a step, turn a Q-Link. To clear the locks on a clip, hold steps 15 and 16 for 2 seconds.\n\nOn the Force, press Step Seq and use the step pads in the top four rows (Drum, Melodic or 8x4 mode, 32 steps). Don't lock in Lanes mode: its rows are notes, so a lock can land on the wrong step.\n\n**Updating from 0.1.0:** delete the old `Step Lock` folder (with a space), or the script will be installed twice.\n\nThe script loads a small native library to read a plugin's parameters. Its source and build script are in `native/`.\n",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 6,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC Live III (Gen2)",
+       "firmware": "3.11.0",
+       "date": "2026-12-27"
+      },
+      {
+       "device": "Force (Gen1)",
+       "firmware": "3.11.0.12",
+       "date": "2026-12-27"
+      }
+     ]
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "verified",
+   "verified_on": [
+    "gen1",
+    "gen2"
+   ],
+   "bar_missing": [],
+   "featured": false,
+   "latest": "0.3.2",
+   "latest_beta": null,
+   "updated": "2026-12-27",
+   "added": "2026-12-27",
+   "downloads": 6,
+   "shares_hooks": []
+  }
+ ]
 }

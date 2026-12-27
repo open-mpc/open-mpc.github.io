@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T12:47:31Z",
+ "generated": "2026-12-27T14:27:36Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 21
+   "downloads": 23
   },
   {
    "id": "chordspace-droner",
@@ -980,7 +980,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ELPAKO MUSIC - VST - FAT', it holds ['ELPAKO MUSIC - VST - FAT', 'FAT-1.0.1-User-Guide-EN.pdf', 'FAT-1.0.1-User-Guide-RU.pdf']"
      ],
-     "downloads": 22,
+     "downloads": 23,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1007,7 +1007,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 22
+   "downloads": 23
   },
   {
    "id": "cristobaldion-fusion",
@@ -2602,7 +2602,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 2,
+     "downloads": 4,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2797,7 +2797,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 134
+   "downloads": 136
   },
   {
    "id": "lw-master1",
@@ -13666,7 +13666,7 @@
      "notes": "# Vintage Vocoder 1.7.1 for Open MPC\n\nThese SDK packages contain the same Vintage Vocoder 1.7.1 binaries as the [RAW release](https://github.com/taylormadeapps/raw-mpc-catalogue/releases/tag/vintage-vocoder-mpc-v1.7.1). Each ZIP includes both Gen 1 and Gen 2 builds for MPC OS 3.10.1 or later with External Plugin Support enabled.\n\n**Vintage Vocoder FX** is a stereo insert. Use it on its own with the internal oscillators or split routing. To play the carrier from pads, keys or a sequence, install **Vintage Vocoder Sender** as well. Load Sender on a Plugin track and set the FX carrier to MIDI.\n\nIf you already have 1.7.1 installed through RAW, you can keep using it. Avoid duplicate copies on connected drives. [Setup and downloads](https://mpc.ruminantaudioworks.com/vintage-vocoder/) \u00b7 [Report a problem](https://github.com/taylormadeapps/raw-mpc-catalogue/issues)\n\n## SHA-256\n\n```text\ncba8bfbeb2699685db58eee75fb08d1ed5a51dd98546b4b5914cd0999599da4a  Vintage-Vocoder-FX-1.7.1-mpc-sdk.zip\n2ddbe7dbd6e85c6c94785a92afaf97cc09dc52632a5a25eb3de46e7860ee6c42  Vintage-Vocoder-Sender-1.7.1-mpc-sdk.zip\n```\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 96,
+     "downloads": 97,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13693,7 +13693,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-18",
-   "downloads": 96
+   "downloads": 97
   },
   {
    "id": "vintage-vocoder-sender",
