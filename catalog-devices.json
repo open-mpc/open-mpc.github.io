@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T14:27:39Z",
+ "generated": "2026-12-27T20:34:49Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -103,7 +103,7 @@
      "notes": "Elektron-style parameter locks for the MPC Live III and Akai Force (MPC OS 3.11): hold a step, turn a Q-Link, and that value is locked to the step.\n\n**New in 0.3.2**\n- One download per device, each with an installer and uninstaller for people with SSH access. The script is the same as in 0.3.1.\n\n**Download**\n- **Akai Force:** `StepLock-0.3.2-mpc-armv7.zip`\n- **MPC Live III:** `StepLock-0.3.2-mpc-aarch64.zip`\n\n**Install or update**\n1. Unzip, and copy only the inner `StepLock` folder into `MPC Documents/Devices/` on the MPC's drive, or `Force Documents/Devices/` on a Force. If you're updating, delete the old `StepLock` folder first.\n2. Switch on Preferences > Unverified Controller Scripts, then restart.\n3. Select a plugin track with a clip, hold a step, turn a Q-Link. To clear the locks on a clip, hold steps 15 and 16 for 2 seconds.\n\nOn the Force, press Step Seq and use the step pads in the top four rows (Drum, Melodic or 8x4 mode, 32 steps). Don't lock in Lanes mode: its rows are notes, so a lock can land on the wrong step.\n\n**Updating from 0.1.0:** delete the old `Step Lock` folder (with a space), or the script will be installed twice.\n\nThe script loads a small native library to read a plugin's parameters. Its source and build script are in `native/`.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 6,
+     "downloads": 11,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -136,7 +136,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 6,
+   "downloads": 11,
    "shares_hooks": []
   }
  ]
