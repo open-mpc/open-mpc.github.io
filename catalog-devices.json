@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T20:50:28Z",
+ "generated": "2026-12-27T21:59:37Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -21,6 +21,225 @@
   "archived": "the source repo is archived: unarchive it, or hand the plugin to a new maintainer"
  },
  "plugins": [
+  {
+   "id": "komplete-kontrol-m32",
+   "name": "Komplete Kontrol M32",
+   "author": "anthonytheinventor",
+   "repo": "anthonytheinventor/m32-mpc",
+   "kind": "addin",
+   "license": "MIT",
+   "summary": "Use a Komplete Kontrol M32 as a full controller. The knobs drive all 16 Q-Links, an 8-track mixer and track controls, the buttons and lights follow the MPC, and the keyboard's screen shows names and values. Runs a program as root to reach the buttons, lights and screen. Needs UNVERIFIED CONTROLLER SCRIPTS on. Tested on MPC OS 3.11.",
+   "layout": "devices",
+   "folder": "Komplete-Kontrol-M32",
+   "scripts": [
+    "kompleteKontrolM32",
+    "kompleteKontrolM32Controls"
+   ],
+   "screenshot": "https://raw.githubusercontent.com/anthonytheinventor/m32-mpc/v1.5.0/docs/m32-screen.png",
+   "style": "control",
+   "min_os": "3.11",
+   "tags": [
+    "controller",
+    "q-links",
+    "mixer",
+    "transport"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.5.1",
+     "size": 36592,
+     "defer": true,
+     "sha256": "85e47f6f77a4f7dec9ec973b6c616bb38e2c4a50af775639be17f4791f669470",
+     "param_compat": 1,
+     "max_glibc": "2.34",
+     "cpu": null,
+     "requires": "A Native Instruments Komplete Kontrol M32, connected by USB.",
+     "manifest": {
+      "schema": 1,
+      "id": "komplete-kontrol-m32",
+      "name": "Komplete Kontrol M32",
+      "version": "1.5.1",
+      "param_compat": 1,
+      "kind": "addin",
+      "layout": "devices",
+      "folder": "Komplete-Kontrol-M32",
+      "scripts": [
+       "kompleteKontrolM32",
+       "kompleteKontrolM32Controls"
+      ],
+      "native": [
+       "libm32launch.so",
+       "m32helper"
+      ],
+      "files": [
+       "LICENSE",
+       "kompleteKontrolM32.ini",
+       "kompleteKontrolM32.lua",
+       "kompleteKontrolM32Controls.ini",
+       "kompleteKontrolM32Controls.lua",
+       "libm32launch.so",
+       "m32helper"
+      ],
+      "arch": "armv7",
+      "max_glibc": "2.34",
+      "min_os": "3.11",
+      "about": "Use a Native Instruments Komplete Kontrol M32 as a full controller, with its own screen.",
+      "requires": "A Native Instruments Komplete Kontrol M32, connected by USB.",
+      "source_repo": "anthonytheinventor/m32-mpc",
+      "license": "MIT"
+     },
+     "flags": {
+      "Komplete-Kontrol-M32/libm32launch.so": {
+       "runs programs": [
+        "posix_spawn"
+       ]
+      },
+      "Komplete-Kontrol-M32/m32helper": {
+       "network": [
+        "bind",
+        "socket"
+       ],
+       "runs programs": [
+        "fork"
+       ]
+      }
+     },
+     "assets": {
+      "armv7": {
+       "sha256": "85e47f6f77a4f7dec9ec973b6c616bb38e2c4a50af775639be17f4791f669470",
+       "size": 36592,
+       "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.1/Komplete-Kontrol-M32-1.5.1-mpc-armv7.zip"
+      }
+     },
+     "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.1/Komplete-Kontrol-M32-1.5.1-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "Version 1.5.1 improves how the M32's helper program starts.\n\n- **The helper keeps to itself:** an MPC with add-ins passes them on to the programs it starts. The M32's helper now starts without them, so other add-ins can't interfere with your keyboard.\n- **Better installer for the Force:** `install.sh` now picks **Force Documents** on an Akai Force, even when the drive also has an **MPC Documents** folder.\n\nThe controls, lights, and screens work as in 1.5.0.\n\n**Updating from 1.5.0:** replace the **Komplete-Kontrol-M32** folder with the new one, or run `install.sh` again. **Updating from 1.4.0 or earlier:** delete the old **Komplete Kontrol M32** folder from `MPC Documents/Devices` first.\n\nChoose `armv7` for a Gen 1 MPC, such as the MPC One+ or Live II, or `aarch64` for a Gen 2 MPC, such as the Live III or One G2. The [README](https://github.com/anthonytheinventor/m32-mpc#install) has each step.\n",
+     "yanked": false,
+     "warnings": [
+      "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
+      "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
+     ],
+     "downloads": 2,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC One+ (Gen1)",
+       "firmware": "3.11.0.12",
+       "date": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "version": "1.5.0",
+     "size": 35967,
+     "defer": true,
+     "sha256": "6a95b6880cfc90ecffd5e7c56c1397c43608b6880946337c5d84d43bc3bf020d",
+     "param_compat": 1,
+     "max_glibc": "2.34",
+     "cpu": null,
+     "requires": "A Native Instruments Komplete Kontrol M32, connected by USB.",
+     "manifest": {
+      "schema": 1,
+      "id": "komplete-kontrol-m32",
+      "name": "Komplete Kontrol M32",
+      "version": "1.5.0",
+      "param_compat": 1,
+      "kind": "addin",
+      "layout": "devices",
+      "folder": "Komplete-Kontrol-M32",
+      "scripts": [
+       "kompleteKontrolM32",
+       "kompleteKontrolM32Controls"
+      ],
+      "native": [
+       "libm32launch.so",
+       "m32helper"
+      ],
+      "files": [
+       "LICENSE",
+       "kompleteKontrolM32.ini",
+       "kompleteKontrolM32.lua",
+       "kompleteKontrolM32Controls.ini",
+       "kompleteKontrolM32Controls.lua",
+       "libm32launch.so",
+       "m32helper"
+      ],
+      "arch": "armv7",
+      "max_glibc": "2.34",
+      "min_os": "3.11",
+      "about": "Use a Native Instruments Komplete Kontrol M32 as a full controller, with its own screen.",
+      "requires": "A Native Instruments Komplete Kontrol M32, connected by USB.",
+      "source_repo": "anthonytheinventor/m32-mpc",
+      "license": "MIT"
+     },
+     "flags": {
+      "Komplete-Kontrol-M32/libm32launch.so": {
+       "runs programs": [
+        "posix_spawn"
+       ]
+      },
+      "Komplete-Kontrol-M32/m32helper": {
+       "network": [
+        "bind",
+        "socket"
+       ],
+       "runs programs": [
+        "fork"
+       ]
+      }
+     },
+     "assets": {
+      "armv7": {
+       "sha256": "6a95b6880cfc90ecffd5e7c56c1397c43608b6880946337c5d84d43bc3bf020d",
+       "size": 35967,
+       "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.0/Komplete-Kontrol-M32-1.5.0-mpc-armv7.zip"
+      }
+     },
+     "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.0/Komplete-Kontrol-M32-1.5.0-mpc-armv7.zip",
+     "date": "2026-12-26",
+     "channel": "stable",
+     "notes": "Version 1.5.0 fixes a volume bug and comes in a new package.\n\n- **Volume stays with its track:** when you turned Volume on the Perform page and changed tracks right away, the new track could jump to the old track's volume. Each track now keeps its own volume. Pan and the sends also start from the new track's own values.\n- **One zip for each MPC generation:** choose `armv7` for a Gen 1 MPC, such as the MPC One+ or Live II, or `aarch64` for a Gen 2 MPC, such as the Live III or One G2.\n- **Installer and uninstaller:** if you reach your MPC over SSH, `install.sh` copies the files, checks them, and restarts the MPC app. When you update, it keeps a copy of any script you edited.\n\nYou need MPC OS 3.11 or later.\n\n**Updating from 1.4.0 or earlier:** delete the old **Komplete Kontrol M32** folder from `MPC Documents/Devices` first. The new folder is called **Komplete-Kontrol-M32**, and the MPC loads only one copy of each script.\n\nTo install, unzip the file for your MPC, copy the **Komplete-Kontrol-M32** folder into `MPC Documents/Devices` on the MPC's internal storage, turn on Unverified Controller Scripts, and connect the M32. The [README](https://github.com/anthonytheinventor/m32-mpc#install) has each step.\n",
+     "yanked": false,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
+      "devices-lib.sh differs from this repo's current template (older release tool, or modified): review it",
+      "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
+      "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
+     ],
+     "downloads": 9,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC One+ (Gen1)",
+       "firmware": "3.11.0.12",
+       "date": "2026-12-27"
+      }
+     ]
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "verified",
+   "verified_on": [
+    "gen1"
+   ],
+   "bar_missing": [],
+   "featured": false,
+   "latest": "1.5.1",
+   "latest_beta": null,
+   "updated": "2026-12-27",
+   "added": "2026-12-27",
+   "downloads": 11,
+   "shares_hooks": []
+  },
   {
    "id": "steplock",
    "name": "Step Lock (Live III + Force)",
@@ -102,8 +321,11 @@
      "channel": "stable",
      "notes": "Elektron-style parameter locks for the MPC Live III and Akai Force (MPC OS 3.11): hold a step, turn a Q-Link, and that value is locked to the step.\n\n**New in 0.3.2**\n- One download per device, each with an installer and uninstaller for people with SSH access. The script is the same as in 0.3.1.\n\n**Download**\n- **Akai Force:** `StepLock-0.3.2-mpc-armv7.zip`\n- **MPC Live III:** `StepLock-0.3.2-mpc-aarch64.zip`\n\n**Install or update**\n1. Unzip, and copy only the inner `StepLock` folder into `MPC Documents/Devices/` on the MPC's drive, or `Force Documents/Devices/` on a Force. If you're updating, delete the old `StepLock` folder first.\n2. Switch on Preferences > Unverified Controller Scripts, then restart.\n3. Select a plugin track with a clip, hold a step, turn a Q-Link. To clear the locks on a clip, hold steps 15 and 16 for 2 seconds.\n\nOn the Force, press Step Seq and use the step pads in the top four rows (Drum, Melodic or 8x4 mode, 32 steps). Don't lock in Lanes mode: its rows are notes, so a lock can land on the wrong step.\n\n**Updating from 0.1.0:** delete the old `Step Lock` folder (with a space), or the script will be installed twice.\n\nThe script loads a small native library to read a plugin's parameters. Its source and build script are in `native/`.\n",
      "yanked": false,
-     "warnings": [],
-     "downloads": 11,
+     "warnings": [
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
+      "devices-lib.sh differs from this repo's current template (older release tool, or modified): review it"
+     ],
+     "downloads": 13,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -136,7 +358,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 11,
+   "downloads": 13,
    "shares_hooks": []
   }
  ]
