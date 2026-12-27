@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T03:06:53Z",
+ "generated": "2026-12-27T03:58:15Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 13
+   "downloads": 14
   },
   {
    "id": "chordspace-droner",
@@ -1106,7 +1106,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 127,
+     "downloads": 128,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1133,7 +1133,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 127
+   "downloads": 128
   },
   {
    "id": "cristobaldion-g-force-384",
@@ -1692,7 +1692,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 128,
+     "downloads": 129,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1802,7 +1802,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 227
+   "downloads": 228
   },
   {
    "id": "lw-chill",
@@ -3138,7 +3138,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3246,7 +3246,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 85
+   "downloads": 86
   },
   {
    "id": "lw-stripe500",
@@ -11570,7 +11570,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 125,
+     "downloads": 126,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11597,7 +11597,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 125
+   "downloads": 126
   },
   {
    "id": "cristobaldion-mpl-1",
@@ -11691,7 +11691,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-1', it holds ['Chris (Cristobal) Dion - VST - MPL-1', 'INSTALL.txt', 'README.md']"
      ],
-     "downloads": 15,
+     "downloads": 16,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11968,7 +11968,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-15",
-   "downloads": 290
+   "downloads": 291
   },
   {
    "id": "rheezo-drums",
@@ -13043,7 +13043,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 130,
+     "downloads": 131,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -13070,7 +13070,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 130
+   "downloads": 131
   },
   {
    "id": "summit",
