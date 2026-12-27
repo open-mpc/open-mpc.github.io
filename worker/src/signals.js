@@ -18,8 +18,8 @@ async function body(request) {
 }
 const str = (v, what, re) => { if (typeof v !== 'string' || !re.test(v.trim())) throw new Refusal(400, 'Check ' + what + '.'); return v.trim() }
 
-async function plugin(env, id, version) {
-  const known = await knownPlugins(env)
+async function plugin(env, id, version, others = false) {   // others: apps and controller scripts count too (likes and reports)
+  const known = await knownPlugins(env, others)
   if (!known) throw new Refusal(503, 'The catalog could not be read; try again later.')
   const versions = known.get(id)
   if (!versions) throw new Refusal(400, 'Unknown plugin.')
@@ -75,7 +75,7 @@ export async function signalRoute(request, env, auth, path) {
   if (path === '/api/like' && (m === 'POST' || m === 'DELETE')) {
     const id = str((await body(request)).plugin, 'the plugin', /^[a-z0-9][a-z0-9-]{0,63}$/)
     if (m === 'DELETE') { await db.prepare('DELETE FROM likes WHERE plugin_id = ? AND user_id = ?').bind(id, me).run(); return { ok: true } }
-    await plugin(env, id)
+    await plugin(env, id, undefined, true)
     if (await overLimit(db, 'likes', me, LIMITS.likesPerDay)) throw new Refusal(429, 'Too many likes today; try again tomorrow.')
     await db.prepare('INSERT INTO likes (plugin_id, user_id) VALUES (?, ?) ON CONFLICT DO NOTHING').bind(id, me).run()
     return { ok: true }
@@ -85,7 +85,7 @@ export async function signalRoute(request, env, auth, path) {
     const id = str(b.plugin, 'the plugin', /^[a-z0-9][a-z0-9-]{0,63}$/), version = str(b.version, 'the version', /^[\w.+-]{1,64}$/)
     const device = str(b.device, 'the device', DEVICE), os = str(b.os, 'the OS version', OS)
     if (m === 'DELETE') { await db.prepare('DELETE FROM working_reports WHERE user_id = ? AND plugin_id = ? AND version = ? AND device = ? AND os = ?').bind(me, id, version, device, os).run(); return { ok: true } }
-    await plugin(env, id, version)
+    await plugin(env, id, version, true)
     if (await overLimit(db, 'working_reports', me, LIMITS.reportsPerDay)) throw new Refusal(429, 'Too many reports today; try again tomorrow.')
     const r = await db.prepare('INSERT INTO working_reports (id, user_id, plugin_id, version, device, os) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT DO NOTHING')
       .bind(crypto.randomUUID(), me, id, version, device, os).run()
