@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T06:40:31Z",
+ "generated": "2026-12-27T10:37:15Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 18,
+     "downloads": 19,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 18
+   "downloads": 19
   },
   {
    "id": "chordspace-droner",
@@ -618,7 +618,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ChordSpace - VST - Droner', it holds ['ChordSpace - VST - Droner', 'INSTALL.txt']"
      ],
-     "downloads": 71,
+     "downloads": 72,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -652,7 +652,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 71
+   "downloads": 72
   },
   {
    "id": "creaturesx8",
@@ -980,7 +980,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ELPAKO MUSIC - VST - FAT', it holds ['ELPAKO MUSIC - VST - FAT', 'FAT-1.0.1-User-Guide-EN.pdf', 'FAT-1.0.1-User-Guide-RU.pdf']"
      ],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1007,7 +1007,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 21
+   "downloads": 22
   },
   {
    "id": "cristobaldion-fusion",
@@ -1826,6 +1826,91 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "1.0.2",
+     "size": 21266976,
+     "defer": true,
+     "sha256": "4bdc7e10fe7bba9f30bd3e8832a38abfa2481f3f60e34fb49f1d745162266f7e",
+     "param_compat": 1,
+     "max_glibc": "2.30",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-chill",
+      "name": "LW DYN CHILL Resonance",
+      "version": "1.0.2",
+      "kind": "effect",
+      "uid": "4c774368",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lwchill-arm32.so",
+      "skin": "LIVEWIRED - VST - LW DYN CHILL Resonance",
+      "folder": "portable/LIVEWIRED - VST - LW DYN CHILL Resonance",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.30",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "LW-CHILL for AKAI MPC: dynamic resonance suppressor. Finds harsh, ringing frequencies in real time and pulls only those down, the rest of the sound stays untouched. Depth, Sharpness, Selectivity, Soft/Hard mode, two movable sensitivity bands, Attack, Release, frequency range, Linked/Stereo/Mid-Side, Delta listen, HQ/Eco quality. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "4bdc7e10fe7bba9f30bd3e8832a38abfa2481f3f60e34fb49f1d745162266f7e",
+       "size": 21266976,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.2-951592977-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "666a2555c5cdacd9411eb2a4c97898849398877be0c4d33d04b631a663744656",
+       "size": 21280086,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.2-951592977-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-chill-v1.0.2/lw-chill-1.0.2-mpc-sdk.zip",
+       "size": 21433443,
+       "sha256": "27907cb2f86212a7711b0193d57a2251476ae6b6b9d1ad9ed9fe856ea19c5a4b"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-chill-1.0.2-951592977-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/k1.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW DYN CHILL Resonance"
+     }
+    },
+    {
      "version": "1.0.1",
      "size": 21266897,
      "defer": true,
@@ -1901,7 +1986,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2009,11 +2094,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "1.0.1",
+   "latest": "1.0.2",
    "latest_beta": null,
-   "updated": "2026-12-22",
+   "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 99
+   "downloads": 100
   },
   {
    "id": "lw-comb",
@@ -2108,7 +2193,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 49,
+     "downloads": 50,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2216,7 +2301,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 99
+   "downloads": 100
   },
   {
    "id": "lw-duophase",
@@ -2443,6 +2528,90 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "0.9.5",
+     "size": 2684032,
+     "defer": true,
+     "sha256": "864a690e8843938db85bb94b9cdbf20478b2fe75210dd16f92a8430e6f1b78fd",
+     "param_compat": 0,
+     "max_glibc": "2.30",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lw-master",
+      "name": "LW MASTER Mastering Suite",
+      "version": "0.9.5",
+      "kind": "effect",
+      "uid": "4c774d73",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lw-master-arm32.so",
+      "skin": "LIVEWIRED - VST - LW MASTER Mastering Suite",
+      "folder": "portable/LIVEWIRED - VST - LW MASTER Mastering Suite",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.30",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "LW MASTER Mastering Suite: mastering suite for a master project. TONE (six-band EQ with live graph, adaptive balance towards a target curve, low end), four-band DYN, IMPACT, DETAIL and IMAGER, COLOUR, look-ahead true-peak LIMITER, loudness and true-peak meters, LEARN assistant. Own DSP and own design. Not affiliated with or endorsed by any hardware or software manufacturer; all trademarks belong to their owners.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, image, overlayType, polarityType, scaleType, showMinusSign, withNumbers, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "864a690e8843938db85bb94b9cdbf20478b2fe75210dd16f92a8430e6f1b78fd",
+       "size": 2684032,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.5-951595263-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "aa445a500d4aa200fe91e124fef93496984682f8a4ad8e168d3a0695f1d1049e",
+       "size": 2697654,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.5-951595263-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lw-master-v0.9.5/lw-master-0.9.5-mpc-sdk.zip",
+       "size": 2988174,
+       "sha256": "ac4f226b9d03c20f511250d9f90f00f2af6ba3c1f59620d5b7c8797571a06142"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lw-master-0.9.5-951595263-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [
+      "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
+      "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW MASTER Mastering Suite"
+     }
+    },
+    {
      "version": "0.9.4",
      "size": 2683997,
      "defer": true,
@@ -2517,7 +2686,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 71,
+     "downloads": 72,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2624,11 +2793,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "0.9.4",
+   "latest": "0.9.5",
    "latest_beta": null,
-   "updated": "2026-12-22",
+   "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 131
+   "downloads": 132
   },
   {
    "id": "lw-master1",
@@ -2727,7 +2896,7 @@
       "Plugin Skins/m_grg.png is 16400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_loud.png is 29200 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2839,7 +3008,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 119
+   "downloads": 120
   },
   {
    "id": "lw-raum",
@@ -3545,7 +3714,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 58,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3734,7 +3903,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 154
+   "downloads": 155
   },
   {
    "id": "lw1580",
@@ -4398,7 +4567,7 @@
      "warnings": [
       "Plugin Skins/knob_big.png is 17372 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 63,
+     "downloads": 64,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4591,7 +4760,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 161
+   "downloads": 162
   },
   {
    "id": "lw201",
@@ -5172,7 +5341,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 61,
+     "downloads": 62,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5361,7 +5530,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 177
+   "downloads": 178
   },
   {
    "id": "lw3005",
@@ -5658,7 +5827,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 50,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5766,7 +5935,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 94
+   "downloads": 96
   },
   {
    "id": "lw45",
@@ -5862,7 +6031,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5970,7 +6139,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 94
+   "downloads": 95
   },
   {
    "id": "lw4k",
@@ -6065,7 +6234,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6254,7 +6423,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 131
+   "downloads": 132
   },
   {
    "id": "lw670",
@@ -6355,7 +6524,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6554,7 +6723,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 133
+   "downloads": 134
   },
   {
    "id": "lw73",
@@ -6652,7 +6821,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 54,
+     "downloads": 55,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6845,7 +7014,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 139
+   "downloads": 140
   },
   {
    "id": "lw808od",
@@ -7727,9 +7896,9 @@
    "versions": [
     {
      "version": "1.2.7",
-     "size": 6360127,
+     "size": 6361172,
      "defer": true,
-     "sha256": "472fc5ec19117b2874d7ed69c0912377a3fc6249b87e0fc9a98783fad2f4aff3",
+     "sha256": "997e59c6a98ccbeab80ecb95635b0960e312dc0833550a96c397d91b38d7f62f",
      "param_compat": 1,
      "max_glibc": "2.30",
      "cpu": null,
@@ -7775,23 +7944,23 @@
      ],
      "assets": {
       "armv7": {
-       "sha256": "472fc5ec19117b2874d7ed69c0912377a3fc6249b87e0fc9a98783fad2f4aff3",
-       "size": 6360127,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-921340918-mpc-armv7.zip"
+       "sha256": "997e59c6a98ccbeab80ecb95635b0960e312dc0833550a96c397d91b38d7f62f",
+       "size": 6361172,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-951600091-mpc-armv7.zip"
       },
       "aarch64": {
-       "sha256": "efd3816e89b303802a11b4b73bc8cb946a1269e3b950c58add7c9366f98aa9da",
-       "size": 6390653,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-921340918-mpc-aarch64.zip"
+       "sha256": "d77ecde33c24f6f6f77d1ccbf94e5c94a2b36310d3c2a65592d02c0143f432e9",
+       "size": 6391698,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-951600091-mpc-aarch64.zip"
       },
       "sdk": {
        "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lwbass-v1.2.7/lwbass-1.2.7-mpc-sdk.zip",
-       "size": 6633868,
-       "sha256": "8faa025516f54028ef0340d72b2b880d2808d59e57170539c05c92ae6043e34f"
+       "size": 6634775,
+       "sha256": "4b25e8f9aea3f1ed49ea9202a959e02b716f32209a5847e7ec41ff08396b3f99"
       }
      },
      "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-921340918-mpc-armv7.zip",
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbass-1.2.7-951600091-mpc-armv7.zip",
      "date": "2026-12-22",
      "channel": "stable",
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
@@ -7799,7 +7968,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 20088 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 56,
+     "downloads": 0,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7992,7 +8161,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 136
+   "downloads": 80
   },
   {
    "id": "lwbe",
@@ -8017,9 +8186,9 @@
    "versions": [
     {
      "version": "1.4.5",
-     "size": 26714166,
+     "size": 26715221,
      "defer": true,
-     "sha256": "767bd247fe927f6d4f3a11e081aefd15bcb1eb079b0adb6a6370822e9fb02789",
+     "sha256": "716ba4ba47e55bfdbbb0e8c17f325a27b2cc47f53e544e41c323879b8e21d62b",
      "param_compat": 1,
      "max_glibc": "2.30",
      "cpu": null,
@@ -8065,29 +8234,29 @@
      ],
      "assets": {
       "armv7": {
-       "sha256": "767bd247fe927f6d4f3a11e081aefd15bcb1eb079b0adb6a6370822e9fb02789",
-       "size": 26714166,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-921340135-mpc-armv7.zip"
+       "sha256": "716ba4ba47e55bfdbbb0e8c17f325a27b2cc47f53e544e41c323879b8e21d62b",
+       "size": 26715221,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-951597951-mpc-armv7.zip"
       },
       "aarch64": {
-       "sha256": "dcfb3f85e4ab1cb3910855b997a52a7338b79e8ab60ea9dcd7b03c7921c92ebd",
-       "size": 26744343,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-921340135-mpc-aarch64.zip"
+       "sha256": "0da8b1ecd2826e0fdcf4e26c6b39b2b213e2aa9c6f40a07a8b815a3905d35a82",
+       "size": 26745397,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-951597951-mpc-aarch64.zip"
       },
       "sdk": {
        "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lwbe-v1.4.5/lwbe-1.4.5-mpc-sdk.zip",
-       "size": 26953155,
-       "sha256": "4de69e4cb9add90de74bf7d1b4fbe04aa8fc35e810a675be379bed4b29572a31"
+       "size": 26954066,
+       "sha256": "55fc6a76811fddc2bef7398e4fa3e3c7fb169dc52a1f9234a1774ad9ccb3c382"
       }
      },
      "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-921340135-mpc-armv7.zip",
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwbe-1.4.5-951597951-mpc-armv7.zip",
      "date": "2026-12-22",
      "channel": "stable",
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 42,
+     "downloads": 0,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8276,7 +8445,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 98
+   "downloads": 56
   },
   {
    "id": "lwds",
@@ -8372,7 +8541,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8561,7 +8730,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 102
+   "downloads": 104
   },
   {
    "id": "lwfat",
@@ -8658,7 +8827,7 @@
      "warnings": [
       "Plugin Skins/knob_dial.png is 30856 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 48,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8768,7 +8937,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 79
+   "downloads": 82
   },
   {
    "id": "lwm5",
@@ -9153,7 +9322,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9261,7 +9430,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 80
+   "downloads": 81
   },
   {
    "id": "lwmtr",
@@ -9355,7 +9524,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9544,7 +9713,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 106
+   "downloads": 107
   },
   {
    "id": "lwp1a",
@@ -9640,7 +9809,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 50,
+     "downloads": 51,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9829,7 +9998,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 106
+   "downloads": 107
   },
   {
    "id": "lwplx",
@@ -9854,9 +10023,9 @@
    "versions": [
     {
      "version": "1.2.7",
-     "size": 5875316,
+     "size": 5876380,
      "defer": true,
-     "sha256": "d57ba26d47719e2dcdadc29a4c55257fc76310830fdfe821b2474515651e0867",
+     "sha256": "faa4c504010a32dc750dfd97e3b6a024de8cbb87c58755381acb32b747391cf5",
      "param_compat": 1,
      "max_glibc": "2.30",
      "cpu": null,
@@ -9902,29 +10071,29 @@
      ],
      "assets": {
       "armv7": {
-       "sha256": "d57ba26d47719e2dcdadc29a4c55257fc76310830fdfe821b2474515651e0867",
-       "size": 5875316,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-921339677-mpc-armv7.zip"
+       "sha256": "faa4c504010a32dc750dfd97e3b6a024de8cbb87c58755381acb32b747391cf5",
+       "size": 5876380,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-951599726-mpc-armv7.zip"
       },
       "aarch64": {
-       "sha256": "838d3b0cf1a931bad2f60fea3cfbd771eb32be96c2f1d959a52bc1660181e0c7",
-       "size": 5905664,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-921339677-mpc-aarch64.zip"
+       "sha256": "070745bf2cc5399859bc3bb9687d7ba2cdb731542fbf5474f961a52feeb16d18",
+       "size": 5906727,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-951599726-mpc-aarch64.zip"
       },
       "sdk": {
        "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lwplx-v1.2.7/lwplx-1.2.7-mpc-sdk.zip",
-       "size": 6186986,
-       "sha256": "c1a4bb318f16ad2d1f7ac1dc3903c7afd22374e3cab03a6975971883d6696e7f"
+       "size": 6187901,
+       "sha256": "0e6921662b86f8943dacd06275a8139f8fc61d55b4faca5ae3cbf92b6aa13129"
       }
      },
      "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-921339677-mpc-armv7.zip",
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwplx-1.2.7-951599726-mpc-armv7.zip",
      "date": "2026-12-22",
      "channel": "stable",
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 47,
+     "downloads": 0,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10113,7 +10282,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 101
+   "downloads": 54
   },
   {
    "id": "lwq",
@@ -10135,6 +10304,87 @@
    "source_available": false,
    "distribution": "release",
    "versions": [
+    {
+     "version": "0.9.11",
+     "size": 2586092,
+     "defer": true,
+     "sha256": "192ddc1e0f2a9e6d63ff0556eca50b950391fb2cd1a0a636a074a1747856d76e",
+     "param_compat": 0,
+     "max_glibc": "2.30",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "lwq",
+      "name": "LW EQ Q Dynamic",
+      "version": "0.9.11",
+      "kind": "effect",
+      "uid": "4c775164",
+      "manufacturer": "LIVEWIRED",
+      "layout": "portable",
+      "so": "VST/lwq-arm32.so",
+      "skin": "LIVEWIRED - VST - LW EQ Q Dynamic",
+      "folder": "portable/LIVEWIRED - VST - LW EQ Q Dynamic",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.30",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 0,
+      "about": "LWQ: 8-band dynamic parametric equaliser. Bell, shelves, cuts up to 96 dB/oct, notch, band pass, tilt; stereo/left/right/mid/side per band; dynamics per band. Zero latency. Not affiliated with or endorsed by any manufacturer.",
+      "requires": "",
+      "source_repo": "Ygetm999/Ygetm999-lw-manager-packages",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, image, overlayType, polarityType, scaleType, showMinusSign, withNumbers, xPositionHandle, yPositionHandle",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "192ddc1e0f2a9e6d63ff0556eca50b950391fb2cd1a0a636a074a1747856d76e",
+       "size": 2586092,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwq-0.9.11-951592589-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "fcf64079e0cd376a293371cb2fff4de587bb16683105b1fadc35a332308d0a3d",
+       "size": 2600824,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwq-0.9.11-951592589-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lwq-v0.9.11/lwq-0.9.11-mpc-sdk.zip",
+       "size": 2808009,
+       "sha256": "f81ee071c23b9587d3a83c62589e32f346b37306b49e5afa7d29a396d57d6aaa"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwq-0.9.11-951592589-mpc-armv7.zip",
+     "date": "2026-12-27",
+     "channel": "stable",
+     "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "LIVEWIRED - VST - LW EQ Q Dynamic"
+     }
+    },
     {
      "version": "0.9.10",
      "size": 2586059,
@@ -10392,9 +10642,9 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "0.9.10",
+   "latest": "0.9.11",
    "latest_beta": null,
-   "updated": "2026-12-22",
+   "updated": "2026-12-27",
    "added": "2026-12-20",
    "downloads": 173
   },
@@ -10494,7 +10744,7 @@
       "Plugin Skins/fader.png is 29484 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/knob_freq.png is 20250 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 52,
+     "downloads": 53,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10605,7 +10855,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 82
+   "downloads": 83
   },
   {
    "id": "lwrect",
@@ -10630,9 +10880,9 @@
    "versions": [
     {
      "version": "1.4.4",
-     "size": 12180517,
+     "size": 12181564,
      "defer": true,
-     "sha256": "7e466b9c8359a0d3bf0c7fd44ea5f7c8c810286bd1aed62a044d8c719eaf232d",
+     "sha256": "5356ffe13e44cb9979a4137760d53b6382973b097a8642624915f69ec5aaa50a",
      "param_compat": 1,
      "max_glibc": "2.30",
      "cpu": null,
@@ -10678,23 +10928,23 @@
      ],
      "assets": {
       "armv7": {
-       "sha256": "7e466b9c8359a0d3bf0c7fd44ea5f7c8c810286bd1aed62a044d8c719eaf232d",
-       "size": 12180517,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-921339207-mpc-armv7.zip"
+       "sha256": "5356ffe13e44cb9979a4137760d53b6382973b097a8642624915f69ec5aaa50a",
+       "size": 12181564,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-951601282-mpc-armv7.zip"
       },
       "aarch64": {
-       "sha256": "e7eb5eeeeb619fbfa6bf32db1ae6f9fb0ba5f737fa06393122e97b4ec0cbcd9d",
-       "size": 12211014,
-       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-921339207-mpc-aarch64.zip"
+       "sha256": "b1ce286e6e611d998b2ca4573899d336062068f95292c43ef12389f0a75e7b08",
+       "size": 12212058,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-951601282-mpc-aarch64.zip"
       },
       "sdk": {
        "url": "https://github.com/Ygetm999/Ygetm999-lw-manager-packages/releases/download/lwrect-v1.4.4/lwrect-1.4.4-mpc-sdk.zip",
-       "size": 12430665,
-       "sha256": "60dff4d04d33e95d058ce4db4c5bce90e4aa49c3587f259478ced9cfd51bae25"
+       "size": 12431572,
+       "sha256": "3d3f1ea6d569cf7ee57fe25d7a855734529bfc090eaf7adea53af2e7d7c93e28"
       }
      },
      "gen2": true,
-     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-921339207-mpc-armv7.zip",
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/lwrect-1.4.4-951601282-mpc-armv7.zip",
      "date": "2026-12-22",
      "channel": "stable",
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
@@ -10702,7 +10952,7 @@
      "warnings": [
       "Plugin Skins/knob_gain.png is 17080 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 43,
+     "downloads": 0,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10895,7 +11145,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 97
+   "downloads": 54
   },
   {
    "id": "mewdyfx",
@@ -12616,7 +12866,7 @@
       "Plugin Skins/fader-crete-stab-lin.png is 51054 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "SDK zip not listed: the SDK zip should hold only 'Rheezo - VST - Rheezo Master', it holds ['INSTALL.txt', 'README.md', 'Rheezo - VST - Rheezo Master']"
      ],
-     "downloads": 30,
+     "downloads": 31,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12820,7 +13070,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-13",
-   "downloads": 217
+   "downloads": 218
   },
   {
    "id": "cristobaldion-sonteq",
