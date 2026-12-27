@@ -40,9 +40,11 @@ export async function startFake() {
     if (u.pathname === '/userinfo') return send(200, server.profile)
     if (u.pathname === '/catalog.json') return send(200, CATALOG)
     if (u.pathname === '/catalog-closed.json' && server.closed) return send(200, server.closed)
+    if (server.others && server.others[u.pathname]) return send(200, server.others[u.pathname])
     res.writeHead(404); res.end()
   })
   server.closed = null   // no catalog-closed.json unless a test sets it
+  server.others = null   // no apps or controller lists unless a test sets them
   server.profile = { id: 'p1', sub: 'p1', email: 'fan@example.test', email_verified: true, name: 'Fan' }
   await new Promise(r => server.listen(0, '127.0.0.1', r))
   server.url = 'http://127.0.0.1:' + server.address().port
