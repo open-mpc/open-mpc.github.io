@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-28T02:56:50Z",
+ "generated": "2026-12-28T03:15:30Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -28,14 +28,17 @@
    "repo": "smogrk/60-darkR",
    "kind": "effect",
    "license": "MIT",
-   "summary": "Stereo resonant low-pass filter with drive, selectable bit depth and dry/wet mix. MPC OS 3.10.1+ only. Built for ARMv7 and AArch64; hardware testing pending.",
-   "screenshot": "https://raw.githubusercontent.com/smogrk/60-darkR/v1.3.0/docs/screenshot.png",
+   "summary": "Brooklyn & Harlem 950 edition: stereo HP/LP filters, drive, pitch shift, selectable bit depth, bandwidth and controllable aliasing. MPC OS 3.10.1+ only. ARMv7 and AArch64 builds; hardware testing pending.",
+   "screenshot": "https://raw.githubusercontent.com/smogrk/60-darkR/v2.0.0/docs/screenshot.png",
    "style": "filter-eq",
    "min_os": "3.10.1",
    "tags": [
     "lo-fi",
     "vintage-sampler",
-    "hip-hop"
+    "hip-hop",
+    "saturation",
+    "filter",
+    "dark"
    ],
    "source_available": false,
    "distribution": "release",
@@ -189,7 +192,7 @@
      "notes": "MIT-licensed stereo low-pass effect. ARMv7 and AArch64 SDK builds. Offline simulator: 59 checks passed; SDK validator: zero errors and warnings. Hardware testing pending; no physical compatibility claim.",
      "yanked": false,
      "warnings": [],
-     "downloads": 6,
+     "downloads": 7,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -213,7 +216,7 @@
    "latest_beta": "2.0.0",
    "updated": "2026-12-28",
    "added": "2026-12-27",
-   "downloads": 6
+   "downloads": 7
   },
   {
    "id": "tr-6w6",
@@ -20192,7 +20195,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 563,
+     "downloads": 564,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -20218,7 +20221,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 416
+   "downloads": 417
   },
   {
    "id": "crate-dice",
@@ -21214,7 +21217,7 @@
       "portable/sd88me - VST - Crate Digger/Content/engine/bin/python3/lib/python3.11/lib-dynload/_dbm.cpython-311-arm-linux-gnueabihf.so calls network (accept, bind, connect, getaddrinfo, listen, send, socket): flagged for manual review (the author can explain why)",
       "portable/sd88me - VST - Crate Digger/cratedigger.so calls runs programs (posix_spawn, posix_spawnp): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 139,
+     "downloads": 140,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -24093,7 +24096,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-09-29",
-   "downloads": 32324
+   "downloads": 32325
   },
   {
    "id": "crate-press",
@@ -30342,7 +30345,7 @@
       "Plugin Skins/fader_v_160.png is 20320 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 874,
+     "downloads": 875,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -31298,7 +31301,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-09-29",
-   "downloads": 25011
+   "downloads": 25012
   },
   {
    "id": "op1fx-digital",
@@ -32016,7 +32019,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 432,
+     "downloads": 433,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -32049,7 +32052,7 @@
    "latest_beta": null,
    "updated": "2026-12-12",
    "added": "2026-12-12",
-   "downloads": 318
+   "downloads": 319
   },
   {
    "id": "djfx-looper",
@@ -43939,7 +43942,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1025,
+     "downloads": 1028,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -44036,7 +44039,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 409,
+     "downloads": 410,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -44127,7 +44130,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 464,
+     "downloads": 465,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -44160,7 +44163,7 @@
    "latest_beta": null,
    "updated": "2026-12-07",
    "added": "2026-12-05",
-   "downloads": 1546
+   "downloads": 1550
   },
   {
    "id": "focus-dynamics",
@@ -56438,7 +56441,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 351,
+     "downloads": 352,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -56530,7 +56533,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 478,
+     "downloads": 479,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -56563,7 +56566,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 549
+   "downloads": 551
   },
   {
    "id": "homicide-d",
@@ -56660,7 +56663,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 271,
+     "downloads": 272,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -56742,7 +56745,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 453,
+     "downloads": 454,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -56768,7 +56771,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 510
+   "downloads": 512
   },
   {
    "id": "homicide-s",
@@ -56865,7 +56868,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 258,
+     "downloads": 259,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -56947,7 +56950,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 433,
+     "downloads": 434,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -56973,7 +56976,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 488
+   "downloads": 490
   },
   {
    "id": "howlz",
@@ -67153,7 +67156,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 244,
+     "downloads": 245,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -67358,7 +67361,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-11",
-   "downloads": 604
+   "downloads": 605
   },
   {
    "id": "live-os-launcher",
@@ -75986,7 +75989,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 816,
+     "downloads": 817,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -76065,7 +76068,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 329,
+     "downloads": 330,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -76158,7 +76161,7 @@
    "latest_beta": null,
    "updated": "2026-12-04",
    "added": "2026-12-04",
-   "downloads": 1140
+   "downloads": 1142
   },
   {
    "id": "mantra",
@@ -113037,7 +113040,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 658,
+     "downloads": 659,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -113069,7 +113072,7 @@
    "latest_beta": null,
    "updated": "2026-12-05",
    "added": "2026-12-05",
-   "downloads": 510
+   "downloads": 511
   },
   {
    "id": "nova-audio",
@@ -128564,7 +128567,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "openmpc-pm-shim.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 5,
+     "downloads": 6,
      "depends": [],
      "conflicts": [
       "modeslot"
@@ -129643,7 +129646,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-11-24",
-   "downloads": 3423,
+   "downloads": 3424,
    "shares_hooks": [
     {
      "id": "remote",
@@ -138517,7 +138520,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 347,
+     "downloads": 348,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -139030,7 +139033,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-11-14",
-   "downloads": 3442
+   "downloads": 3443
   },
   {
    "id": "potentialnoise",
@@ -145546,7 +145549,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 587,
+     "downloads": 588,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -146306,7 +146309,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-08",
-   "downloads": 12528
+   "downloads": 12529
   },
   {
    "id": "profit-5",
@@ -146462,7 +146465,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 568,
+     "downloads": 570,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -147395,7 +147398,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-21",
-   "downloads": 9241
+   "downloads": 9243
   },
   {
    "id": "progressor",
@@ -171762,7 +171765,7 @@
      "warnings": [
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 953,
+     "downloads": 954,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -171795,7 +171798,7 @@
    "latest_beta": null,
    "updated": "2026-11-29",
    "added": "2026-11-29",
-   "downloads": 814
+   "downloads": 815
   },
   {
    "id": "strumz",
@@ -175761,8 +175764,8 @@
    "repo": "Safian/SynthyBoyEQ",
    "kind": "effect",
    "license": "AGPL-3.0-or-later",
-   "summary": "Experimental alpha for MPC OS 3.10.1+. 24-band parametric, dynamic and 8192-point spectral EQ with Zero Latency, Natural Phase and Linear Phase modes, 7 analyzer views, EQ Match and True Peak limiter.",
-   "screenshot": "https://raw.githubusercontent.com/Safian/SynthyBoyEQ/371dfcc8981745d9c93cc31fa80081c1a4fc6b00/platform/MPC/UI/Screens/EQPage/xl-eq.png",
+   "summary": "Experimental beta for MPC OS 3.10.1+. 24-band parametric, dynamic and spectral EQ with Zero Latency, Natural Phase and Linear Phase modes, per-band stereo routing, 7 analyzer views, EQ Match, a limiter and 25 factory programs. 0.5.0 does not read settings saved with 0.1.0: note them first.",
+   "screenshot": "https://raw.githubusercontent.com/Safian/SynthyBoyEQ/482a8d7b63ea609775f26165f4cf1beaf41cf82c/platform/MPC/UI/Screens/EQPage/k61-eq.png",
    "style": "filter-eq",
    "min_os": "3.10.1",
    "tags": [
@@ -175888,7 +175891,7 @@
       "portable/SynthyBoy - VST - SynthyBoyEQ/VST/synthyboyeq-arm32.so calls network (recv, send); runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "portable/SynthyBoy - VST - SynthyBoyEQ/VST/synthyboyeq-overlay-gpu-arm32 calls network (recv, send); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 7,
+     "downloads": 9,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -176052,7 +176055,7 @@
    "latest_beta": "0.5.0",
    "updated": "2026-12-28",
    "added": "2026-12-23",
-   "downloads": 62
+   "downloads": 64
   },
   {
    "id": "sysex-bandit",
@@ -196406,7 +196409,7 @@
       "portable/L'Cronx - VST - WEBSHRUB/webshrub.so calls network (connect, recv, send, socket); runs programs (execv, execve, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 640,
+     "downloads": 641,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -196432,7 +196435,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 441
+   "downloads": 442
   },
   {
    "id": "weepz",
@@ -201855,7 +201858,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 198,
+     "downloads": 199,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -201944,7 +201947,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 594,
+     "downloads": 595,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -202046,7 +202049,7 @@
    "latest_beta": "0.2.1",
    "updated": "2026-12-17",
    "added": "2026-12-04",
-   "downloads": 774
+   "downloads": 776
   },
   {
    "id": "piamb",
@@ -203284,7 +203287,7 @@
    "verified_on": [
     "gen1"
    ],
-   "downloads": 81503,
+   "downloads": 81504,
    "updated": "2026-12-15",
    "added": "2026-11-05"
   },
