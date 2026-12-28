@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T22:39:57Z",
+ "generated": "2026-12-28T02:18:56Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -493,7 +493,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 32,
+     "downloads": 35,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -520,7 +520,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 32
+   "downloads": 35
   },
   {
    "id": "chordspace-droner",
@@ -984,7 +984,7 @@
      "warnings": [
       "Plugin Skins/knob_fx.png is 19050 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 6,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1011,7 +1011,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 6
+   "downloads": 11
   },
   {
    "id": "elpako-fat",
@@ -2028,7 +2028,7 @@
       "Plugin Skins/k1b.png is 22826 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/k2.png is 16968 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 17,
+     "downloads": 20,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -2225,7 +2225,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 123
+   "downloads": 126
   },
   {
    "id": "lw-comb",
@@ -2729,7 +2729,7 @@
       "Plugin Skins/m_gr.png is 19600 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/m_lvl.png is 24400 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 11,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3008,7 +3008,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 169
+   "downloads": 176
   },
   {
    "id": "lw-master1",
@@ -5835,7 +5835,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5942,7 +5942,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 98
+   "downloads": 99
   },
   {
    "id": "lw336",
@@ -6038,7 +6038,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6146,7 +6146,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 102
+   "downloads": 103
   },
   {
    "id": "lw45",
@@ -6735,7 +6735,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 55,
+     "downloads": 56,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6934,7 +6934,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 143
+   "downloads": 144
   },
   {
    "id": "lw73",
@@ -7605,7 +7605,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 31916 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 6,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7881,7 +7881,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-21",
-   "downloads": 139
+   "downloads": 140
   },
   {
    "id": "lw9k",
@@ -10670,7 +10670,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 21,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10940,7 +10940,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 201
+   "downloads": 203
   },
   {
    "id": "lwrb",
