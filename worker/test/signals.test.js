@@ -150,7 +150,7 @@ test('a closed-source plugin (catalog-closed.json) takes likes and reports; with
   fake.closed = null
 })
 
-test('apps, companion apps and controller scripts take likes and reports, but are not followed', async () => {
+test('apps, companion apps, controller scripts and scripts with a helper take likes and reports, but are not followed', async () => {
   fake.profile = { id: 'p10', sub: 'p10', email: 'apps@example.test', email_verified: true, name: 'Apps' }
   const c = await signIn(mf, BASE, PAGE)
   const status = async (method, path, body) => (await api(c, method, path, body)).status
@@ -158,8 +158,9 @@ test('apps, companion apps and controller scripts take likes and reports, but ar
   fake.others = {
     '/device_apps.json': { systems: [{ id: 'an-app', version: '3.0.1' }] },
     '/apps.json': { apps: [{ id: 'a-companion', version: 'force-v1.0.4' }] },
-    '/controllers.json': { controllers: [{ id: 'a-script', version: '1.1.0' }, { id: 'acid-303', version: '9.0.0' }] } }
-  for (const [id, version] of [['an-app', '3.0.1'], ['a-companion', 'force-v1.0.4'], ['a-script', '1.1.0']]) {
+    '/controllers.json': { controllers: [{ id: 'a-script', version: '1.1.0' }, { id: 'acid-303', version: '9.0.0' }] },
+    '/catalog-devices.json': { plugins: [{ id: 'a-helper', versions: [{ version: '1.5.1' }, { version: '1.5.0' }] }] } }
+  for (const [id, version] of [['an-app', '3.0.1'], ['a-companion', 'force-v1.0.4'], ['a-script', '1.1.0'], ['a-helper', '1.5.0'], ['a-helper', '1.5.1']]) {
     assert.equal(await status('POST', '/api/like', { plugin: id }), 200, id)
     assert.equal(await status('POST', '/api/working', { ...rep, plugin: id, version }), 200, id)
     assert.equal(await status('POST', '/api/working', { ...rep, plugin: id, version: '0.0.1' }), 400, id)

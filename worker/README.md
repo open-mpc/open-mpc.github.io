@@ -46,7 +46,7 @@ no mail sender or domain. Limits: 300 follows per person. Deleting the account r
 | `POST` / `DELETE /api/like` | `{plugin}` |
 | `DELETE /api/me` | `{"confirm":"delete my account"}`: hard delete; sessions, likes and reports cascade |
 Likes and reports also take the apps (`device_apps.json`), companion apps (`apps.json`) and controller scripts (`controllers.json`) beside the
-catalog, each at its one current version; following is for plugins only. Plugins and versions are checked against the published catalog (`CATALOG_URL`, cached an hour); writes fail closed (503) if it cannot be
+catalog, each at its one current version, and the scripts with a helper (`catalog-devices.json`) at any listed version; following is for plugins only. Plugins and versions are checked against the published catalog (`CATALOG_URL`, cached an hour); writes fail closed (503) if it cannot be
 read. Per-person daily caps: 30 reports, 200 likes. Better Auth's own per-IP limit (60 s window, 30 requests, stored in D1, address from
 `cf-connecting-ip`) covers the auth endpoints; **it is configured but not tested to trip**.
 Free closed-source plugins come from `catalog-closed.json` beside it (same folder, added 2026-12-12, offline tests only); without that file
