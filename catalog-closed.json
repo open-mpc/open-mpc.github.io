@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-29T08:45:08Z",
+ "generated": "2026-12-29T10:06:59Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -244,7 +244,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 147,
+     "downloads": 148,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -271,7 +271,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-15",
-   "downloads": 147
+   "downloads": 148
   },
   {
    "id": "cristobaldion-apex",
@@ -400,6 +400,128 @@
    "updated": "2026-12-14",
    "added": "2026-12-15",
    "downloads": 149
+  },
+  {
+   "id": "bush-hog",
+   "name": "BUSH HOG 2",
+   "author": "Underdog",
+   "repo": "onlydee90s/bush-hog",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Free closed-source boom-bap saturation effect: the Boom Bap Box. Warm saturation, glue and bite with BITE, FUR, GLUE, BLEND and CRUNCH controls, 16 Q-Links and a smooth VU meter for MPC OS 3.10.1+.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/onlydee90s/bush-hog/ac41d7ec53ff590968ce7fc419b0b069a785b3d9/docs/bush-hog-hardware-mpc-one-plus.jpg",
+   "style": "distortion",
+   "min_os": "3.10.1",
+   "tags": [
+    "saturation",
+    "glue",
+    "punch",
+    "drums",
+    "90s",
+    "lo-fi",
+    "q-links",
+    "vu-meter"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.6",
+     "size": 868071,
+     "defer": true,
+     "sha256": "177dcd2d5beefac7467aa32fa2e74e8dc8ec8f85815f69ec390add1088d7a9c6",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "bush-hog",
+      "name": "BUSH HOG 2",
+      "version": "1.0.6",
+      "kind": "effect",
+      "uid": "55426832",
+      "manufacturer": "Underdog",
+      "layout": "portable",
+      "so": "VST/bush-hog-arm32.so",
+      "skin": "Underdog - VST - BUSH HOG 2",
+      "folder": "portable/Underdog - VST - BUSH HOG 2",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "BUSH HOG 2 - BOOM BAP BOX: warm saturation and parallel glue for boom-bap drums on MPC standalone. Four big photoreal bakelite knobs sunk into a cream/olive enamel panel with leaf relief - BITE (asymmetric tanh drive, 1x/2x oversampling), FUR (tilt EQ), GLUE (parallel soft-knee compression) and BLEND (dry/wet) - plus a photoreal brass CRUNCH toggle, a live VU meter in a brass window (final clean VU face, Input/GR/Output modes) and the photoreal boar mascot in safari helmet and goggles. Character Dust/Heat/Beast via presets. All 16 Q-Links mapped RowTopDown for live playing: bank 1 Bite/Fur/Glue/Blend, bank 2 Sub Guard HPF/Snap attack/Sustain release/Clip Ceiling, bank 3 Asymmetry/Bias/OS Mode/Auto-Gain, bank 4 Input Trim/Output Trim/Meter Mode/Bypass (clickless). Zero allocation in the audio callback, smoothed parameters, discrete switches crossfaded at buffer boundaries. Presets: Default/Bypass, Boom Bap Glue, Dusty Kick, Snare Bite, Beast Bus, Fur Coat.",
+      "requires": "",
+      "source_repo": "onlydee90s/bush-hog",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "177dcd2d5beefac7467aa32fa2e74e8dc8ec8f85815f69ec390add1088d7a9c6",
+       "size": 868071,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/bush-hog-1.0.6-960674965-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "0d64605f433ecda1ecfa388ac2d0f5ad6e38319619ba05996aa2c8ae05562672",
+       "size": 880593,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/bush-hog-1.0.6-960674965-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/bush-hog-1.0.6-960674965-mpc-armv7.zip",
+     "date": "2026-12-28",
+     "channel": "stable",
+     "notes": "# BUSH HOG 2 1.0.6\r\n\r\nFree closed-source boom-bap saturation effect for Akai MPC standalone.\r\n\r\n**BUSH HOG 2 - Boom Bap Box.** Warm saturation, glue and bite for drums, samples and buses, with BITE, FUR, GLUE, BLEND and CRUNCH controls, 16 Q-Links and a smooth VU meter.\r\n\r\n## Requirements\r\n\r\n- MPC OS 3.10.1 or later (tested on MPC One+, OS 3.11)\r\n- External Plugin Support enabled\r\n- Gen1 (arm32) and Gen2 (arm64) builds included\r\n- Not for MPC Sample\r\n\r\n## Installation\r\n\r\nDownload `bush-hog-2-1.0.6-mpc-sdk.zip`, unzip it, and copy the `Underdog - VST - BUSH HOG 2` folder to `VST2 Plugins/` at the root of the MPC internal drive, SD card or USB drive. Then rescan plugins or restart the MPC and load BUSH HOG 2 as an effect.\r\n\r\nFull description, controls and installation steps are in the [README](https://github.com/onlydee90s/bush-hog#readme).\r\n\r\n\r\nSHA-256: `7248d2ad276666bd6dbcc96ce66f4d815c177e8c8d2e011eed728b27ce6904bd`\r\n",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Underdog - VST - BUSH HOG 2', it holds ['INSTALL.txt', 'README.md', 'Underdog - VST - BUSH HOG 2']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Underdog - VST - BUSH HOG 2"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.6",
+   "latest_beta": null,
+   "updated": "2026-12-28",
+   "added": "2026-12-29",
+   "downloads": 0
   },
   {
    "id": "chordman",
@@ -7870,7 +7992,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 61,
+     "downloads": 62,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -7978,7 +8100,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 112
+   "downloads": 113
   },
   {
    "id": "lw45",
@@ -8567,7 +8689,7 @@
       "Plugin Skins/mark_thr2.png is 18144 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "Plugin Skins/needle2.png is 18180 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 62,
+     "downloads": 63,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -8766,7 +8888,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 158
+   "downloads": 159
   },
   {
    "id": "lw73",
@@ -10668,7 +10790,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10777,7 +10899,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 15
+   "downloads": 16
   },
   {
    "id": "lwds",
@@ -10873,7 +10995,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 58,
+     "downloads": 59,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11062,7 +11184,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-22",
-   "downloads": 127
+   "downloads": 128
   },
   {
    "id": "lwfat",
@@ -12708,7 +12830,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 37,
+     "downloads": 38,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -12978,7 +13100,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-20",
-   "downloads": 231
+   "downloads": 232
   },
   {
    "id": "lwrb",
@@ -16449,7 +16571,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'FMooP - VST - \u00dcBEL&GEMEIN', it holds ['FMooP - VST - \u00dcBEL&GEMEIN', 'INSTALL.txt', 'LICENSE']"
      ],
-     "downloads": 79,
+     "downloads": 80,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -16493,7 +16615,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 79
+   "downloads": 80
   },
   {
    "id": "pi3pix",

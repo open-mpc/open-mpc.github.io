@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Noema: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/noema</id>
-<updated>2026-12-01T00:00:00Z</updated>
+<updated>2026-12-29T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Noema 1.1.0</title><id>tag:mpc-vst-catalog,2026:noema@1.1.0</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/eldontyrellcorp/mpc-plugin-noema/releases/download/v1.1.0/Noema-1.1.0-mpc-armv7.zip"/><author><name>Stephane Schmitz</name></author><summary>**Noema 1.1.0** adds MIDI CC control of the panel. - 63 controllers move the knobs and switches, and the screen and the MPC's parameter display follow. Standard numbers where the MIDI specification has one (74 filter frequency, 71 resonance, 7 volume, 5 portamento, 73/75/72 VCA envelope, 76/78 LFO 1 rate and delay, 94 OSC 2 pitch, 91/92/93/95 the four effect mixes); the rest on undefined or general-purpose numbers. The full table is in the README under "MIDI controllers". - The parameters are un</summary></entry>
 <entry><title>Noema 1.0.0</title><id>tag:mpc-vst-catalog,2026:noema@1.0.0</id><updated>2026-12-01T00:00:00Z</updated><link href="https://github.com/eldontyrellcorp/mpc-plugin-noema/releases/download/v1.0.0/Noema-1.0.0-mpc-armv7.zip"/><author><name>Stephane Schmitz</name></author><summary>The first release of **Noema**, an eight-voice analogue-style polysynth for Akai MPC standalone hardware (instrument). - **Oscillators:** band-limited. A saw and a PWM square, plus a pulse with tone mod and sync; noise; drift on each voice. - **Filter:** a 4-pole ladder or a 2-pole state-variable filter, its input saturation anti-aliased. - **Envelopes and LFOs:** three ADSR envelopes with curves; two LFOs with seven waves, delay, key sync, poly or mono. - **Voices:** poly, unison 2/4/8 or mono,</summary></entry>
 </feed>
