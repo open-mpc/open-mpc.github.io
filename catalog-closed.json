@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-29T10:06:59Z",
+ "generated": "2026-12-29T10:27:39Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -1106,7 +1106,7 @@
      "warnings": [
       "Plugin Skins/knob_fx.png is 19050 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 35,
+     "downloads": 36,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1133,7 +1133,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 35
+   "downloads": 36
   },
   {
    "id": "elpako-fat",
@@ -1257,6 +1257,234 @@
    "updated": "2026-12-24",
    "added": "2026-12-24",
    "downloads": 34
+  },
+  {
+   "id": "fmoopiverse",
+   "name": "FMooPiverse",
+   "author": "FMooP",
+   "repo": "Fmoop/FMooPiverse",
+   "kind": "instrument",
+   "license": "LicenseRef-Freeware",
+   "summary": "Modular performance instrument combining \u00dcBEL&GEMEIN or WAHN&SINN synthesis with MewdyFX or CreaturesX8 effects, 89 factory presets and context-sensitive Q-Link control. Tested on firmware 3.11.0.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Fmoop/FMooPiverse/4ed5d85a427ce2f460b62346cde1f40399ea8fd0/fmoopiverse.png",
+   "style": "polysynth",
+   "min_os": "3.10.1",
+   "tags": [
+    "multi-engine",
+    "multi-fx",
+    "q-links",
+    "presets"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1035",
+     "size": 69633794,
+     "defer": true,
+     "sha256": "482708c8b36592966f82bcd2643878d7aa88eeb565252a9893ce9c59b5be13dd",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "fmoopiverse",
+      "name": "FMooPiverse",
+      "version": "1.0.1035",
+      "kind": "instrument",
+      "uid": "466d5076",
+      "manufacturer": "FMooP",
+      "layout": "portable",
+      "so": "VST/fmoopiverse-arm32.so",
+      "skin": "FMooP - VST - FMooPiverse",
+      "folder": "portable/FMooP - VST - FMooPiverse",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "FMooPiverse | Synth and FX performance instrument",
+      "requires": "",
+      "source_repo": "Fmoop/FMooPiverse",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "482708c8b36592966f82bcd2643878d7aa88eeb565252a9893ce9c59b5be13dd",
+       "size": 69633794,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1035-964044232-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "d846747ce40e0968384a9c9491693a3626c04fcbbb05bb04b95260580874f939",
+       "size": 69665847,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1035-964044232-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Fmoop/FMooPiverse/releases/download/v1.0.1035/FMooPiverse-1.0.1035-mpc-sdk.zip",
+       "size": 69922041,
+       "sha256": "b9692284d56b525b0d35855d9c51c27cf9af7591475afb2bcb0b6945cc9ed174"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1035-964044232-mpc-armv7.zip",
+     "date": "2026-12-29",
+     "channel": "stable",
+     "notes": "FMooPiverse combines \u00dcBEL&GEMEIN and WAHN&SINN synthesis with MewdyFX and CreaturesX8 effects. Choose your engines, explore 89 factory programs and shape sounds with touch controls and contextual Q-Links.\r\n\r\nClosed-source freeware by FMooP. The author reports that version 1.0.1035 passed hardware testing.\r\n\r\nSDK archive SHA-256: b9692284d56b525b0d35855d9c51c27cf9af7591475afb2bcb0b6945cc9ed174",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "Akai Force",
+       "firmware": "3.11.0",
+       "date": "2026-12-29"
+      },
+      {
+       "device": "MPC One Gen2",
+       "firmware": "3.11.0",
+       "date": "2026-12-29"
+      }
+     ],
+     "vst2": {
+      "folder": "FMooP - VST - FMooPiverse"
+     }
+    },
+    {
+     "version": "1.0.1034",
+     "size": 69633861,
+     "defer": true,
+     "sha256": "e13b11e36a5aa602d058d8465205835970e5ea2ea6c37f01c31cd71566127734",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "fmoopiverse",
+      "name": "FMooPiverse",
+      "version": "1.0.1034",
+      "kind": "instrument",
+      "uid": "466d5076",
+      "manufacturer": "FMooP",
+      "layout": "portable",
+      "so": "VST/fmoopiverse-arm32.so",
+      "skin": "FMooP - VST - FMooPiverse",
+      "folder": "portable/FMooP - VST - FMooPiverse",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "FMooPiverse | DSP stability candidate | B1034",
+      "requires": "",
+      "source_repo": "Fmoop/FMooPiverse",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "e13b11e36a5aa602d058d8465205835970e5ea2ea6c37f01c31cd71566127734",
+       "size": 69633861,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1034-959810484-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "e3b3c92e8e6f4660dccc26cc1a4b7660337725017b3a5dc760640819de8d73c3",
+       "size": 69665606,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1034-959810484-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Fmoop/FMooPiverse/releases/download/v1.0.1034/FMooPiverse-1.0.1034-mpc-sdk.zip",
+       "size": 69949033,
+       "sha256": "3b3890e24ba829dfa23ad55c16695bff7b61b8e7e99bcc0b3d7a02a3795ee8c2"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/fmoopiverse-1.0.1034-959810484-mpc-armv7.zip",
+     "date": "2026-12-28",
+     "channel": "stable",
+     "notes": "FMooPiverse is a modular performance instrument for Akai Force and MPC. Choose between \u00dcBEL&GEMEIN and WAHN&SINN and combine them with MewdyFX or CreaturesX8.\r\n\r\n- 89 factory preset combinations\r\n- Native touchscreen interface and context-sensitive Q-Links\r\n- Optimized TIME and SPACE effects and stereo output peak protection\r\n- Tested by FMooP on Akai Force and MPC One Gen2 with firmware 3.11.0\r\n\r\nFreeware. Source code is private. The SDK archive contains 32-bit and 64-bit MPC/Force binaries and the Windows x64 build.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "Akai Force",
+       "firmware": "3.11.0",
+       "date": "2026-12-28"
+      },
+      {
+       "device": "MPC One Gen2",
+       "firmware": "3.11.0",
+       "date": "2026-12-28"
+      }
+     ],
+     "vst2": {
+      "folder": "FMooP - VST - FMooPiverse"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "verified",
+   "verified_on": [
+    "gen1",
+    "gen2"
+   ],
+   "bar_missing": [
+    "cpu-bench"
+   ],
+   "featured": false,
+   "latest": "1.0.1035",
+   "latest_beta": null,
+   "updated": "2026-12-29",
+   "added": "2026-12-29",
+   "downloads": 0
   },
   {
    "id": "cristobaldion-fusion",
@@ -16477,6 +16705,132 @@
    "updated": "2026-12-17",
    "added": "2026-12-18",
    "downloads": 104
+  },
+  {
+   "id": "wahn-sinn",
+   "name": "WAHN&SINN",
+   "author": "FMooP",
+   "repo": "Fmoop/WAHN-SINN",
+   "kind": "instrument",
+   "license": "LicenseRef-Freeware",
+   "summary": "Compact four-note paraphonic virtual analog synthesizer with supersaw, FM, arpeggiator, 32 original factory presets and eight contextual Q-Links per page.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/Fmoop/WAHN-SINN/v1.0.1012/docs/screenshots/wahn-sinn.png",
+   "style": "polysynth",
+   "min_os": "3.10.1",
+   "tags": [
+    "virtual-analog",
+    "paraphonic",
+    "supersaw",
+    "fm",
+    "arpeggiator",
+    "q-links",
+    "presets",
+    "12-bit"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.1012",
+     "size": 5058502,
+     "defer": true,
+     "sha256": "1f87fd6cddef890e11a32ab670a3c58189fa0f527bb83d690ea406da2d026706",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "wahn-sinn",
+      "name": "WAHN&SINN",
+      "version": "1.0.1012",
+      "kind": "instrument",
+      "uid": "5768536e",
+      "manufacturer": "FMooP",
+      "layout": "portable",
+      "so": "VST/wahn-sinn-arm32.so",
+      "skin": "FMooP - VST - WAHN&SINN",
+      "folder": "portable/FMooP - VST - WAHN&SINN",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "FMooP virtual analog micro synthesizer: paraphony, supersaw, FM and 12 dB lowpass",
+      "requires": "",
+      "source_repo": "Fmoop/WAHN-SINN",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "1f87fd6cddef890e11a32ab670a3c58189fa0f527bb83d690ea406da2d026706",
+       "size": 5058502,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/wahn-sinn-1.0.1012-959822666-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "6787bc3d547f16669370c9501b117fd4f8639bbe39b85eb3f5d6d077aa0cb14f",
+       "size": 5069730,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/wahn-sinn-1.0.1012-959822666-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/Fmoop/WAHN-SINN/releases/download/v1.0.1012/WAHN-SINN-1.0.1012-mpc-sdk.zip",
+       "size": 5203054,
+       "sha256": "c9d250490d45e8de96a0aa57fc5b2421b583708a11b2e4a20d412a7247ab7e59"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/wahn-sinn-1.0.1012-959822666-mpc-armv7.zip",
+     "date": "2026-12-28",
+     "channel": "stable",
+     "notes": "The second instrument in FMooP\u2019s Microverse \u2013 Synth series.\r\n\r\n- Four-note paraphonic virtual analog engine with supersaw, FM and arpeggiator.\r\n- Six native panel navigation buttons and eight contextual Q-Links per page.\r\n- 32 original factory presets.\r\n- ARM32, ARM64 and Windows x64 binaries in one SDK 1.2 package.\r\n- Closed-source freeware. See LICENSE and the bundled third-party license notices.\r\n\r\nFor Open MPC standalone installation, MPC OS 3.10.1+ and External Plugin Support are required.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "FMooP - VST - WAHN&SINN"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.1012",
+   "latest_beta": null,
+   "updated": "2026-12-28",
+   "added": "2026-12-29",
+   "downloads": 0
   },
   {
    "id": "uebel-gemein",
