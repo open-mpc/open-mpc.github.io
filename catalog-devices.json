@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-29T11:14:09Z",
+ "generated": "2026-12-29T11:30:22Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -266,6 +266,80 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "0.3.3",
+     "size": 35253,
+     "defer": true,
+     "sha256": "7ec832e5c2464e115c8b02479e0b50b83bf1acc38a1dd9f61b43c420c9073686",
+     "param_compat": 0,
+     "max_glibc": "2.4",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "steplock",
+      "name": "Step Lock",
+      "version": "0.3.3",
+      "param_compat": 0,
+      "kind": "addin",
+      "layout": "devices",
+      "folder": "StepLock",
+      "scripts": [
+       "stepLock"
+      ],
+      "native": [
+       "steplock_native_2_armhf.so"
+      ],
+      "files": [
+       "LICENSE",
+       "README.md",
+       "stepLock.ini",
+       "stepLock.lua",
+       "steplock_native_2_armhf.so"
+      ],
+      "arch": "armv7",
+      "max_glibc": "2.4",
+      "min_os": "3.11",
+      "about": "Elektron-style parameter locks: hold a step and turn a Q-Link.",
+      "requires": "",
+      "source_repo": "sd88me/mpc-paramater-locks",
+      "license": "MIT"
+     },
+     "assets": {
+      "armv7": {
+       "sha256": "7ec832e5c2464e115c8b02479e0b50b83bf1acc38a1dd9f61b43c420c9073686",
+       "size": 35253,
+       "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.3/StepLock-0.3.3-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "91ef8a7ab41584fa2499b047d971639a24e93c342c4f86158c4aefd27210b714",
+       "size": 35814,
+       "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.3/StepLock-0.3.3-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/sd88me/mpc-paramater-locks/releases/download/v0.3.3/StepLock-0.3.3-mpc-armv7.zip",
+     "date": "2026-12-29",
+     "channel": "stable",
+     "notes": "Elektron-style parameter locks for the MPC Live III and Akai Force (MPC OS 3.11): hold a step, turn a Q-Link, and that value is locked to the step.\n\n**New in 0.3.3**\n- **Fixes a slow screen on the Akai Force and MPC Live III.** Step Lock was checking every step button 20 times a second, and each check made MPC's screen wait. On a Force, that could cut it to 3\u20135 updates a second. If scrolling has felt slow since you installed Step Lock, this is why.\n- Pressing a step and turning a Q-Link at almost the same moment now returns to the right value afterwards.\n- Locks you've already made aren't affected.\n\n**Download**\n- **Akai Force:** `StepLock-0.3.3-mpc-armv7.zip`\n- **MPC Live III:** `StepLock-0.3.3-mpc-aarch64.zip`\n\n**Install or update**\n1. Unzip, and copy only the inner `StepLock` folder into `MPC Documents/Devices/` on the MPC's drive, or `Force Documents/Devices/` on a Force. If you're updating, delete the old `StepLock` folder first.\n2. Switch on Preferences > Unverified Controller Scripts, then **restart your MPC or Force**. Switching the setting off and on isn't enough.\n3. Select a plugin track with a clip, hold a step, turn a Q-Link. To clear the locks on a clip, hold steps 15 and 16 for 2 seconds.\n\nOn the Force, press Step Seq and use the step pads in the top four rows (Drum, Melodic or 8x4 mode, 32 steps). Don't lock in Lanes mode: its rows are notes, so a lock can land on the wrong step.\n\n**Updating from 0.1.0:** delete the old `Step Lock` folder (with a space), or the script will be installed twice.\n\nThe script loads a small native library to read a plugin's parameters. Its source and build script are in `native/`.\n",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC Live III (Gen2)",
+       "firmware": "3.11.0",
+       "date": "2026-12-29"
+      },
+      {
+       "device": "Force (Gen1)",
+       "firmware": "3.11.0.12",
+       "date": "2026-12-29"
+      }
+     ]
+    },
+    {
      "version": "0.3.2",
      "size": 33511,
      "defer": true,
@@ -329,18 +403,7 @@
      "downloads": 30,
      "depends": [],
      "conflicts": [],
-     "tested": [
-      {
-       "device": "MPC Live III (Gen2)",
-       "firmware": "3.11.0",
-       "date": "2026-12-27"
-      },
-      {
-       "device": "Force (Gen1)",
-       "firmware": "3.11.0.12",
-       "date": "2026-12-27"
-      }
-     ]
+     "tested": []
     }
    ],
    "maintenance": {
@@ -355,9 +418,9 @@
    ],
    "bar_missing": [],
    "featured": false,
-   "latest": "0.3.2",
+   "latest": "0.3.3",
    "latest_beta": null,
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "added": "2026-12-27",
    "downloads": 30,
    "shares_hooks": []
