@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-29T21:59:09Z",
+ "generated": "2026-12-29T22:19:56Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -410,7 +410,7 @@
    "license": "LicenseRef-Freeware",
    "summary": "Free closed-source boom-bap saturation effect: the Boom Bap Box. Warm saturation, glue and bite with BITE, FUR, GLUE, BLEND and CRUNCH controls, 16 Q-Links and a smooth VU meter for MPC OS 3.10.1+.",
    "source": "closed",
-   "screenshot": "https://raw.githubusercontent.com/onlydee90s/bush-hog/ac41d7ec53ff590968ce7fc419b0b069a785b3d9/docs/bush-hog-hardware-mpc-one-plus.jpg",
+   "screenshot": "https://raw.githubusercontent.com/onlydee90s/bush-hog/v1.0.6/docs/bush-hog-1.0.6-render.png",
    "style": "distortion",
    "min_os": "3.10.1",
    "tags": [
@@ -1352,7 +1352,7 @@
      "notes": "FMooPiverse combines \u00dcBEL&GEMEIN and WAHN&SINN synthesis with MewdyFX and CreaturesX8 effects. Choose your engines, explore 89 factory programs and shape sounds with touch controls and contextual Q-Links.\r\n\r\nClosed-source freeware by FMooP. The author reports that version 1.0.1035 passed hardware testing.\r\n\r\nSDK archive SHA-256: b9692284d56b525b0d35855d9c51c27cf9af7591475afb2bcb0b6945cc9ed174",
      "yanked": false,
      "warnings": [],
-     "downloads": 10,
+     "downloads": 11,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1484,7 +1484,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 13
+   "downloads": 14
   },
   {
    "id": "cristobaldion-fusion",
@@ -15108,6 +15108,206 @@
    "updated": "2026-12-24",
    "added": "2026-12-15",
    "downloads": 340
+  },
+  {
+   "id": "cristobaldion-mpl-x",
+   "name": "MPL-X",
+   "author": "Chris (Cristobal) Dion",
+   "repo": "cristobaldion/mpl-x-mpc",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Stereo limiter and maximizer with envelope shaping and upward compression. Attack and Sustain shape the front and body of a sound. Detail lifts quiet passages. Includes adaptive hold and release, switchable true peak protection and three time-aligned listening modes.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/cristobaldion/mpl-x-mpc/62d90e350dc0fc6f6cb996ec82b40dc3b5fa3977/docs/preview_main.png",
+   "homepage": "https://www.cristobaldion.com/frontier-mpl-x-a-stereo-limiter-and-maximizer-for-the-mpc-free/",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "limiter",
+    "mastering",
+    "transient-shaper",
+    "true-peak"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.3",
+     "size": 1094207,
+     "defer": true,
+     "sha256": "88592628cf301313225056b1c444a4524608c082008fe8be042f9108c8436ed4",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-mpl-x",
+      "name": "MPL-X",
+      "version": "1.0.3",
+      "kind": "effect",
+      "uid": "43634273",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/mpl-x-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - MPL-X",
+      "folder": "portable/Chris (Cristobal) Dion - VST - MPL-X",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "FRONTIER stereo limiter with input trim, transient shaping, upward compression, adaptive hold and release and switchable true-peak protection.",
+      "requires": "",
+      "source_repo": "cristobaldion/mpl-x-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)",
+      "TUI:data:Label version 1 has field(s) 2.15.1 does not use: text",
+      "TUI:data:Slider version 4 (2.15.1 uses 1, 3)"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "88592628cf301313225056b1c444a4524608c082008fe8be042f9108c8436ed4",
+       "size": 1094207,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.3-965463740-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "bf6aa0cb1c70dcb8d9792c5efbeb10b33436ce3142e203180901399a75f83488",
+       "size": 1101727,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.3-965463740-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.3-965463740-mpc-armv7.zip",
+     "date": "2026-12-29",
+     "channel": "stable",
+     "notes": "FRONTIER MPL-X 1.0.3 reduces gain ripple on sustained peaks while retaining 44 samples of delay, the \u22120.5 dBFS sample ceiling and the \u22120.05 dBTP target. The panel now shows Aliasing-Free \u00b7 ISO/85 and Low Latency.\n\n[Download the full ZIP with the illustrated guide](https://github.com/cristobaldion/mpl-x-mpc/releases/download/v1.0.3/mpl-x-1.0.3-mpc.zip). The separate SDK ZIP is for Open MPC.\n\n[Measurements and installation](https://www.cristobaldion.com/frontier-mpl-x-a-stereo-limiter-and-maximizer-for-the-mpc-free/). The ISO/85 comparison uses an 85 dB SPL fundamental and the ISO 389-7:2019 frontal free-field hearing threshold from 20 Hz through 16 kHz at 44.1 kHz.\n\nFreeware for personal and commercial music production. Distributed AS IS without warranty. See LICENSE.txt for terms and credits.\r\n",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-X', it holds ['Chris (Cristobal) Dion - VST - MPL-X', 'INSTALL.txt', 'README.md']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - MPL-X"
+     }
+    },
+    {
+     "version": "1.0.2",
+     "size": 1094025,
+     "defer": true,
+     "sha256": "cff15ef063b60f975a3d7ffe71723db0906cc406533b9e9fa405b0497367aded",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "cristobaldion-mpl-x",
+      "name": "MPL-X",
+      "version": "1.0.2",
+      "kind": "effect",
+      "uid": "43634273",
+      "manufacturer": "Chris (Cristobal) Dion",
+      "layout": "portable",
+      "so": "VST/mpl-x-arm32.so",
+      "skin": "Chris (Cristobal) Dion - VST - MPL-X",
+      "folder": "portable/Chris (Cristobal) Dion - VST - MPL-X",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "FRONTIER stereo limiter with input trim, transient shaping, upward compression, adaptive hold and release and switchable true-peak protection.",
+      "requires": "",
+      "source_repo": "cristobaldion/mpl-x-mpc",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)",
+      "TUI:data:Slider version 4 (2.15.1 uses 1, 3)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "cff15ef063b60f975a3d7ffe71723db0906cc406533b9e9fa405b0497367aded",
+       "size": 1094025,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.2-965268433-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "71dc80ed99bbe451cf6b4ca36091c4a2eba34b081da23936a72e995ff46ae97a",
+       "size": 1101558,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.2-965268433-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/cristobaldion-mpl-x-1.0.2-965268433-mpc-armv7.zip",
+     "date": "2026-12-29",
+     "channel": "stable",
+     "notes": "FRONTIER MPL-X is a free stereo limiter and maximizer for standalone MPC. Shape attack and sustain, bring out quiet detail with Lift and compare Original, Matched and Full at the same delay.\n\nDownload **mpl-x-1.0.2-mpc.zip** for the plugin, illustrated user guide and installation instructions. The separate SDK ZIP is for Open MPC.\n\n- MPC OS 3.10.1 or later. MPC Sample Knob FX requires firmware 1.4.0 or later.\n- Fixed \u22120.5 dBFS sample ceiling and optional \u22120.05 dBTP target. True Peak is on by default.\n- 44 samples of delay at 44.1 kHz.\n\nFreeware for personal and commercial music production. Distributed AS IS without warranty. See LICENSE.txt for terms and credits.\r\n",
+     "yanked": false,
+     "warnings": [
+      "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-X', it holds ['Chris (Cristobal) Dion - VST - MPL-X', 'INSTALL.txt', 'README.md']"
+     ],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Chris (Cristobal) Dion - VST - MPL-X"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.3",
+   "latest_beta": null,
+   "updated": "2026-12-29",
+   "added": "2026-12-29",
+   "downloads": 0
   },
   {
    "id": "rheezo-drums",
