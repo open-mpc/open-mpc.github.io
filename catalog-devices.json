@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T12:01:06Z",
+ "generated": "2026-12-30T12:36:17Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -122,7 +122,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 4,
+     "downloads": 5,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -202,7 +202,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 6,
+     "downloads": 7,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -288,7 +288,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 18,
+     "downloads": 19,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -376,7 +376,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 16,
+     "downloads": 17,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -403,7 +403,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-12-27",
-   "downloads": 44,
+   "downloads": 48,
    "shares_hooks": []
   },
   {
@@ -489,7 +489,7 @@
      "notes": "Elektron-style parameter locks for the MPC Live III and Akai Force (MPC OS 3.11): hold a step, turn a Q-Link, and that value is locked to the step.\n\n**New in 0.3.3**\n- **Fixes a slow screen on the Akai Force and MPC Live III.** Step Lock was checking every step button 20 times a second, and each check made MPC's screen wait. On a Force, that could cut it to 3\u20135 updates a second. If scrolling has felt slow since you installed Step Lock, this is why.\n- Pressing a step and turning a Q-Link at almost the same moment now returns to the right value afterwards.\n- Locks you've already made aren't affected.\n\n**Download**\n- **Akai Force:** `StepLock-0.3.3-mpc-armv7.zip`\n- **MPC Live III:** `StepLock-0.3.3-mpc-aarch64.zip`\n\n**Install or update**\n1. Unzip, and copy only the inner `StepLock` folder into `MPC Documents/Devices/` on the MPC's drive, or `Force Documents/Devices/` on a Force. If you're updating, delete the old `StepLock` folder first.\n2. Switch on Preferences > Unverified Controller Scripts, then **restart your MPC or Force**. Switching the setting off and on isn't enough.\n3. Select a plugin track with a clip, hold a step, turn a Q-Link. To clear the locks on a clip, hold steps 15 and 16 for 2 seconds.\n\nOn the Force, press Step Seq and use the step pads in the top four rows (Drum, Melodic or 8x4 mode, 32 steps). Don't lock in Lanes mode: its rows are notes, so a lock can land on the wrong step.\n\n**Updating from 0.1.0:** delete the old `Step Lock` folder (with a space), or the script will be installed twice.\n\nThe script loads a small native library to read a plugin's parameters. Its source and build script are in `native/`.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 11,
+     "downloads": 12,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -566,7 +566,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "devices-lib.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 34,
+     "downloads": 35,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -588,7 +588,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-27",
-   "downloads": 45,
+   "downloads": 47,
    "shares_hooks": []
   }
  ]
