@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T12:36:15Z",
+ "generated": "2026-12-30T15:06:22Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -494,7 +494,7 @@
      "notes": "Free closed-source limiter / sampler bus processor for Akai MPC standalone by UNDERDOG Audio Underground Tools.\r\n\r\nControls: DRIVE, CEILING, RELEASE, MIX, MPC MODE (PUNCH / GLUE / GRIT / CLEAN / TAPE / WALL), BYPASS and OUTPUT, with gain-reduction meter and output waveform display.\r\n\r\nInstall `boom-limit-1.0.23-mpc-sdk.zip` with the Open MPC Plugin Manager, or unzip it into the MPC `VST` folder and restart the MPC.",
      "yanked": false,
      "warnings": [],
-     "downloads": 2,
+     "downloads": 3,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -521,7 +521,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-30",
-   "downloads": 2
+   "downloads": 3
   },
   {
    "id": "bush-hog",
@@ -737,7 +737,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 51,
+     "downloads": 52,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -764,7 +764,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 51
+   "downloads": 52
   },
   {
    "id": "chordspace-droner",
@@ -1351,7 +1351,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'ELPAKO MUSIC - VST - FAT', it holds ['ELPAKO MUSIC - VST - FAT', 'FAT-1.0.1-User-Guide-EN.pdf', 'FAT-1.0.1-User-Guide-RU.pdf']"
      ],
-     "downloads": 41,
+     "downloads": 42,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1378,7 +1378,7 @@
    "latest_beta": null,
    "updated": "2026-12-24",
    "added": "2026-12-24",
-   "downloads": 41
+   "downloads": 42
   },
   {
    "id": "fmoopiverse",
@@ -3148,7 +3148,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3256,7 +3256,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 22
+   "downloads": 23
   },
   {
    "id": "lw-bs2",
@@ -5539,7 +5539,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 74,
+     "downloads": 75,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5647,7 +5647,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 140
+   "downloads": 141
   },
   {
    "id": "lw-vdm",
@@ -5742,7 +5742,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 17,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -5850,7 +5850,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 22
+   "downloads": 23
   },
   {
    "id": "lw102",
@@ -6230,7 +6230,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update fixes the delay time display, which stayed empty on the front page. https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 63,
+     "downloads": 64,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -6419,7 +6419,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-20",
-   "downloads": 174
+   "downloads": 175
   },
   {
    "id": "lw16",
@@ -9336,7 +9336,7 @@
      "warnings": [
       "Plugin Skins/fader.png is 17220 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 75,
+     "downloads": 76,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -9529,7 +9529,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 184
+   "downloads": 185
   },
   {
    "id": "lw808od",
@@ -10281,7 +10281,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 68,
+     "downloads": 69,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -10470,7 +10470,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-21",
-   "downloads": 176
+   "downloads": 177
   },
   {
    "id": "lwbass",
@@ -11140,7 +11140,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 23,
+     "downloads": 24,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11249,7 +11249,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 28
+   "downloads": 29
   },
   {
    "id": "lwds",
@@ -15323,7 +15323,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-X', it holds ['Chris (Cristobal) Dion - VST - MPL-X', 'INSTALL.txt', 'README.md']"
      ],
-     "downloads": 6,
+     "downloads": 7,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15429,7 +15429,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 7
+   "downloads": 8
   },
   {
    "id": "rheezo-drums",
@@ -17247,7 +17247,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'FMooP - VST - \u00dcBEL&GEMEIN', it holds ['FMooP - VST - \u00dcBEL&GEMEIN', 'INSTALL.txt', 'LICENSE']"
      ],
-     "downloads": 89,
+     "downloads": 90,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17291,7 +17291,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-12-21",
-   "downloads": 89
+   "downloads": 90
   },
   {
    "id": "pi3pix",

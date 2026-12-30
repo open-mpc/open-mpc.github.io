@@ -2,8 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Live Output Recorder: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/live-output-recorder</id>
-<updated>2026-12-29T00:00:00Z</updated>
+<updated>2026-12-30T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Live Output Recorder 0.4.2</title><id>tag:mpc-vst-catalog,2026:live-output-recorder@0.4.2</id><updated>2026-12-30T00:00:00Z</updated><link href="https://github.com/JoeKays/mpc-live-output-recorder/releases/download/v0.4.2/Live-Output-Recorder-0.4.2-mpc-aarch64.zip"/><author><name>JoeKays</name></author><summary>Fixes "no sound was played yet" when starting a recording: up to 0.4.1 the recorder did not notice the sound output of the MPC unless MPC Sidekick was installed as well. It now finds it by itself. See the README for what it does and how to install it. ``` fa377aa32d971858c1be8cb9eb2e3093102c359fe0aade8fec226e5d2c0545dd Live-Output-Recorder-0.4.2-mpc-aarch64.zip ```</summary></entry>
 <entry><title>Live Output Recorder 0.4.1</title><id>tag:mpc-vst-catalog,2026:live-output-recorder@0.4.1</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/JoeKays/mpc-live-output-recorder/releases/download/v0.4.1/Live-Output-Recorder-0.4.1-mpc-aarch64.zip"/><author><name>JoeKays</name></author><summary>See the README for what it does and how to install it. ``` 926e9303346af98f8b59d7d7c56c47d44ed49b52e93064c1cfc0fd031ec96f96 Live-Output-Recorder-0.4.1-mpc-aarch64.zip ```</summary></entry>
 <entry><title>Live Output Recorder 0.3.0</title><id>tag:mpc-vst-catalog,2026:live-output-recorder@0.3.0</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/JoeKays/mpc-live-output-recorder/releases/download/v0.3.0/Live-Output-Recorder-0.3.0-mpc-aarch64.zip"/><author><name>JoeKays</name></author><summary>See the README for what it does and how to install it. ``` d86189761de9227e1f988e925b6ed6d09ef3105cdaa1c6cc17bb9af1553e69ed Live-Output-Recorder-0.3.0-mpc-aarch64.zip ```</summary></entry>
 </feed>
