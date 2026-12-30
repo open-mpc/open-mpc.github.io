@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T04:25:46Z",
+ "generated": "2026-12-30T10:31:23Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -117,7 +117,7 @@
      "notes": "1976 1.1.3 for Akai MPC (MPC OS 3.10.1 or later), by Chris (Cristobal) Dion.\n\nStereo feedback FET compressor modelled on the circuit of a classic 1970s studio FET limiting amplifier: Input, Threshold and Output gain staging, Attack, Release, Ratio 4:1 / 8:1 / 12:1 / 20:1 / ALL, Mix, sidechain high-pass, gain-reduction meter and clip lamps. Oversampled, 34 samples of latency. 1.1.3 (2026-12-15): now under Chris (Cristobal) Dion, Ratio and the MPC's screen always match what plays, MPC XL Q-Links; sound unchanged bit for bit. MPC X CPU: about 6 % per instance.\n\nInstall it with Open MPC's Plugin Manager, or unzip `1976-1.1.3-mpc-sdk.zip` and copy its folder into `VST2 Plugins` on an MPC drive (see the README). Guide: https://www.cristobaldion.com/1976-a-stereo-fet-compressor-for-the-mpc-free/\n\n\"MPC\" and \"Akai Professional\" are trademarks of inMusic Brands, Inc. This plugin is not made or endorsed by inMusic Brands, Inc. All other trademarks belong to their respective owners.",
      "yanked": false,
      "warnings": [],
-     "downloads": 124,
+     "downloads": 125,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -144,7 +144,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-19",
-   "downloads": 124
+   "downloads": 125
   },
   {
    "id": "cristobaldion-436c-comp",
@@ -402,6 +402,128 @@
    "downloads": 153
   },
   {
+   "id": "boom-limit",
+   "name": "BOOM-LIMIT",
+   "author": "Underdog",
+   "repo": "onlydee90s/boom-limit",
+   "kind": "effect",
+   "license": "LicenseRef-Freeware",
+   "summary": "Free closed-source limiter / sampler bus processor for Akai MPC standalone. DRIVE, CEILING, RELEASE and MIX controls, MPC MODE character modes (PUNCH / GLUE / GRIT / CLEAN / TAPE / WALL), bypass, output level, gain-reduction meter and output waveform display.",
+   "source": "closed",
+   "screenshot": "https://raw.githubusercontent.com/onlydee90s/boom-limit/v1.0.23/boom-limit-1.0.23-actual-render.png",
+   "style": "dynamics",
+   "min_os": "3.10.1",
+   "tags": [
+    "limiter",
+    "bus-compressor",
+    "loudness",
+    "saturation",
+    "tape"
+   ],
+   "source_available": false,
+   "distribution": "release",
+   "versions": [
+    {
+     "version": "1.0.23",
+     "size": 3274144,
+     "defer": true,
+     "sha256": "a7db256b69851d13cc577cc1c531953aff6aee00ea8f8b2846f125515cb1e2f8",
+     "param_compat": 1,
+     "max_glibc": "2.27",
+     "cpu": null,
+     "requires": "",
+     "manifest": {
+      "schema": 1,
+      "id": "boom-limit",
+      "name": "BOOM-LIMIT",
+      "version": "1.0.23",
+      "kind": "effect",
+      "uid": "55426f4c",
+      "manufacturer": "Underdog",
+      "layout": "portable",
+      "so": "VST/boom-limit-arm32.so",
+      "skin": "Underdog - VST - BOOM-LIMIT",
+      "folder": "portable/Underdog - VST - BOOM-LIMIT",
+      "extras": [],
+      "user_data": [],
+      "retire": [],
+      "user_files": [],
+      "arch": "armv7",
+      "max_glibc": "2.27",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "BOOM-LIMIT: brickwall limiter / soft-clipper for boom-bap drums and master bus on MPC standalone, modular layered MAG comic panel (gorilla, hazard stripes, DRIVE/CEILING/RELEASE/MIX knobs, 3-layer GR LED matrix (dark cells, top-down yellow/orange/red fill pow(gr/40,0.45), peak-hold line + LED >12 dB, GrMeterHistory 128), PUNCH/GLUE/GRIT/CLEAN/TAPE/WALL mode buttons, BYPASS ON/OFF, OUTPUT). Drive 0..+24 dB smoothed, pre-limiter soft clipper Hard/Tape (tanh)/Tube (asymmetric + DC block) with Clip Amount, true lookahead 0/1.5/3.0 ms sliding-window stereo-linked brickwall, ceiling -12..0 dB (default -0.3), dual-stage auto/manual release 10..500 ms, soft knee, link amount, dry/wet Mix with phase-coherent delayed dry, Delta audition, safety clamp at ceiling, NaN/denormal guard, zero allocation in process. Q-Links RowTopDown: bank1 Drive/Ceiling/Release/Mix, bank2 Clip Amount/Clip Mode/Auto Release/Lookahead, bank3 Mode/Delta/Knee/Link, bank4 Output/Meter Mode/Bypass. Presets: Default/Bypass, Underdog Boom, Drum Bus Crush, Master Wall, Parallel Punch, Clean Ceiling, Tape Glue.",
+      "requires": "",
+      "source_repo": "onlydee90s/boom-limit",
+      "source": "closed",
+      "license": "LicenseRef-Freeware",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign, withNumbers",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:pageData version 1 has field(s) 2.15.1 does not use: replacementStrings"
+     ],
+     "assets": {
+      "armv7": {
+       "sha256": "a7db256b69851d13cc577cc1c531953aff6aee00ea8f8b2846f125515cb1e2f8",
+       "size": 3274144,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/boom-limit-1.0.23-967342004-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "e9e10aa673810481445cad8f8825081150334a1e09b17bfcb6215cc7ede3e77d",
+       "size": 3286545,
+       "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/boom-limit-1.0.23-967342004-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/onlydee90s/boom-limit/releases/download/v1.0.23/boom-limit-1.0.23-mpc-sdk.zip",
+       "size": 3348974,
+       "sha256": "e27ecbb1d4f734307ce411bd573c03aa931eb950ea1c5965c13ae282536d8f11"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/boom-limit-1.0.23-967342004-mpc-armv7.zip",
+     "date": "2026-12-29",
+     "channel": "stable",
+     "notes": "Free closed-source limiter / sampler bus processor for Akai MPC standalone by UNDERDOG Audio Underground Tools.\r\n\r\nControls: DRIVE, CEILING, RELEASE, MIX, MPC MODE (PUNCH / GLUE / GRIT / CLEAN / TAPE / WALL), BYPASS and OUTPUT, with gain-reduction meter and output waveform display.\r\n\r\nInstall `boom-limit-1.0.23-mpc-sdk.zip` with the Open MPC Plugin Manager, or unzip it into the MPC `VST` folder and restart the MPC.",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "flags": [],
+     "depends": [],
+     "conflicts": [],
+     "tested": [],
+     "vst2": {
+      "folder": "Underdog - VST - BOOM-LIMIT"
+     }
+    }
+   ],
+   "maintenance": {
+    "archived": false,
+    "open_issues": 0,
+    "unanswered": 0
+   },
+   "tier": "listed",
+   "verified_on": [],
+   "bar_missing": [
+    "cpu-bench",
+    "tested",
+    "tested-gen2"
+   ],
+   "featured": false,
+   "latest": "1.0.23",
+   "latest_beta": null,
+   "updated": "2026-12-29",
+   "added": "2026-12-30",
+   "downloads": 0
+  },
+  {
    "id": "bush-hog",
    "name": "BUSH HOG 2",
    "author": "Underdog",
@@ -615,7 +737,7 @@
      "notes": "Free closed-source SDK release, with ARMv7 (Gen1/Force) and AArch64 (Gen2) binaries.\r\n\r\n- Real-time chord identification, bass/guitar/piano performance views, harmonic memory, STOP hold and on-screen reset.\r\n- Intentionally silent MIDI monitor.\r\n- MPC OS 3.10.1+ with External Plugin Support enabled.\r\n\r\n**Testing:** SDK and software host validated; physical-device testing of v0.2.0 pending. Previous v0.1.0 tested by the owner on MPC Live Gen1.\r\n\r\n**SHA-256:** `240b40377cf6cc52738ab106155b354e3f9052feac85d0b24bf3cb2162f89f77`\r\n\r\nReport issues in this repository. For manual installation and previews see the README.",
      "yanked": false,
      "warnings": [],
-     "downloads": 48,
+     "downloads": 49,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -642,7 +764,7 @@
    "latest_beta": null,
    "updated": "2026-12-26",
    "added": "2026-12-26",
-   "downloads": 48
+   "downloads": 49
   },
   {
    "id": "chordspace-droner",
@@ -1106,7 +1228,7 @@
      "warnings": [
       "Plugin Skins/knob_fx.png is 19050 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)"
      ],
-     "downloads": 46,
+     "downloads": 48,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1133,7 +1255,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-27",
-   "downloads": 46
+   "downloads": 48
   },
   {
    "id": "elpako-fat",
@@ -1352,7 +1474,7 @@
      "notes": "FMooPiverse combines \u00dcBEL&GEMEIN and WAHN&SINN synthesis with MewdyFX and CreaturesX8 effects. Choose your engines, explore 89 factory programs and shape sounds with touch controls and contextual Q-Links.\r\n\r\nClosed-source freeware by FMooP. The author reports that version 1.0.1035 passed hardware testing.\r\n\r\nSDK archive SHA-256: b9692284d56b525b0d35855d9c51c27cf9af7591475afb2bcb0b6945cc9ed174",
      "yanked": false,
      "warnings": [],
-     "downloads": 15,
+     "downloads": 18,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -1484,7 +1606,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 18
+   "downloads": 21
   },
   {
    "id": "cristobaldion-fusion",
@@ -3026,7 +3148,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 13,
+     "downloads": 14,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -3134,7 +3256,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 17
+   "downloads": 18
   },
   {
    "id": "lw-bs2",
@@ -4137,7 +4259,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: the live display now gives up DRM master right after opening the screen device, so the MPC software always keeps control of its display. Sound, presets and projects are unchanged. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 20,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -4326,7 +4448,7 @@
    "latest_beta": null,
    "updated": "2026-12-27",
    "added": "2026-12-28",
-   "downloads": 27
+   "downloads": 28
   },
   {
    "id": "lw-master",
@@ -11018,7 +11140,7 @@
      "notes": "Free LIVEWIRED plug-in for AKAI MPC. This update: your own preset names show correctly after loading, more factory presets, and a new name in the plug-in browser that starts with the type (list: https://eugenegetman.com/manuals/new-names.html). If you see the plug-in twice after the update, delete the folder with the old name. Projects and presets keep working. Manual, presets and more: https://eugenegetman.com",
      "yanked": false,
      "warnings": [],
-     "downloads": 21,
+     "downloads": 22,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -11127,7 +11249,7 @@
    "latest_beta": null,
    "updated": "2026-12-22",
    "added": "2026-12-28",
-   "downloads": 25
+   "downloads": 26
   },
   {
    "id": "lwds",
@@ -15201,7 +15323,7 @@
      "warnings": [
       "SDK zip not listed: the SDK zip should hold only 'Chris (Cristobal) Dion - VST - MPL-X', it holds ['Chris (Cristobal) Dion - VST - MPL-X', 'INSTALL.txt', 'README.md']"
      ],
-     "downloads": 3,
+     "downloads": 5,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -15307,7 +15429,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 4
+   "downloads": 6
   },
   {
    "id": "rheezo-drums",
@@ -17003,7 +17125,7 @@
      "notes": "The second instrument in FMooP\u2019s Microverse \u2013 Synth series.\r\n\r\n- Four-note paraphonic virtual analog engine with supersaw, FM and arpeggiator.\r\n- Six native panel navigation buttons and eight contextual Q-Links per page.\r\n- 32 original factory presets.\r\n- ARM32, ARM64 and Windows x64 binaries in one SDK 1.2 package.\r\n- Closed-source freeware. See LICENSE and the bundled third-party license notices.\r\n\r\nFor Open MPC standalone installation, MPC OS 3.10.1+ and External Plugin Support are required.",
      "yanked": false,
      "warnings": [],
-     "downloads": 14,
+     "downloads": 15,
      "flags": [],
      "depends": [],
      "conflicts": [],
@@ -17030,7 +17152,7 @@
    "latest_beta": null,
    "updated": "2026-12-28",
    "added": "2026-12-29",
-   "downloads": 14
+   "downloads": 15
   },
   {
    "id": "uebel-gemein",
