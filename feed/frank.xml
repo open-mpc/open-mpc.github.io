@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Frank: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/frank</id>
-<updated>2026-12-28T00:00:00Z</updated>
+<updated>2026-12-29T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>Frank 1.6.1</title><id>tag:mpc-vst-catalog,2026:frank@1.6.1</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/frank-1.6.1-967931152-mpc-armv7.zip"/><author><name>Sample Found</name></author><summary>A drummer built from parts. Frank is a drum groove generator for a stock MPC on MPC OS 3.10.1 or later. He plays any drum track on the MPC. **Fixed in 1.6.1** - Pads 15 and 16 play their own punch-ins when they are the first pads you press in a project that opens on pad bank A or C, as new ones do on an MPC Live III on MPC OS 3.11.0. On banks B and D, after changing banks, and after playing pads on Chromatic and then choosing Notes, tap pad 4 once first. - Touching the Groove Q-Link on groove 2 </summary></entry>
 <entry><title>Frank 1.6.0</title><id>tag:mpc-vst-catalog,2026:frank@1.6.0</id><updated>2026-12-28T00:00:00Z</updated><link href="https://github.com/open-mpc/mpc-vst-plugins/releases/download/sdk-converted/frank-1.6.0-959273665-mpc-armv7.zip"/><author><name>Sample Found</name></author><summary>A drummer built from parts. Frank writes two-bar drum grooves for a stock MPC on MPC OS 3.10.1 or later, and plays them into a drum track in time with the MPC. Tested on an MPC Live III on MPC OS 3.11.0. The 32-bit build for older models is in the folder and hasn't been tried on 3.10.1 or later. **To install,** download `Frank-1.6.0-mpc-sdk.zip` below, unzip it, and follow [the README](https://github.com/samplefound/frank-mpc3#install). The punch-in pads need **Pad Perform** set to **Notes**, in</summary></entry>
 </feed>
