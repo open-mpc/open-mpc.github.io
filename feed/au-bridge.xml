@@ -2,7 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AU Bridge: releases</title>
 <id>tag:mpc-vst-catalog,2026:feed/au-bridge</id>
-<updated>2026-12-29T00:00:00Z</updated>
+<updated>2026-12-30T00:00:00Z</updated>
 <rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>AU Bridge 0.5.1 (beta)</title><id>tag:mpc-vst-catalog,2026:au-bridge@0.5.1</id><updated>2026-12-30T00:00:00Z</updated><link href="https://github.com/violon76/MPC-AU-Bridge/releases/download/au-bridge-v0.5.1/AU-Bridge-0.5.1-mpc-aarch64.zip"/><author><name>Rafi</name></author><summary>Beta. Plays Audio Unit instruments hosted on a Mac from an MPC (Gen2: Live III and XL), over USB-C or Wi-Fi. Changes since 0.5.0: - LOAD is now on Q-Link 9 (the knob under SELECT, Q-Link 13): the first two knobs of the left column on the Live III, and the first two knobs on the MPC XL. - The selection knob now shows the title "Select". - 192.168.155.x (the USB network address range seen on the MPC XL) is recognised as a wired link, in the plugin and in the Mac app (USB LINK banner). - Tested on </summary></entry>
 <entry><title>AU Bridge 0.5.0 (beta)</title><id>tag:mpc-vst-catalog,2026:au-bridge@0.5.0</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/violon76/MPC-AU-Bridge/releases/download/au-bridge-v0.5.0/AU-Bridge-0.5.0-mpc-aarch64.zip"/><author><name>Rafi</name></author><summary>Beta. MPC plugin for Gen2 (aarch64), tested on a Live III only (MPC OS 3.11). Needs the AU Bridge Mac app (not notarized, see README) and, for the USB link, the USB Network add-in (separate release). Wi-Fi works without the add-in. Use at your own risk: see the disclaimer in the README. Not affiliated with Akai, inMusic or Apple.</summary></entry>
 </feed>
