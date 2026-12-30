@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T15:06:24Z",
+ "generated": "2026-12-30T15:26:24Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -104,6 +104,20 @@
        "runs programs": [
         "fork"
        ]
+      },
+      "aarch64: Komplete-Kontrol-M32/libm32launch64.so": {
+       "runs programs": [
+        "posix_spawn"
+       ]
+      },
+      "aarch64: Komplete-Kontrol-M32/m32helper64": {
+       "network": [
+        "bind",
+        "socket"
+       ],
+       "runs programs": [
+        "fork"
+       ]
       }
      },
      "assets": {
@@ -111,8 +125,14 @@
        "sha256": "6a458d983805edd56151fd2839487965a7d36347962b7c1203f44b7dcd563e9a",
        "size": 38134,
        "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.3/Komplete-Kontrol-M32-1.5.3-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "a0e1ba94c4ae74cbb55219c19af7d6d8e1f37be82539618ad37e6594e1519d35",
+       "size": 39750,
+       "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.3/Komplete-Kontrol-M32-1.5.3-mpc-aarch64.zip"
       }
      },
+     "gen2": true,
      "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.3/Komplete-Kontrol-M32-1.5.3-mpc-armv7.zip",
      "date": "2026-12-30",
      "channel": "stable",
@@ -122,7 +142,7 @@
       "Komplete-Kontrol-M32/libm32launch.so calls runs programs (posix_spawn): flagged for manual review (the author can explain why)",
       "Komplete-Kontrol-M32/m32helper calls network (bind, socket); runs programs (fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 8,
+     "downloads": 9,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -184,6 +204,20 @@
        "runs programs": [
         "fork"
        ]
+      },
+      "aarch64: Komplete-Kontrol-M32/libm32launch64.so": {
+       "runs programs": [
+        "posix_spawn"
+       ]
+      },
+      "aarch64: Komplete-Kontrol-M32/m32helper64": {
+       "network": [
+        "bind",
+        "socket"
+       ],
+       "runs programs": [
+        "fork"
+       ]
       }
      },
      "assets": {
@@ -191,8 +225,14 @@
        "sha256": "98938a4b8590434a855b1147b25b83798ef8e289deb094ed682939cd82e8bde4",
        "size": 38078,
        "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.2/Komplete-Kontrol-M32-1.5.2-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "3096fdb3786469ecf0e35b7430e61c4113caf5ce9b7662c9c5b3f4471bef26bb",
+       "size": 39694,
+       "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.2/Komplete-Kontrol-M32-1.5.2-mpc-aarch64.zip"
       }
      },
+     "gen2": true,
      "url": "https://github.com/anthonytheinventor/m32-mpc/releases/download/v1.5.2/Komplete-Kontrol-M32-1.5.2-mpc-armv7.zip",
      "date": "2026-12-29",
      "channel": "stable",
@@ -396,14 +436,15 @@
    "tier": "listed",
    "verified_on": [],
    "bar_missing": [
-    "tested"
+    "tested",
+    "tested-gen2"
    ],
    "featured": false,
    "latest": "1.5.3",
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-12-27",
-   "downloads": 57,
+   "downloads": 58,
    "shares_hooks": []
   },
   {
