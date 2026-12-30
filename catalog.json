@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-30T10:28:44Z",
+ "generated": "2026-12-30T10:53:59Z",
  "attribution": {
   "source": "OpenMPC",
   "url": "https://open-mpc.github.io",
@@ -313,7 +313,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 344,
+     "downloads": 345,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -885,7 +885,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 9608
+   "downloads": 9609
   },
   {
    "id": "8bit-schmitter",
@@ -1105,7 +1105,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 488,
+     "downloads": 489,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -1677,7 +1677,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 10615
+   "downloads": 10616
   },
   {
    "id": "tr-8x8",
@@ -1763,7 +1763,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 342,
+     "downloads": 343,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -1870,7 +1870,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-11-20",
-   "downloads": 1430
+   "downloads": 1431
   },
   {
    "id": "tr-9w9",
@@ -1969,7 +1969,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 406,
+     "downloads": 407,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -2555,7 +2555,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 10076
+   "downloads": 10077
   },
   {
    "id": "tr-9x9",
@@ -2646,7 +2646,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 327,
+     "downloads": 328,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -2758,7 +2758,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-11-20",
-   "downloads": 1359
+   "downloads": 1360
   },
   {
    "id": "acid",
@@ -3621,7 +3621,7 @@
      "notes": "# Acid-303 2.2.0\n\n- A new gold case. Tap GOLD or SILVER at the top right of either page\n- Silver stays the default\n- The choice is one setting for the whole MPC, and opening a project does not change it\n- Thanks to @daslicht for the gold finish and the switch\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 19,
+     "downloads": 20,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -4320,7 +4320,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-10-23",
-   "downloads": 6958
+   "downloads": 6959
   },
   {
    "id": "acidgenez",
@@ -14691,7 +14691,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 282,
+     "downloads": 283,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -14896,7 +14896,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-11",
-   "downloads": 775
+   "downloads": 776
   },
   {
    "id": "bytez",
@@ -19378,7 +19378,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2039,
+     "downloads": 2040,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -19548,7 +19548,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 4698
+   "downloads": 4699
   },
   {
    "id": "coast-2-coast",
@@ -19770,7 +19770,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 340,
+     "downloads": 341,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -19803,7 +19803,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 340
+   "downloads": 341
   },
   {
    "id": "combz",
@@ -20763,7 +20763,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Corruptz-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Corruptz-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Corruptz-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Corruptz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 238,
+     "downloads": 239,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -21054,7 +21054,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-11",
-   "downloads": 880
+   "downloads": 881
   },
   {
    "id": "costello-reverb",
@@ -21801,7 +21801,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 616,
+     "downloads": 617,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -21827,7 +21827,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 455
+   "downloads": 456
   },
   {
    "id": "crate-dice",
@@ -26953,7 +26953,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 274,
+     "downloads": 275,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -26986,7 +26986,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-14",
-   "downloads": 274
+   "downloads": 275
   },
   {
    "id": "csxxl",
@@ -27483,7 +27483,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 432,
+     "downloads": 433,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -27521,7 +27521,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-11",
-   "downloads": 432
+   "downloads": 433
   },
   {
    "id": "ctrl-giant",
@@ -29240,7 +29240,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 385,
+     "downloads": 387,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -29812,7 +29812,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-02",
-   "downloads": 9361
+   "downloads": 9363
   },
   {
    "id": "op1fx-cwo",
@@ -31164,7 +31164,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 330,
+     "downloads": 331,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -31442,7 +31442,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-09",
-   "downloads": 993
+   "downloads": 994
   },
   {
    "id": "op1fx-delay",
@@ -32060,7 +32060,7 @@
       "Plugin Skins/fader_v_160.png is 20320 px tall; keep skin images under 16384 px (fewer or smaller filmstrip frames)",
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1035,
+     "downloads": 1036,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -33016,7 +33016,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-09-29",
-   "downloads": 25380
+   "downloads": 25381
   },
   {
    "id": "op1fx-digital",
@@ -33104,7 +33104,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1574,
+     "downloads": 1575,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -33274,7 +33274,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 4022
+   "downloads": 4023
   },
   {
    "id": "dinxxl",
@@ -33734,7 +33734,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 486,
+     "downloads": 487,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -33767,7 +33767,7 @@
    "latest_beta": null,
    "updated": "2026-12-12",
    "added": "2026-12-12",
-   "downloads": 357
+   "downloads": 358
   },
   {
    "id": "djfx-looper",
@@ -35114,7 +35114,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Jamie Fenton - VST - Downrush', it holds ['INSTALL.txt', 'Jamie Fenton - VST - Downrush', 'README.md']"
      ],
-     "downloads": 944,
+     "downloads": 945,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -35319,7 +35319,7 @@
    "latest_beta": null,
    "updated": "2026-11-30",
    "added": "2026-11-20",
-   "downloads": 2265
+   "downloads": 2266
   },
   {
    "id": "dr34mless",
@@ -37308,7 +37308,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Driftz-0.1.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Driftz-0.1.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nDriftz 0.1.0: first public release. Twelve engines (Duo and Quad delay lines, three halls, three granular modes) on a shared 44.7 second tape, with Blur, Drift, Drive, suppress-or-compress, high and low cut, Reverse, Erase and Record, six programs and MPC Sample Knob FX. The Linux sanitizer check does not pass yet and is not claimed.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Driftz-0.1.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Driftz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 126,
+     "downloads": 127,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -37341,7 +37341,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-23",
-   "downloads": 126
+   "downloads": 127
   },
   {
    "id": "drips",
@@ -37439,7 +37439,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2345,
+     "downloads": 2346,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -37555,7 +37555,7 @@
    "latest_beta": null,
    "updated": "2026-11-14",
    "added": "2026-10-13",
-   "downloads": 4192
+   "downloads": 4193
   },
   {
    "id": "drloguexxl",
@@ -38289,7 +38289,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1561,
+     "downloads": 1562,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -38459,7 +38459,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 4009
+   "downloads": 4010
   },
   {
    "id": "op1fx-dsynth",
@@ -42273,7 +42273,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Etchez-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Etchez-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nFirst public release: draw a tune with two knobs or a finger, play the connect-the-dots game, and stop everything with the STOP key.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Etchez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 57,
+     "downloads": 58,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -42306,7 +42306,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-28",
-   "downloads": 57
+   "downloads": 58
   },
   {
    "id": "eucalypso",
@@ -44067,7 +44067,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "SDK zip not listed: the SDK zip should hold only 'Lumina Aerospace LLC - VST - F4 Phantom', it holds ['INSTALL.txt', 'Lumina Aerospace LLC - VST - F4 Phantom', 'README.md']"
      ],
-     "downloads": 1461,
+     "downloads": 1462,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -44093,7 +44093,7 @@
    "latest_beta": null,
    "updated": "2026-11-18",
    "added": "2026-11-17",
-   "downloads": 1461
+   "downloads": 1462
   },
   {
    "id": "fastg-bitcrusher",
@@ -46354,7 +46354,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1107,
+     "downloads": 1108,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -46451,7 +46451,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 456,
+     "downloads": 457,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -46542,7 +46542,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 510,
+     "downloads": 511,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -46575,7 +46575,7 @@
    "latest_beta": null,
    "updated": "2026-12-07",
    "added": "2026-12-05",
-   "downloads": 1671
+   "downloads": 1674
   },
   {
    "id": "focus-dynamics",
@@ -46676,7 +46676,7 @@
      "notes": "Focus DX helps tracks and mixes sound clearer, tighter and more present. Use its spectral dynamics to rein in boomy bass, smooth harsh peaks, bring out detail and give drums and busy mixes more punch.\n\nThis is the first release under the Focus DX name. Version 1.1.0 was an unpublished development milestone.\n\n- Native MPC graphs, knobs, faders and meters replace the large dynamic image strips.\n- Tilt shelf icons are visible; volume-fader tracks blend into the panel; 0 dB reference lines stay solid above the meters.\n- MPC downloads use the optimized CPU profile from the current preview. Spectrum Off reclaims analysis buffers; Off and Freeze stop FFT scheduling.\n- Shared native/desktop control delivery fixes combined-control automation errors while preserving plugin identity and saved-control formats.\n- No added plugin buffering latency; release native tests measure zero onset delay at 44.1, 48 and 96 kHz.\n\n**Download:** use `FOCUS-Dynamics-1.2.0-mpc-sdk.zip` for a complete ARM32/ARM64 folder-copy install. The armv7 and aarch64 archives are for catalog installers. Legacy archive names are retained for catalog compatibility; the plugin appears as Focus DX.\n\nRequires MPC OS 3.10.1 or later with Enhancements and External Plugin Support enabled. Back up projects and the old plugin folder, keep only one old/new copy installed, and save before restarting the MPC app. See the installation guide for the product-folder rename and rollback.\n\nChecks: 32 CTests, 46 UI tests, 19 native-host checks and 96 bit-exact native/core comparisons pass. Both CPU packages pass current OpenMPC catalog validation without warnings. The current preview UI was accepted on MPC XL / OS 3.11.0.12; an exact 1.2.0 release hardware test, all-device CPU measurements and universal listening equivalence are not claimed.\n\nThe optional desktop VST3 remains a separate experimental source build and is not included in these MPC downloads. Source is MIT licensed; required runtime and installer notices are included.\n\nBoth exact uploaded CPU archives pass install, upgrade and uninstall on Ubuntu, along with their checksums and catalog checks: https://github.com/freqheads/focus-dx-mpc/actions/runs/51259205795\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 101,
+     "downloads": 102,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -46702,7 +46702,7 @@
    "latest_beta": null,
    "updated": "2026-12-23",
    "added": "2026-12-20",
-   "downloads": 230
+   "downloads": 231
   },
   {
    "id": "force-link-audio",
@@ -47847,7 +47847,7 @@
    "kind": "instrument",
    "license": "PolyForm-Shield-1.0.0",
    "summary": "Drum groove generator. 100 two-bar grooves with takes, density and mutes for each drum, a feel control and punch-in fills and rolls, played over MIDI on a drum track. Makes no sound of its own. Needs MPC OS 3.10.1 or later. Tested on an MPC Live III and an MPC One+.",
-   "screenshot": "https://raw.githubusercontent.com/samplefound/frank-mpc3/v1.6.0/docs/page.png",
+   "screenshot": "https://raw.githubusercontent.com/samplefound/frank-mpc3/v1.6.1/docs/page.png",
    "style": "generative",
    "role": "midi",
    "min_os": "3.10.1",
@@ -50422,7 +50422,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Gatez-0.2.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Gatez-0.2.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Gatez-0.2.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Gatez/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 200,
+     "downloads": 201,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -50541,7 +50541,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-14",
-   "downloads": 393
+   "downloads": 394
   },
   {
    "id": "gawd-sample",
@@ -51565,7 +51565,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Ghostz-0.3.0-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Ghostz-0.3.0-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nA new 3D pedal skin: a rendered pedal on a butcher-block desk with its control deck beside it. Sound, parameters and Q-Link assignments are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Ghostz-0.3.0-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Ghostz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 211,
+     "downloads": 212,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -51772,7 +51772,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-12-11",
-   "downloads": 656
+   "downloads": 657
   },
   {
    "id": "glass-spheres",
@@ -52000,7 +52000,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Goldz-0.1.3-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Goldz-0.1.3-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nThe circuit-bent BENT page now carries the Greasy.wtf mark in place of the old crate logo. Sound, parameters and Q-Links are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included. Download `Goldz-0.1.3-mpc-sample-melodee.zip`: the plugin and its own MPC Sample screens in one zip. Copy the zip to `Melodee/Plugins` on the card and Melodee installs both. The screens need Melodee OS.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Goldz/issues) with the plugin version, your MPC model and MPC OS version. Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements: [Discord](https://greasy.wtf/discord). Made something with it? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7 [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on Discord. All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 174,
+     "downloads": 175,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -52205,7 +52205,7 @@
    "latest_beta": null,
    "updated": "2026-12-20",
    "added": "2026-12-11",
-   "downloads": 613
+   "downloads": 614
   },
   {
    "id": "gpp-link",
@@ -56228,7 +56228,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 228,
+     "downloads": 229,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -56346,7 +56346,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-15",
-   "downloads": 429
+   "downloads": 430
   },
   {
    "id": "grudgez",
@@ -57664,7 +57664,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 211,
+     "downloads": 212,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -57784,7 +57784,7 @@
    "latest_beta": null,
    "updated": "2026-12-17",
    "added": "2026-12-15",
-   "downloads": 395
+   "downloads": 396
   },
   {
    "id": "headdrumz-knock",
@@ -59018,7 +59018,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 322,
+     "downloads": 323,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -59225,7 +59225,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-06",
-   "downloads": 867
+   "downloads": 868
   },
   {
    "id": "hildegard",
@@ -59538,7 +59538,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 416,
+     "downloads": 417,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -59630,7 +59630,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 524,
+     "downloads": 525,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -59663,7 +59663,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 625
+   "downloads": 627
   },
   {
    "id": "homicide-d",
@@ -59760,7 +59760,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 338,
+     "downloads": 339,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -59842,7 +59842,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 499,
+     "downloads": 500,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -59868,7 +59868,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 586
+   "downloads": 588
   },
   {
    "id": "homicide-s",
@@ -59965,7 +59965,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 325,
+     "downloads": 326,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -60047,7 +60047,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 479,
+     "downloads": 480,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -60073,7 +60073,7 @@
    "latest_beta": null,
    "updated": "2026-12-18",
    "added": "2026-12-12",
-   "downloads": 564
+   "downloads": 566
   },
   {
    "id": "howlz",
@@ -60170,7 +60170,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 256,
+     "downloads": 257,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -60203,7 +60203,7 @@
    "latest_beta": null,
    "updated": "2026-12-15",
    "added": "2026-12-15",
-   "downloads": 256
+   "downloads": 257
   },
   {
    "id": "hs-bass-focus",
@@ -61200,7 +61200,7 @@
      "notes": "Monophonic subtractive bass synth emulating the Roland SH-101.\n\nPort of the Schwung module **HUSH ONE** by charlesvestal to the MPC/Force plugin host, compiled unchanged from `charlesvestal/schwung-hush1` at `598ab90505f7` (`MIT`), linked with the mpc-vst-plugins VST2 wrapper and this repository's Schwung adapter `adapters/schwung/`. Gen1 build: armv7, glibc \u2264 2.29.\n\n## Sources\n- module: https://github.com/charlesvestal/schwung-hush1/tree/598ab90505f7f924d09ed83f47e46430218cd43b\n- wrapper + skin generator, [open-mpc/mpc-vst-plugins](https://github.com/open-mpc/mpc-vst-plugins) @ [`c4f8b7d`](https://github.com/open-mpc/mpc-vst-plugins/tree/c4f8b7d613584f2bc6d1c10872e31a8508562b26): `wrapper/vst2_wrap.c`, `wrapper/engine.h`, `tools/gen_vst.py` (skin), `tools/release.py` (packaging)\n- adapter and port definition (this repo): [`ports/hush-one`](https://github.com/michaelmenesescs/mpc-schwung-ports/tree/main/ports/hush-one), [`adapters/schwung`](https://github.com/michaelmenesescs/mpc-schwung-ports/tree/main/adapters/schwung)\n\n## Build\n```sh\ngit clone https://github.com/michaelmenesescs/mpc-schwung-ports && cd mpc-schwung-ports\n./build.sh hush-one\n```\n`build.sh` fetches the pinned upstream commit into `.build/`, renders the skin and `params.h` with the pinned mpc-vst-plugins tools, compiles in `arm32v7/gcc:11-bullseye`, and packages with `tools/release.py`. Docker required.\n\n## Install\nUnzip and copy `portable/<Vendor> - VST - <Name>/` into `VST2 Plugins/` on a drive (MPC OS 3.10.1+, External Plugin Support on), or run `install.sh` on the device from a root shell. `INSTALL.md` inside the zip covers both. Unofficial: back up first.\n\nLicence of the module: `MIT` \u2014 the upstream licence file(s) ship inside the zip as `portable/<Vendor> - VST - <Name>/LICENSES/`. This repository's glue is MIT.\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 766,
+     "downloads": 767,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -61226,7 +61226,7 @@
    "latest_beta": null,
    "updated": "2026-11-26",
    "added": "2026-11-26",
-   "downloads": 766
+   "downloads": 767
   },
   {
    "id": "hybridz",
@@ -63350,7 +63350,7 @@
      "notes": "**Fixes MPC freezing when you add a second Jade or load a project.**\n\n- Jade now sends its settings to MPC at a steady pace. After a patch change it can take a few seconds for every knob to catch up.\n- Same sound, parameters and ID. Your ROMs and favourites are kept when you update.",
      "yanked": false,
      "warnings": [],
-     "downloads": 39,
+     "downloads": 40,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -64128,7 +64128,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-07",
-   "downloads": 1342
+   "downloads": 1343
   },
   {
    "id": "jamclock",
@@ -66262,7 +66262,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 757,
+     "downloads": 758,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -66471,7 +66471,7 @@
    "latest_beta": null,
    "updated": "2026-12-19",
    "added": "2026-10-22",
-   "downloads": 5936
+   "downloads": 5937
   },
   {
    "id": "ju-08",
@@ -66562,7 +66562,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 124,
+     "downloads": 125,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -66741,7 +66741,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-11-14",
-   "downloads": 3961
+   "downloads": 3962
   },
   {
    "id": "juicez",
@@ -68343,7 +68343,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 345,
+     "downloads": 346,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -68548,7 +68548,7 @@
    "latest_beta": null,
    "updated": "2026-12-14",
    "added": "2026-12-11",
-   "downloads": 766
+   "downloads": 767
   },
   {
    "id": "knots",
@@ -71215,7 +71215,7 @@
       "portable/Live OS - VST - Live OS Launcher/VST/live-os-launcher-arm64.so calls network (connect, getaddrinfo, recv, send, socket); runs programs (execvp, fork, posix_spawnp); loads code at runtime (dlopen); changes the system (chroot, setgid, setuid): flagged for manual review (the author can explain why)",
       "portable/Live OS - VST - Live OS Launcher/boot/liveos/liveos_boot.so calls runs programs (execve, fork): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 26,
+     "downloads": 27,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -71890,7 +71890,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-13",
-   "downloads": 867
+   "downloads": 868
   },
   {
    "id": "live-output-recorder",
@@ -73433,7 +73433,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Lost-Habits-0.3.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Lost-Habits-0.3.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nLost Habits 0.3.1: Switching presets quickly is much lighter on the MPC. Sound, skin, parameters and presets are the same.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/LostHabits/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).",
      "yanked": false,
      "warnings": [],
-     "downloads": 59,
+     "downloads": 60,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -73812,7 +73812,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-11",
-   "downloads": 871
+   "downloads": 872
   },
   {
    "id": "lpf-101",
@@ -77419,7 +77419,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 567,
+     "downloads": 568,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -77997,7 +77997,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-11-15",
-   "downloads": 3663
+   "downloads": 3664
   },
   {
    "id": "m0rph3",
@@ -80622,7 +80622,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 882,
+     "downloads": 883,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -80701,7 +80701,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 375,
+     "downloads": 376,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -80794,7 +80794,7 @@
    "latest_beta": null,
    "updated": "2026-12-04",
    "added": "2026-12-04",
-   "downloads": 1224
+   "downloads": 1226
   },
   {
    "id": "mantra",
@@ -103814,7 +103814,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 5757,
+     "downloads": 5758,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -103923,7 +103923,7 @@
    "latest_beta": null,
    "updated": "2026-10-05",
    "added": "2026-10-01",
-   "downloads": 7234
+   "downloads": 7235
   },
   {
    "id": "mpc-radio",
@@ -114985,7 +114985,7 @@
      "notes": "Nebula 1.83.0, an ambient drone instrument for Akai MPC standalone hardware.\n\n**Install:** unzip and copy the `KD - VST - Nebula` folder into a `VST2 Plugins` folder on an MPC drive, then restart the MPC (or rescan plugins).\n\n**Needs:** MPC OS 3.10.1 or later, and on the MPC: Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support. Nebula is an instrument: it does not run on the MPC Sample.\n\n**This version (1.81.0 \u2192 1.83.0):**\n- **A calmer, clearer screen (1.83):** the nebula is softer behind the panels, the chosen button in a row is easy to read and the *Try* line can be read on every page. Switches carry a power symbol, buttons that act at every press say *Tap*, and gold only marks a module to switch on.\n- **STEPS (1.83):** sixteen faders, so the groove shows at a glance. Same Q-Links.\n- **MAC B-C (1.83)** is now on function key 6, right after MACROS (it was on key 4).\n- **Fixed: Chord Bars has its Taps button (1.82.1)** on the DUO page. The buttons read 1, 2, 4, 8, Taps; before, *4 Bars* and *8 Bars* could pick the wrong one.\n- **Fixed (1.82.1):** a project's BED opens with its own name, a BED Sound chosen while DUO is off is kept, and the looper no longer keeps a processor core busy when the MPC is out of memory.\n- **Less CPU (1.82):** about a fifth less for an ordinary program, a tenth less for the heaviest, measured on a computer. 32-bit MPCs (Live, X, One, Force) now use the processor's vector unit.\n- **Fixed: strings in tune during a COLLAPSE (1.82).** With Strings on, the lowest strings could ring up to six semitones too high.\n- **Smaller skin (1.82.1):** the file that describes the pages is 4.6 MB instead of 16.6 MB.\n\nPrograms, projects and scenes keep their values. Apart from the Strings fix, the factory programs sound bit for bit as before.\n\nFull list in [CHANGELOG.md](https://github.com/karmadealer/Nebula_drone-machine_MPC/blob/nebula-v1.83.0/CHANGELOG.md).\n\n**Status:** checked with the MPC Plugin SDK host simulator and the regression suite. Tested on an MPC Live III (MPC OS 3.11).\n\nLicence: PolyForm Noncommercial 1.0.0 (free for non-commercial use).\n",
      "yanked": false,
      "warnings": [],
-     "downloads": 78,
+     "downloads": 79,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -115525,7 +115525,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-11-29",
-   "downloads": 2562
+   "downloads": 2563
   },
   {
    "id": "neon-moth",
@@ -117555,7 +117555,7 @@
      "notes": "- Fixes static in bounce and audio export\n- Updated emulator engine (Gearmulator)\n- Pad Favourites: recall favourites from the pads (BANKS page)\n\nThanks to CharlesBT for the bounce fix.\n\nYour ROM, banks and favourites are kept when you update.",
      "yanked": false,
      "warnings": [],
-     "downloads": 20,
+     "downloads": 23,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -117960,7 +117960,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-11-15",
-   "downloads": 2545
+   "downloads": 2548
   },
   {
    "id": "noema",
@@ -119109,7 +119109,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 722,
+     "downloads": 723,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -119141,7 +119141,7 @@
    "latest_beta": null,
    "updated": "2026-12-05",
    "added": "2026-12-05",
-   "downloads": 550
+   "downloads": 551
   },
   {
    "id": "nova-audio",
@@ -123612,7 +123612,7 @@
       "portable/OpenMPC - VST - Plugin Manager/bgserver-gen1/openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "portable/OpenMPC - VST - Plugin Manager/openmpc_pm_g2.so calls network (bind, listen, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 1217,
+     "downloads": 1218,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -125060,7 +125060,7 @@
    "latest_beta": null,
    "updated": "2026-12-21",
    "added": "2026-10-28",
-   "downloads": 25212
+   "downloads": 25213
   },
   {
    "id": "open303",
@@ -125144,7 +125144,7 @@
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
       "plugin_list.awk differs from this repo's current copy: review it"
      ],
-     "downloads": 2969,
+     "downloads": 2970,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -125308,7 +125308,7 @@
    "latest_beta": null,
    "updated": "2026-10-23",
    "added": "2026-10-08",
-   "downloads": 6712
+   "downloads": 6713
   },
   {
    "id": "opto-leveler",
@@ -134809,6 +134809,102 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "3.0.5",
+     "size": 1529827,
+     "defer": true,
+     "sha256": "fb6ea5661eb3cdc3f0ada0b8e4ba9744ce133d473b852834249eb437606e6625",
+     "param_compat": 3,
+     "max_glibc": "2.34",
+     "cpu": null,
+     "requires": "MPC OS 3.11 or later, Enhancements on with Launchers ticked.",
+     "manifest": {
+      "schema": 1,
+      "id": "pm-app",
+      "name": "Plugin Manager 3",
+      "version": "3.0.5",
+      "kind": "addin",
+      "layout": "addin",
+      "so": "openmpc-pm-shim.so",
+      "conf": null,
+      "files": [
+       "pm-shim-start.sh",
+       "pm-app-remove.sh",
+       "icon.png",
+       "pm-app-folder.tar.gz"
+      ],
+      "user_data": [],
+      "arch": "armv7",
+      "max_glibc": "2.34",
+      "param_compat": 3,
+      "about": "Plugin Manager 3: the new Manager as an app in the mode menu, for MPC OS 3.11 and later. Replaces the 2.x Plugin Manager App.",
+      "requires": "MPC OS 3.11 or later, Enhancements on with Launchers ticked.",
+      "conflicts": [
+       "modeslot"
+      ],
+      "source_repo": "open-mpc/plugin-manager",
+      "license": "MIT",
+      "cpu": null
+     },
+     "flags": {
+      "openmpc-pm-shim.so": {
+       "network": [
+        "sendto",
+        "socket"
+       ],
+       "runs programs": [
+        "execl",
+        "fork"
+       ]
+      },
+      "aarch64: openmpc-pm-shim.so": {
+       "network": [
+        "sendto",
+        "socket"
+       ],
+       "runs programs": [
+        "execl",
+        "fork"
+       ]
+      }
+     },
+     "hooks": [
+      "__ioctl_time64",
+      "ioctl",
+      "snd_rawmidi_close",
+      "snd_rawmidi_read"
+     ],
+     "chains": true,
+     "assets": {
+      "armv7": {
+       "sha256": "fb6ea5661eb3cdc3f0ada0b8e4ba9744ce133d473b852834249eb437606e6625",
+       "size": 1529827,
+       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.5/Plugin-Manager-App-3.0.5-mpc-armv7.zip"
+      },
+      "aarch64": {
+       "sha256": "24dda803e4094031d0afe52e1d77888a4e5b3edd6409db555bb984f030395ead",
+       "size": 1529273,
+       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.5/Plugin-Manager-App-3.0.5-mpc-aarch64.zip"
+      }
+     },
+     "gen2": true,
+     "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v3.0.5/Plugin-Manager-App-3.0.5-mpc-armv7.zip",
+     "date": "2026-12-30",
+     "channel": "stable",
+     "notes": "## Fixed\n- Locations no longer says \"Can't install here\" for a `noexec` USB stick or SD card when External Plugin Support is on. Plugins go to `VST2 Plugins` on that drive, so it now has **Make default**.\n\nThe Open MPC Plugin Manager as a launcher app, for MPC OS 3.11 and later: one folder, `plugin-manager/`, for `Launchers/` on the internal drive (or any drive). The Plugin Manager's Apps shelf puts it there; by hand, copy the folder in. One zip for every MPC on 3.11 and the Force.\n\nThe first time its tile is run it asks to install a small display add-in (one MPC restart); from then on it opens over MPC's own screen and EXIT brings MPC back. Without it, or if it cannot be used on your MPC build, it stops MPC while it is open, so save your project first. Not supported by Akai: the display add-in is outside the SDK and may stop working with an MPC update; the full-screen mode always works. From the 2.x Manager, install the add-in `Plugin Manager 3` instead (the Plugin-Manager-App zips).\n\nBuilt by GitHub Actions from open-mpc/plugin-manager@98f551d with mpc-vst-plugins@f56614c.\n\n",
+     "yanked": false,
+     "warnings": [
+      "needs GLIBC 2.34: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)",
+      "install.sh differs from this repo's current template (older release tool, or modified): review it",
+      "openmpc-pm-shim.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)"
+     ],
+     "downloads": 3,
+     "depends": [],
+     "conflicts": [
+      "modeslot"
+     ],
+     "tested": []
+    },
+    {
      "version": "3.0.4",
      "size": 1529086,
      "defer": true,
@@ -135799,134 +135895,6 @@
       "modeslot"
      ],
      "tested": []
-    },
-    {
-     "version": "2.5.1",
-     "size": 38382638,
-     "defer": true,
-     "sha256": "368a5dd04633a1525b3f146ee1bff883b48062856d2931c3151eb5e47882670e",
-     "param_compat": 2,
-     "max_glibc": "2.34",
-     "cpu": null,
-     "requires": "MPC OS 3.10.1 or later for the tile. Addin Restore (PATCHES in the Plugin Manager, installed with this app by the Manager) so the app comes back after a reboot.",
-     "manifest": {
-      "schema": 1,
-      "id": "pm-app",
-      "name": "Plugin Manager App",
-      "version": "2.5.1",
-      "kind": "addin",
-      "layout": "addin",
-      "so": "modeslot.so",
-      "conf": null,
-      "files": [
-       "openmpc-pm-daemon",
-       "openmpc-pm-splash",
-       "pm-app-start.sh",
-       "pm-screen.sh",
-       "pm-skin.tar",
-       "TitilliumWeb-SemiBold.ttf",
-       "TitilliumWeb-Bold.ttf",
-       "OFL-TitilliumWeb.txt",
-       "page.png",
-       "icon.png"
-      ],
-      "user_data": [],
-      "arch": "armv7",
-      "max_glibc": "2.34",
-      "param_compat": 2,
-      "about": "The Open MPC Plugin Manager as an app: a Plugin Manager tile in MENU, full screen, and the web page on port 8790, without the plugin (Gen2, Gen1 MPC and Force: MPC OS 3.10.1 and 3.11.0, and later builds through Akai's launchers).",
-      "requires": "MPC OS 3.10.1 or later for the tile. Addin Restore (PATCHES in the Plugin Manager, installed with this app by the Manager) so the app comes back after a reboot.",
-      "conflicts": [
-       "modeslot"
-      ],
-      "source_repo": "open-mpc/plugin-manager",
-      "license": "MIT",
-      "cpu": null
-     },
-     "flags": {
-      "modeslot.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "execl",
-        "fork"
-       ]
-      },
-      "openmpc-pm-daemon": {
-       "network": [
-        "bind",
-        "listen",
-        "recv",
-        "socket"
-       ],
-       "runs programs": [
-        "popen",
-        "posix_spawnp"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      },
-      "aarch64: modeslot.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "execl",
-        "fork"
-       ]
-      },
-      "aarch64: openmpc-pm-daemon": {
-       "network": [
-        "bind",
-        "listen",
-        "recv",
-        "socket"
-       ],
-       "runs programs": [
-        "popen",
-        "posix_spawnp"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      }
-     },
-     "hooks": [],
-     "chains": false,
-     "assets": {
-      "armv7": {
-       "sha256": "368a5dd04633a1525b3f146ee1bff883b48062856d2931c3151eb5e47882670e",
-       "size": 38382638,
-       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.5.1/Plugin-Manager-App-2.5.1-mpc-armv7.zip"
-      },
-      "aarch64": {
-       "sha256": "b9aa55ac893137d42196fe7dcd77822830f173b7909c812776a9851100387bd7",
-       "size": 38477307,
-       "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.5.1/Plugin-Manager-App-2.5.1-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "url": "https://github.com/open-mpc/plugin-manager/releases/download/plugin-manager-app-v2.5.1/Plugin-Manager-App-2.5.1-mpc-armv7.zip",
-     "date": "2026-12-16",
-     "channel": "stable",
-     "notes": "**Plugin Manager App 2.5.1**\n\n**New: a MENU tile on MPC OS 3.11 builds the app has no profile for.** Where the app cannot add its own tile, it adds a \"Plugin Manager (save first)\" tile through Akai's launchers (Preferences > Enhancements > Enable Enhancements, and tick Launchers). Tapping it stops MPC and shows the Manager full screen; MPC starts again afterwards. On the 3.11.0.12 builds nothing changes: one tile, inside MPC (#92, from jacob-sabella).\n\n**Fixed:** the update screen finds the display on any DRM card (#93); a name starting with `\u03c0` no longer shows `M\u20ac` as initials (#89).\n\n**Tested:** on an MPC Live III with MPC OS 3.11.0.12 (this CI build: one tile, it opens, About says 2.5.1, MPC kept running), and the launcher in the emulator on Gen2 with 3.11.0.12 (the refusal was simulated). Not tried: a real build without a profile, and Force and Gen1 hardware on 3.11.\n\nThe Open MPC Plugin Manager as an app: a Plugin Manager tile in MENU, full screen, and the web page on port 8790, without the plugin. MPC OS 3.10.1 or 3.11.0, Gen2 (MPC Live III, One G2, Key G2, XL).\n\nPatches MPC while it loads (a library preloaded into MPC; it checks the exact MPC build first and changes nothing on any other). Install it from the Plugin Manager's add-ins list, which also installs Addin Restore so it comes back after a reboot.\n\nUninstalling and the file list are in `INSTALL.md` inside the zip.\n\n---\nBuilt by GitHub Actions from open-mpc/plugin-manager@1c6bf3a with mpc-vst-plugins@73db367.\n\n---\n**Gen1 (armv7) build** (`Plugin-Manager-App-2.5.1-mpc-armv7.zip`), for Force and Gen1 MPC on MPC OS 3.10.1 and 3.11.0, built locally from the same source with the same tools. Its installer files are the same as the Gen2 zip's. Not tried on a Gen1 device or a Force.\n",
-     "yanked": false,
-     "warnings": [
-      "needs GLIBC 2.34: listed as MPC OS 3.x only (MPC OS 2.x has about 2.32; build with arm32v7/gcc:11-bullseye to reach it)",
-      "addin-lib.sh differs from this repo's current template (older release tool, or modified): review it",
-      "modeslot.so calls network (sendto, socket); runs programs (execl, fork): flagged for manual review (the author can explain why)",
-      "openmpc-pm-daemon calls network (bind, listen, recv, socket); runs programs (popen, posix_spawnp); loads code at runtime (dlopen): flagged for manual review (the author can explain why)"
-     ],
-     "downloads": 306,
-     "depends": [],
-     "conflicts": [
-      "modeslot"
-     ],
-     "tested": []
     }
    ],
    "maintenance": {
@@ -135941,11 +135909,11 @@
     "tested-gen2"
    ],
    "featured": false,
-   "latest": "3.0.4",
+   "latest": "3.0.5",
    "latest_beta": null,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "added": "2026-11-24",
-   "downloads": 3735,
+   "downloads": 3738,
    "shares_hooks": [
     {
      "id": "remote",
@@ -169188,7 +169156,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 449,
+     "downloads": 450,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -169434,7 +169402,7 @@
    "latest_beta": null,
    "updated": "2026-12-16",
    "added": "2026-10-26",
-   "downloads": 4319
+   "downloads": 4320
   },
   {
    "id": "poli-shhhhh",
@@ -176627,8 +176595,8 @@
    "repo": "jhirn/steMPC",
    "kind": "effect",
    "license": "MIT",
-   "summary": "Splits a pool sample into up to 6 stems on the MPC and adds them to the pool. Choose your model, downloaded from Hugging Face (100 to 860 MB each). Playback stops while it works. Writes a controller script outside its folder and needs one MPC restart. Requires MPC OS 3.11 with Unverified Controller Scripts on. Gen2, tested on the MPC Live III.",
-   "screenshot": "https://raw.githubusercontent.com/jhirn/steMPC/v0.1.1/docs/screenshots/split.png",
+   "summary": "Splits a pool sample into up to 6 stems on the MPC. Models come from Hugging Face (100-460 MB each). Playback stops while it works. Writes a controller script outside its folder and needs one MPC restart. Requires MPC OS 3.11 with Unverified Controller Scripts on. Tested on the Live III; Gen1 by its developer on a One+. Gen1 is about 6x slower.",
+   "screenshot": "https://raw.githubusercontent.com/jhirn/steMPC/v0.3.0/docs/screenshots/split.png",
    "style": "utility",
    "tags": [
     "ai",
@@ -176642,13 +176610,13 @@
    "versions": [
     {
      "version": "0.3.0",
-     "size": 7326175,
+     "size": 3197448,
      "defer": true,
-     "sha256": "225c2fdf16031de654588f8b6df01dd3548e996530a496508da29f9539ffd496",
+     "sha256": "1b4290aca440392df4e57404679887b5befb53b51e689e5f59a930fc83ccd0b1",
      "param_compat": 0,
-     "max_glibc": "2.34",
+     "max_glibc": "2.27",
      "cpu": null,
-     "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
+     "requires": "a 32-bit MPC, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (100 to 460 MB, kept as 50 to 230 MB).",
      "manifest": {
       "schema": 1,
       "id": "stempc",
@@ -176675,14 +176643,14 @@
        "Pragmatic Idealist - VST - steMPC"
       ],
       "user_files": [],
-      "arch": "aarch64",
-      "max_glibc": "2.34",
+      "arch": "armv7",
+      "max_glibc": "2.27",
       "os_compat": [
        "3.x"
       ],
       "param_compat": 0,
       "about": "Splits a sample into stems on the MPC and adds them to the sample pool.",
-      "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
+      "requires": "a 32-bit MPC, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (100 to 460 MB, kept as 50 to 230 MB).",
       "min_os": "3.11",
       "source_repo": "jhirn/steMPC",
       "license": "MIT",
@@ -176690,7 +176658,16 @@
       "vst2": true
      },
      "flags": {
-      "portable/jhirn - VST - steMPC/bs_roformer-cli": {
+      "portable/jhirn - VST - steMPC/stempc.so": {
+       "network": [
+        "sendto",
+        "socket"
+       ],
+       "runs programs": [
+        "posix_spawn"
+       ]
+      },
+      "aarch64: portable/jhirn - VST - steMPC/bs_roformer-cli": {
        "runs programs": [
         "execlp",
         "fork"
@@ -176699,7 +176676,7 @@
         "dlopen"
        ]
       },
-      "portable/jhirn - VST - steMPC/stempc.so": {
+      "aarch64: portable/jhirn - VST - steMPC/stempc.so": {
        "network": [
         "sendto",
         "socket"
@@ -176713,13 +176690,18 @@
       "3.x"
      ],
      "os_compat_why": [
-      "needs glibc 2.34, MPC OS 2.x has about 2.32",
       "TUI:actions[] version 2 (2.15.1 uses 1)",
       "TUI:data:Button version 2 (2.15.1 uses 1)",
       "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
-      "TUI:tabs[] version 3 (2.15.1 uses 1)"
+      "TUI:tabs[] version 3 (2.15.1 uses 1)",
+      "TUI:value version 4 (2.15.1 uses 1, 2)"
      ],
      "assets": {
+      "armv7": {
+       "sha256": "1b4290aca440392df4e57404679887b5befb53b51e689e5f59a930fc83ccd0b1",
+       "size": 3197448,
+       "url": "https://github.com/jhirn/steMPC/releases/download/v0.3.0/steMPC-0.3.0-mpc-armv7.zip"
+      },
       "aarch64": {
        "sha256": "225c2fdf16031de654588f8b6df01dd3548e996530a496508da29f9539ffd496",
        "size": 7326175,
@@ -176727,18 +176709,16 @@
       }
      },
      "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/jhirn/steMPC/releases/download/v0.3.0/steMPC-0.3.0-mpc-aarch64.zip",
+     "url": "https://github.com/jhirn/steMPC/releases/download/v0.3.0/steMPC-0.3.0-mpc-armv7.zip",
      "date": "2026-12-30",
      "channel": "stable",
      "notes": "\n**steMPC now runs on Gen1 MPCs, and that's thanks to @anthonytheinventor.** They wrote a new engine from scratch for the older processor, over 6 times as fast there as the one Gen2 uses, got every model we offer running on it in a fraction of the memory, and tested it on their own MPC One+. All of it came as [one pull request](https://github.com/jhirn/steMPC/pull/1). Thank you!\n\nIf you have a Gen1 MPC (One, One+, Live, Live II, X, Key or Force), **[read this first](https://github.com/jhirn/steMPC/blob/v0.3.0/docs/gen1.md)**:\n\n- It's a lot slower than Gen2. A 15-second sample takes about 3 min 15 s with 6 stems.\n- It has only been tested on a One+.\n- A download needs more free space than the model takes in the end, up to 743 MB.\n- Take the zip that ends in `armv7`. The one that ends in `aarch64` is for Gen2.\n\nAlso new: you can merge stems, and clear samples you don't need out of the pool.\n\n### Added\n\n- Gen1 support, by @anthonytheinventor. The models are converted on the MPC to a version about half the size, and MODELS shows both sizes and how much free space a download needs.\n- [MERGE](https://github.com/jhirn/steMPC/blob/v0.3.0/docs/manual.md#merging-stems): pick two or more stems of a sample and get them back as one, like everything except the drums. The originals stay.\n- [REMOVE](https://github.com/jhirn/steMPC/blob/v0.3.0/docs/manual.md#removing-samples): pick samples and stems to take out of the project's pool. Files on your drives are never deleted, and a sample that has no file outside the project can't be picked.\n- The model list shows a bar while a model downloads, and the bar also moves while the download is checked and, on Gen1, converted. (@anthonytheinventor)\n\n### Changed\n\n- The stems are saved one at a time, so a long sample needs less memory at the end. (@anthonytheinventor)\n- A split says before it starts when there isn't enough space for its working files. (@anthonytheinventor)\n- When a download can't start or fails, the model list says why. It only said \"Try again\".\n- The message about too little space for a download gives the right number, and how much is free.\n- An empty sample list says in the middle of the screen what to do.\n- The manual explains [what the sample list shows](https://github.com/jhirn/steMPC/blob/v0.3.0/docs/manual.md#where-are-my-samples), and what to do when it's empty.\n\n\nBuilt and attested by the release workflow: `gh attestation verify <zip> --repo jhirn/steMPC`.\n\nSHA-256:\n```\n225c2fdf16031de654588f8b6df01dd3548e996530a496508da29f9539ffd496  steMPC-0.3.0-mpc-aarch64.zip\n1b4290aca440392df4e57404679887b5befb53b51e689e5f59a930fc83ccd0b1  steMPC-0.3.0-mpc-armv7.zip\n```\n",
      "yanked": false,
      "warnings": [
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
-      "portable/jhirn - VST - steMPC/bs_roformer-cli calls runs programs (execlp, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "portable/jhirn - VST - steMPC/stempc.so calls network (sendto, socket); runs programs (posix_spawn): flagged for manual review (the author can explain why)"
      ],
-     "downloads": 20,
+     "downloads": 9,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -176750,337 +176730,6 @@
      ],
      "vst2": {
       "folder": "jhirn - VST - steMPC"
-     }
-    },
-    {
-     "version": "0.2.0",
-     "size": 7243916,
-     "defer": true,
-     "sha256": "cd2e54f407edaf807918da2de59c8c3b1f915f13dd754058211463500d3ca45a",
-     "param_compat": 0,
-     "max_glibc": "2.34",
-     "cpu": null,
-     "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-     "manifest": {
-      "schema": 1,
-      "id": "stempc",
-      "name": "steMPC",
-      "version": "0.2.0",
-      "kind": "effect",
-      "uid": "53744d70",
-      "manufacturer": "jhirn",
-      "layout": "portable",
-      "so": "stempc.so",
-      "skin": "jhirn - VST - steMPC",
-      "folder": "portable/jhirn - VST - steMPC",
-      "extras": [
-       "stemmerd",
-       "bs_roformer-cli",
-       "script",
-       "licenses",
-       "LICENSE"
-      ],
-      "user_data": [
-       "models"
-      ],
-      "retire": [
-       "Pragmatic Idealist - VST - steMPC"
-      ],
-      "user_files": [],
-      "arch": "aarch64",
-      "max_glibc": "2.34",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 0,
-      "about": "Splits a sample into stems on the MPC and adds them to the sample pool.",
-      "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-      "min_os": "3.11",
-      "source_repo": "jhirn/steMPC",
-      "license": "MIT",
-      "cpu": null,
-      "vst2": true
-     },
-     "flags": {
-      "portable/jhirn - VST - steMPC/bs_roformer-cli": {
-       "runs programs": [
-        "execlp",
-        "fork"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      },
-      "portable/jhirn - VST - steMPC/stempc.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "posix_spawn"
-       ]
-      }
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "needs glibc 2.34, MPC OS 2.x has about 2.32",
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
-      "TUI:tabs[] version 3 (2.15.1 uses 1)"
-     ],
-     "assets": {
-      "aarch64": {
-       "sha256": "cd2e54f407edaf807918da2de59c8c3b1f915f13dd754058211463500d3ca45a",
-       "size": 7243916,
-       "url": "https://github.com/jhirn/steMPC/releases/download/v0.2.0/steMPC-0.2.0-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/jhirn/steMPC/releases/download/v0.2.0/steMPC-0.2.0-mpc-aarch64.zip",
-     "date": "2026-12-29",
-     "channel": "stable",
-     "notes": "\nSplitting is almost twice as fast. On a Live III the stems of a 15-second sample are ready in 31 seconds, down from about 55, and they\nsound the same.\n\nChoosing a model is easier too. MODELS is now a short list sorted into Instruments, Vocals and Cleanup, with a button for each. Every model in it has\nits own job, and a line under its name says what it's good for. Models you already downloaded stay in your list.\n\n### Added\n\n- You can choose where models are downloaded. **Download to** at the top of MODELS goes through the internal storage and every drive that's attached. Models are found on all of them, and a model's page says where it is.\n- Splitting a stem puts its own stems one level below it in the list. Stems at that second level can't be split again.\n\n### Changed\n\n- A sample isn't split twice with the same model. Stems you already have are added to the pool from their files, and only missing ones are made.\n- A stem's name says which model made it, like `Night Drive Drums (BS-RoFormer SW)`. Stems from different models sit side by side.\n- Uninstalling removes the downloaded models and the controller script too. Updates keep the models. Your stems always stay.\n- The SPLIT page shows the name of the model in use, and only as many stem buttons as that model has.\n- After a split the button stays off until you pick another sample, model or choice of stems.\n- Each kind of stem has its own picture.\n- The main buttons are in Akai's red.\n\n### Fixed\n\n- The arrow that folds a sample reacts across its whole width.\n- Folding a sample away deselects a stem under it, so AUDITION no longer plays one you can't see.\n\n\nBuilt and attested by the release workflow: `gh attestation verify <zip> --repo jhirn/steMPC`.\n\nSHA-256:\n```\ncd2e54f407edaf807918da2de59c8c3b1f915f13dd754058211463500d3ca45a  steMPC-0.2.0-mpc-aarch64.zip\n```\n",
-     "yanked": false,
-     "warnings": [
-      "uninstall.sh differs from this repo's current template (older release tool, or modified): review it",
-      "portable/jhirn - VST - steMPC/bs_roformer-cli calls runs programs (execlp, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
-      "portable/jhirn - VST - steMPC/stempc.so calls network (sendto, socket); runs programs (posix_spawn): flagged for manual review (the author can explain why)"
-     ],
-     "downloads": 46,
-     "depends": [],
-     "conflicts": [],
-     "tested": [
-      {
-       "device": "MPC Live III (Gen2)",
-       "firmware": "3.11",
-       "date": "2026-12-28"
-      }
-     ],
-     "vst2": {
-      "folder": "jhirn - VST - steMPC"
-     }
-    },
-    {
-     "version": "0.1.1",
-     "size": 7152578,
-     "defer": true,
-     "sha256": "c5f269fbec21a96673d3d244a8fff4ddbced57cd57ab5a68ee18b69525a2e8f3",
-     "param_compat": 0,
-     "max_glibc": "2.34",
-     "cpu": null,
-     "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-     "manifest": {
-      "schema": 1,
-      "id": "stempc",
-      "name": "steMPC",
-      "version": "0.1.1",
-      "kind": "effect",
-      "uid": "53744d70",
-      "manufacturer": "jhirn",
-      "layout": "portable",
-      "so": "stempc.so",
-      "skin": "jhirn - VST - steMPC",
-      "folder": "portable/jhirn - VST - steMPC",
-      "extras": [
-       "stemmerd",
-       "bs_roformer-cli",
-       "script",
-       "licenses",
-       "LICENSE"
-      ],
-      "user_data": [
-       "models"
-      ],
-      "retire": [
-       "Pragmatic Idealist - VST - steMPC"
-      ],
-      "user_files": [],
-      "arch": "aarch64",
-      "max_glibc": "2.34",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 0,
-      "about": "Splits a sample into stems on the MPC and adds them to the sample pool.",
-      "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-      "min_os": "3.11",
-      "source_repo": "jhirn/steMPC",
-      "license": "MIT",
-      "cpu": null,
-      "vst2": true
-     },
-     "flags": {
-      "portable/jhirn - VST - steMPC/bs_roformer-cli": {
-       "runs programs": [
-        "execlp",
-        "fork"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      },
-      "portable/jhirn - VST - steMPC/stempc.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "posix_spawn"
-       ]
-      }
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "needs glibc 2.34, MPC OS 2.x has about 2.32",
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
-      "TUI:tabs[] version 3 (2.15.1 uses 1)"
-     ],
-     "assets": {
-      "aarch64": {
-       "sha256": "c5f269fbec21a96673d3d244a8fff4ddbced57cd57ab5a68ee18b69525a2e8f3",
-       "size": 7152578,
-       "url": "https://github.com/jhirn/steMPC/releases/download/v0.1.1/steMPC-0.1.1-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/jhirn/steMPC/releases/download/v0.1.1/steMPC-0.1.1-mpc-aarch64.zip",
-     "date": "2026-12-28",
-     "channel": "stable",
-     "notes": "\n### Changed\n\n- The manufacturer is now jhirn, so the plugin's folder is `jhirn - VST - steMPC`. The installer moves your models\n  over. If you copied 0.1.0 by hand, move its `models` folder into the new one, then delete\n  `Pragmatic Idealist - VST - steMPC`.\n- The license is at the top level of the zip and of the plugin folder, as `LICENSE`.\n\n\nBuilt and attested by the release workflow: `gh attestation verify <zip> --repo jhirn/steMPC`.\n\nSHA-256:\n```\nc5f269fbec21a96673d3d244a8fff4ddbced57cd57ab5a68ee18b69525a2e8f3  steMPC-0.1.1-mpc-aarch64.zip\n```\n",
-     "yanked": false,
-     "warnings": [
-      "portable/jhirn - VST - steMPC/bs_roformer-cli calls runs programs (execlp, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
-      "portable/jhirn - VST - steMPC/stempc.so calls network (sendto, socket); runs programs (posix_spawn): flagged for manual review (the author can explain why)"
-     ],
-     "downloads": 68,
-     "depends": [],
-     "conflicts": [],
-     "tested": [
-      {
-       "device": "MPC Live III (Gen2)",
-       "firmware": "3.11",
-       "date": "2026-12-27"
-      }
-     ],
-     "vst2": {
-      "folder": "jhirn - VST - steMPC"
-     }
-    },
-    {
-     "version": "0.1.0",
-     "size": 7154074,
-     "defer": true,
-     "sha256": "361c53f6be8d7b9fdc8405e2738b1f3acf32a8e43df2906b36abd676e0af63ba",
-     "param_compat": 0,
-     "max_glibc": "2.34",
-     "cpu": null,
-     "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-     "manifest": {
-      "schema": 1,
-      "id": "stempc",
-      "name": "steMPC",
-      "version": "0.1.0",
-      "kind": "effect",
-      "uid": "53744d70",
-      "manufacturer": "Pragmatic Idealist",
-      "layout": "portable",
-      "so": "stempc.so",
-      "skin": "Pragmatic Idealist - VST - steMPC",
-      "folder": "portable/Pragmatic Idealist - VST - steMPC",
-      "extras": [
-       "stemmerd",
-       "bs_roformer-cli",
-       "script",
-       "licenses"
-      ],
-      "user_data": [
-       "models"
-      ],
-      "retire": [],
-      "user_files": [],
-      "arch": "aarch64",
-      "max_glibc": "2.34",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 0,
-      "about": "Splits a sample into stems on the MPC and adds them to the sample pool.",
-      "requires": "MPC Live III, MPC OS 3.11, with Preferences > Enhancements > Unverified Controller Scripts on. Downloads a model from Hugging Face on first use (350 MB for 6 stems).",
-      "min_os": "3.11",
-      "source_repo": "jhirn/steMPC",
-      "license": "MIT",
-      "cpu": null,
-      "vst2": true
-     },
-     "flags": {
-      "portable/Pragmatic Idealist - VST - steMPC/bs_roformer-cli": {
-       "runs programs": [
-        "execlp",
-        "fork"
-       ],
-       "loads code at runtime": [
-        "dlopen"
-       ]
-      },
-      "portable/Pragmatic Idealist - VST - steMPC/stempc.so": {
-       "network": [
-        "sendto",
-        "socket"
-       ],
-       "runs programs": [
-        "posix_spawn"
-       ]
-      }
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "needs glibc 2.34, MPC OS 2.x has about 2.32",
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
-      "TUI:tabs[] version 3 (2.15.1 uses 1)"
-     ],
-     "assets": {
-      "aarch64": {
-       "sha256": "361c53f6be8d7b9fdc8405e2738b1f3acf32a8e43df2906b36abd676e0af63ba",
-       "size": 7154074,
-       "url": "https://github.com/jhirn/steMPC/releases/download/v0.1.0/steMPC-0.1.0-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/jhirn/steMPC/releases/download/v0.1.0/steMPC-0.1.0-mpc-aarch64.zip",
-     "date": "2026-12-28",
-     "channel": "stable",
-     "notes": "\nThe first release. Tested on an MPC Live III with MPC OS 3.11 (build 20261129170449).\n\n### Added\n\n- An insert effect with two tabs: SPLIT (pick, preview, split, cancel) and MODELS.\n- Works on the project's sample pool: pick a sample, get its stems back there. AUDITION plays them as you pick.\n- Percent done and time left, measured during the split.\n- Each stem can be switched on or off. Stems are listed under the sample they came\n  from, and can be folded away.\n- A list of models to choose from, each with its size, stems, license and web page. Get, select and remove\n  them, and see the disk space they take.\n- Both lists sort by a tap on a column's header.\n- Finished stems are added to the project's sample pool, and saved in `Samples/steMPC`.\n- ADD TO POOL for stems made before MPC was restarted.\n\n### Known limits\n\n- Gen2 only. WAV files up to 6 minutes. Playback stops while a split runs.\n\nBuilt and attested by the release workflow: `gh attestation verify <zip> --repo jhirn/steMPC`.\n\nSHA-256:\n```\n361c53f6be8d7b9fdc8405e2738b1f3acf32a8e43df2906b36abd676e0af63ba  steMPC-0.1.0-mpc-aarch64.zip\n```\n\n",
-     "yanked": false,
-     "warnings": [
-      "portable/Pragmatic Idealist - VST - steMPC/bs_roformer-cli calls runs programs (execlp, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
-      "portable/Pragmatic Idealist - VST - steMPC/stempc.so calls network (sendto, socket); runs programs (posix_spawn): flagged for manual review (the author can explain why)"
-     ],
-     "downloads": 16,
-     "depends": [],
-     "conflicts": [],
-     "tested": [
-      {
-       "device": "MPC Live III (Gen2)",
-       "firmware": "3.11",
-       "date": "2026-12-27"
-      }
-     ],
-     "vst2": {
-      "folder": "Pragmatic Idealist - VST - steMPC"
      }
     }
    ],
@@ -177102,7 +176751,7 @@
    "latest_beta": null,
    "updated": "2026-12-30",
    "added": "2026-12-28",
-   "downloads": 150
+   "downloads": 9
   },
   {
    "id": "stepfx",
@@ -177801,7 +177450,7 @@
      "notes": "First catalog-ready release. Three-band stereo equalizer with 39 factory presets. Includes armv7 and aarch64 MPC packages; MPC OS 3.x skin.",
      "yanked": false,
      "warnings": [],
-     "downloads": 22,
+     "downloads": 23,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -177834,7 +177483,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-29",
-   "downloads": 22
+   "downloads": 23
   },
   {
    "id": "stevequencer",
@@ -180107,7 +179756,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 1529,
+     "downloads": 1530,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -180277,7 +179926,7 @@
    "latest_beta": null,
    "updated": "2026-11-20",
    "added": "2026-11-01",
-   "downloads": 3988
+   "downloads": 3989
   },
   {
    "id": "strobe",
@@ -180380,7 +180029,7 @@
      "warnings": [
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 1013,
+     "downloads": 1014,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -180413,7 +180062,7 @@
    "latest_beta": null,
    "updated": "2026-11-29",
    "added": "2026-11-29",
-   "downloads": 853
+   "downloads": 854
   },
   {
    "id": "strumz",
@@ -185995,7 +185644,7 @@
      "notes": "**Which download?** For an MPC, use the `-mpc-` zips. For Ableton Live or another VST2 host on a Windows PC (64-bit), use `Tallyz-0.2.1-Windows-VST2.zip`: it is a separate download and is not needed on the MPC. The PC version is new and unsigned, and has not been tried in a DAW yet.\n\n**On a Mac?** For Logic Pro, GarageBand or another Audio Unit host (macOS 11 or later, Apple silicon and Intel), use `Tallyz-0.2.1-macOS.zip`. The Mac version is new and not notarized by Apple (the steps are in its INSTALL-macOS.txt). It passes Apple's auval check, but has not been tried in Logic or GarageBand yet.\n\nTallyz 0.2.1: Switching presets quickly is much lighter on the MPC. Sound, parameters and presets are unchanged.\n\nGot an MPC Sample? Check out [Melodee OS](https://github.com/keremimo/melodee-sample) by [keremimo](https://github.com/keremimo): it runs all our plugins, GUIs included.\n\n## Contact\n\nFound a bug? [Open an issue](https://github.com/GreasyCratez/Tallyz/issues) with the plugin version, your MPC model and MPC OS version.\nAnything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements:\n[Discord](https://greasy.wtf/discord). Made something with it? We love being tagged:\n[X @GreasyCratez](https://x.com/GreasyCratez) \u00b7 [Instagram @greasy.wtf](https://instagram.com/greasy.wtf) \u00b7\n[Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/),\nor post it in #show-and-tell on [Discord](https://greasy.wtf/discord).\nAll GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).",
      "yanked": false,
      "warnings": [],
-     "downloads": 45,
+     "downloads": 46,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -186362,7 +186011,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-12-09",
-   "downloads": 797
+   "downloads": 798
   },
   {
    "id": "schwung-tapedelay",
@@ -188914,7 +188563,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 2142,
+     "downloads": 2143,
      "depends": [],
      "conflicts": [],
      "tested": []
@@ -189080,7 +188729,7 @@
    "latest_beta": null,
    "updated": "2026-10-23",
    "added": "2026-10-18",
-   "downloads": 3822
+   "downloads": 3823
   },
   {
    "id": "tire-firez",
@@ -199296,7 +198945,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 703,
+     "downloads": 704,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -199329,7 +198978,7 @@
    "latest_beta": null,
    "updated": "2026-11-22",
    "added": "2026-11-22",
-   "downloads": 703
+   "downloads": 704
   },
   {
    "id": "vavra",
@@ -206560,7 +206209,7 @@
       "portable/L'Cronx - VST - WEBSHRUB/webshrub.so calls network (connect, recv, send, socket); runs programs (execv, execve, fork); loads code at runtime (dlopen): flagged for manual review (the author can explain why)",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 699,
+     "downloads": 702,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -206586,7 +206235,7 @@
    "latest_beta": null,
    "updated": "2026-12-10",
    "added": "2026-12-10",
-   "downloads": 480
+   "downloads": 481
   },
   {
    "id": "weepz",
@@ -209670,6 +209319,167 @@
    "distribution": "release",
    "versions": [
     {
+     "version": "1.1.4",
+     "size": 26057194,
+     "defer": true,
+     "sha256": "e388176c67574d90fa8fbc88b6be9aa712916844078afb8a3ca7dc4a1cfcb86f",
+     "param_compat": 1,
+     "max_glibc": "2.35",
+     "cpu": null,
+     "requires": "64-bit MPC (Live III and others) and your own Microwave II/XT ROM",
+     "manifest": {
+      "schema": 1,
+      "id": "xenia",
+      "name": "Xenia",
+      "version": "1.1.4",
+      "kind": "instrument",
+      "uid": "58656e41",
+      "manufacturer": "sd88me",
+      "layout": "portable",
+      "so": "xenia.so",
+      "skin": "sd88me - VST - Xenia",
+      "folder": "portable/sd88me - VST - Xenia",
+      "extras": [
+       "xenia"
+      ],
+      "user_data": [
+       "xenia/roms",
+       "xenia/banks",
+       "xenia-favourites.dat",
+       "xenia-skin.txt"
+      ],
+      "retire": [],
+      "user_files": [
+       {
+        "path": "xenia/roms",
+        "label": "Microwave II/XT ROM",
+        "description": "Xenia needs the firmware of your own Waldorf Microwave II or XT: the 256 KB image, or its two 128 KB halves (the lower and upper chips).",
+        "hint": "Any file names work. An OS update .mid can go next to a full ROM: the highest version runs.",
+        "rules": [
+         {
+          "label": "Microwave II/XT ROM",
+          "ext": [
+           ".bin"
+          ],
+          "size": 262144,
+          "header_hex": "c0de"
+         },
+         {
+          "label": "Microwave II/XT ROM, first half",
+          "ext": [
+           ".bin"
+          ],
+          "size": 131072,
+          "header_hex": "c000"
+         },
+         {
+          "label": "Microwave II/XT ROM, second half",
+          "ext": [
+           ".bin"
+          ],
+          "size": 131072,
+          "header_hex": "de00"
+         },
+         {
+          "label": "Microwave XT OS update (.mid)",
+          "ext": [
+           ".mid"
+          ],
+          "size_min": 169984,
+          "size_max": 175104,
+          "header": "MThd",
+          "unverified": true,
+          "note": "Looks like a Microwave XT OS update. It is used only next to a full ROM; the plugin checks it when it loads."
+         }
+        ]
+       },
+       {
+        "path": "xenia/banks",
+        "label": "Microwave XT sound banks",
+        "description": "Optional: your own Microwave XT sound banks as SysEx (.syx) or MIDI (.mid) files. Each one appears as a bank after ROM banks A and B.",
+        "hint": "Single-sound and all-sounds dumps both work; subfolders are fine.",
+        "rules": [
+         {
+          "label": "Microwave XT SysEx dump",
+          "ext": [
+           ".syx"
+          ],
+          "size_min": 265,
+          "size_max": 4194304,
+          "header_hex": "f0"
+         },
+         {
+          "label": "MIDI file with SysEx dumps",
+          "ext": [
+           ".mid"
+          ],
+          "size_min": 300,
+          "size_max": 4194304,
+          "header": "MThd",
+          "unverified": true,
+          "note": "Xenia uses only the Microwave XT sound dumps inside it; it checks them when it loads."
+         }
+        ]
+       }
+      ],
+      "arch": "aarch64",
+      "max_glibc": "2.35",
+      "os_compat": [
+       "3.x"
+      ],
+      "param_compat": 1,
+      "about": "Waldorf Microwave XT emulation with a native MPC panel (Classic or Shadow Edition), your own SysEx sound banks, RANDOM and favourites.",
+      "requires": "64-bit MPC (Live III and others) and your own Microwave II/XT ROM",
+      "source_repo": "sd88me/mpc-vst-xenia",
+      "license": "GPL-3.0-only",
+      "cpu": null,
+      "vst2": true
+     },
+     "os_compat": [
+      "3.x"
+     ],
+     "os_compat_why": [
+      "needs glibc 2.35, MPC OS 2.x has about 2.32",
+      "TUI:data:(local widget) version 1 has field(s) 2.15.1 does not use: actions, overlayType, polarityType, scaleType, showMinusSign",
+      "TUI:data:Button version 2 (2.15.1 uses 1)",
+      "TUI:data:Knob version 3 (2.15.1 uses 1, 2)",
+      "TUI:data:Knob version 4 (2.15.1 uses 1, 2)"
+     ],
+     "assets": {
+      "aarch64": {
+       "sha256": "e388176c67574d90fa8fbc88b6be9aa712916844078afb8a3ca7dc4a1cfcb86f",
+       "size": 26057194,
+       "url": "https://github.com/sd88me/mpc-vst-xenia/releases/download/v1.1.4/Xenia-1.1.4-mpc-aarch64.zip"
+      },
+      "sdk": {
+       "url": "https://github.com/sd88me/mpc-vst-xenia/releases/download/v1.1.4/Xenia-1.1.4-mpc-sdk.zip",
+       "size": 25908313,
+       "sha256": "e10e2e2c94e23205364529f7a66fd541059827fe886a0e146a8916423dd655e3"
+      }
+     },
+     "gen2": true,
+     "gen2_only": true,
+     "url": "https://github.com/sd88me/mpc-vst-xenia/releases/download/v1.1.4/Xenia-1.1.4-mpc-aarch64.zip",
+     "date": "2026-12-30",
+     "channel": "stable",
+     "notes": "# Xenia 1.1.4\n\n- Fixes presets that changed name but not sound (#13). Some XT ROMs start in Single mode: the plugin now asks which mode the XT is in and sends sounds to match\n- Fixes static in bounce and audio export (#7). Not yet confirmed with a real export on an MPC\n- Fixes a freeze when several copies or a project load\n",
+     "yanked": false,
+     "warnings": [],
+     "downloads": 0,
+     "depends": [],
+     "conflicts": [],
+     "tested": [
+      {
+       "device": "MPC Live III (Gen2)",
+       "firmware": "MPC OS 3.11.0",
+       "date": "2026-12-30"
+      }
+     ],
+     "vst2": {
+      "folder": "sd88me - VST - Xenia"
+     }
+    },
+    {
      "version": "1.1.3",
      "size": 26052011,
      "defer": true,
@@ -211037,83 +210847,6 @@
      "depends": [],
      "conflicts": [],
      "tested": []
-    },
-    {
-     "version": "0.1.0",
-     "size": 8764068,
-     "defer": true,
-     "sha256": "d85abfccc685bce6b3ec9cc60a0a3379f060ed21ae9a0801f0a4e6328d5cdb27",
-     "param_compat": 0,
-     "max_glibc": "2.35",
-     "cpu": null,
-     "requires": "your own Microwave XT ROM",
-     "manifest": {
-      "schema": 1,
-      "id": "xenia",
-      "name": "Xenia",
-      "version": "0.1.0",
-      "kind": "instrument",
-      "uid": "58656e41",
-      "manufacturer": "sd88me",
-      "layout": "portable",
-      "so": "xenia.so",
-      "skin": "sd88me - VST - Xenia",
-      "folder": "portable/sd88me - VST - Xenia",
-      "extras": [
-       "xenia"
-      ],
-      "user_data": [],
-      "arch": "aarch64",
-      "max_glibc": "2.35",
-      "os_compat": [
-       "3.x"
-      ],
-      "param_compat": 0,
-      "about": "",
-      "requires": "your own Microwave XT ROM",
-      "source_repo": "sd88me/mpc-vst-xenia",
-      "license": "GPL-3.0-only",
-      "cpu": null
-     },
-     "os_compat": [
-      "3.x"
-     ],
-     "os_compat_why": [
-      "needs glibc 2.35, MPC OS 2.x has about 2.32",
-      "TUI:actions[] version 2 (2.15.1 uses 1)",
-      "TUI:data:Button version 2 (2.15.1 uses 1)",
-      "TUI:data:Knob version 5 (2.15.1 uses 1, 2)",
-      "TUI:tabs[] version 3 (2.15.1 uses 1)"
-     ],
-     "assets": {
-      "aarch64": {
-       "sha256": "d85abfccc685bce6b3ec9cc60a0a3379f060ed21ae9a0801f0a4e6328d5cdb27",
-       "size": 8764068,
-       "url": "https://github.com/sd88me/mpc-vst-xenia/releases/download/v0.1.0/Xenia-0.1.0-mpc-aarch64.zip"
-      }
-     },
-     "gen2": true,
-     "gen2_only": true,
-     "url": "https://github.com/sd88me/mpc-vst-xenia/releases/download/v0.1.0/Xenia-0.1.0-mpc-aarch64.zip",
-     "date": "2026-10-27",
-     "channel": "stable",
-     "notes": "First release of **Xenia**, an emulation of the Microwave XT wavetable synthesizer for Akai MPC Gen2 standalone devices (MPC Live III and kin, aarch64, MPC OS 3.x), built on gearmulator's XT emulation.\n\n**You need your own Microwave XT ROM.** None is included. After installing, put the 256 kB image (or its two 128 kB halves, or an OS update `.mid` next to a full ROM) in the plugin folder's `xenia/roms/` and restart the plugin.\n\n**Install:** unzip, copy the folder to the device and run `sh install.sh` as root (`sh install.sh -t /nvme/Synths` on a Live III). It restarts MPC and backs up `MPC.settings`.\n\n**What is in it:** ten touchscreen pages (PLAY, BANKS, OSC, AMP & ARP, FILTER, ENV & LFO, WAVE ENV, MOD, SLOTS 1-8, SLOTS 9-16), the two ROM banks with a patch browser, four assignable play knobs, the effect, Q-Link sub-pages so every knob has a Q-Link, and PANIC / INIT PATCH.\n\n**Tested:** one MPC Live III, MPC OS 3.9.1.2, 2026-10-27: loads, boots in about half a second, plays, bank and preset steppers, BANKS tiles, data wheel, Q-Link sub-pages and option popups work; the emulator thread uses about 35% of one core with no dropouts.\n\n**Not verified yet:** saving and reloading a project, INIT PATCH, long sessions, and the output level against other instruments (GAIN defaults to 250%). One part in Multi mode only: the XT's multi, wave editor and Global menu are not exposed. Gen1 devices and the Force are not supported.\n\nNot affiliated with or endorsed by Waldorf Music. GPL-3.0; credits in `CREDITS.md`.\n",
-     "yanked": false,
-     "warnings": [
-      "no plugin.json in the plugin folder: MPC OS 3.10.1 and later will not list it from a VST2 Plugins folder",
-      "install.sh differs from this repo's current template (older release tool, or modified): review it",
-      "uninstall.sh differs from this repo's current template (older release tool, or modified): review it"
-     ],
-     "downloads": 784,
-     "depends": [],
-     "conflicts": [],
-     "tested": [
-      {
-       "device": "MPC Live III (Gen2)",
-       "firmware": "3.9.1",
-       "date": "2026-10-27"
-      }
-     ]
     }
    ],
    "maintenance": {
@@ -211130,7 +210863,7 @@
     "tested"
    ],
    "featured": false,
-   "latest": "1.1.1",
+   "latest": "1.1.4",
    "latest_beta": "1.1.3",
    "updated": "2026-12-30",
    "added": "2026-10-27",
@@ -211225,7 +210958,7 @@
      "warnings": [
       "install.sh differs from this repo's current template (older release tool, or modified): review it"
      ],
-     "downloads": 70,
+     "downloads": 71,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -211330,7 +211063,7 @@
    "latest_beta": null,
    "updated": "2026-12-29",
    "added": "2026-11-18",
-   "downloads": 1185
+   "downloads": 1186
   },
   {
    "id": "xxl-pro",
@@ -212793,7 +212526,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 244,
+     "downloads": 245,
      "depends": [],
      "conflicts": [],
      "tested": [],
@@ -212882,7 +212615,7 @@
       "install.sh differs from this repo's current template (older release tool, or modified): review it",
       "repaired by the catalog: plugin-meta.xml's file= was XML-escaped, so install.sh rolled back (#1816): the catalog lists a copy with that one attribute fixed; the author's zip is unchanged"
      ],
-     "downloads": 648,
+     "downloads": 649,
      "depends": [],
      "conflicts": [],
      "tested": [
@@ -212984,7 +212717,7 @@
    "latest_beta": "0.2.1",
    "updated": "2026-12-17",
    "added": "2026-12-04",
-   "downloads": 859
+   "downloads": 861
   },
   {
    "id": "piamb",
@@ -214009,7 +213742,7 @@
    },
    "tier": "listed",
    "verified_on": [],
-   "downloads": 68721,
+   "downloads": 68725,
    "updated": "2026-11-20",
    "added": "2026-11-01"
   },
@@ -214282,7 +214015,7 @@
    },
    "tier": "listed",
    "verified_on": [],
-   "downloads": 3776,
+   "downloads": 3777,
    "updated": "2026-11-26",
    "added": "2026-11-26"
   },
