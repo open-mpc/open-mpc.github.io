@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>USB Network: releases</title>
+<id>tag:mpc-vst-catalog,2026:feed/usbnet</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<rights>Plugin list data from OpenMPC (https://open-mpc.github.io), licensed CC BY-SA 4.0. Reuse terms: catalog/README.md</rights>
+<entry><title>USB Network 0.1.0 (beta)</title><id>tag:mpc-vst-catalog,2026:usbnet@0.1.0</id><updated>2026-12-29T00:00:00Z</updated><link href="https://github.com/violon76/MPC-AU-Bridge/releases/download/usbnet-v0.1.0/USB-Network-0.1.0-mpc-aarch64.zip"/><author><name>Rafi</name></author><summary>Preload add-in that creates a USB network (NCM) interface on the MPC USB port, 169.254.7.100, so a Mac can reach the MPC over USB. Runs as root and briefly resets the USB gadget about 30 s after MPC starts (USB MIDI reconnects once). Gen2 (aarch64) only, tested on a Live III with MPC OS 3.11 only. Kill switch: a file named DISABLE in the add-in folder. Use at your own risk, see the README of the repository.</summary></entry>
+</feed>
